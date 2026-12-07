@@ -378,6 +378,21 @@ Read every book’s description, download its free sample, and pay by <b>card</b
 </div>
 </div>
 
+<div id="news" style="max-width:640px;margin:28px auto;padding:22px 24px;border:1px solid currentColor;border-radius:16px">
+<b>📮 Get news by email</b>
+<p style="margin:8px 0 12px">We'll email you when a new tool comes out or a price drops — never more than twice a month.</p>
+<label style="display:flex;gap:8px;align-items:flex-start;font-size:14px;cursor:pointer"><input type="checkbox" id="newsOk" style="margin-top:4px">
+<span>I agree to receive VALUES product and discount news by email. We keep only your email address and delete it the moment you reply "stop". (<a href="privacy.html#news-en">Privacy 10-3</a>)</span></label>
+<button type="button" id="newsBtn" style="margin-top:12px;padding:10px 18px;border:0;border-radius:12px;background:#c8643c;color:#fff;font-weight:700;cursor:pointer;font-size:15px">Sign me up</button>
+<div id="newsMsg" style="margin-top:8px;font-size:14px;min-height:1.2em"></div>
+</div>
+<script>
+document.getElementById('newsBtn').onclick=function(){var m=document.getElementById('newsMsg');
+ if(!document.getElementById('newsOk').checked){m.textContent='Please tick the consent box first.';return;}
+ location.href='mailto:ranger7903@nate.com?subject='+encodeURIComponent('[News] Sign me up')+'&body='+encodeURIComponent('Please send VALUES news to this email address.\n(I agree to receive product and discount news. I can reply "stop" at any time.)\n');
+ m.textContent='If your mail app opened, just press Send. News will go to the address you send from.';};
+</script>
+
 <footer>
 VALUES — a little tool shop · Korea · <a href="./">한국어</a> · <a href="%EC%82%AC%EC%97%85%EC%9E%90%EC%A0%95%EB%B3%B4.html#english">Seller information</a> · <a href="terms.html#english">Terms</a> · <a href="privacy.html#english">Privacy</a> · <a href="refund.html#english">Refund</a> · <a href="institution.html">For schools &amp; offices</a> · <a href="custom.html">Custom tools</a> · <a href="mailto:ranger7903@nate.com">Contact</a>
 </footer>
