@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom tools — built for the work you repeat · VALUES</title>
+<meta name="description" content="Turn a weekly manual task into one click. Custom Windows tools that run only on your own computer. Free quote.">
+<link rel="canonical" href="https://valuestools.kr/custom.html">
+<meta property="og:title" content="Custom tools — built for the work you repeat · VALUES">
+<meta property="og:description" content="Turn a weekly manual task into one click. Custom Windows tools that run only on your own computer. Free quote.">
+<meta property="og:image" content="https://valuestools.kr/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gothic+A1:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FDF3E7; --cream-2:#FFFBF3; --cream-3:#F5E8D6;
+  --line:#EAD9BE; --line-soft:#F0E2CC;
+  --ink:#3D3226; --ink-2:#7A6A52; --ink-3:#A8927A;
+  --terra:#D97757; --terra-soft:#FBE4D3;
+  --mustard:#E8A93D; --sage:#8CAA7E;
+  --shadow:0 2px 4px rgba(80,60,30,.05), 0 18px 46px -30px rgba(80,60,30,.5);
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --cream:#1C1712; --cream-2:#241E17; --cream-3:#2D251C;
+  --line:#40342A; --line-soft:#332A20;
+  --ink:#F2E9DA; --ink-2:#C4B49F; --ink-3:#91826D;
+  --terra:#E89574; --terra-soft:#3A2721;
+  --mustard:#E8BA66; --sage:#9CBB8F;
+  --shadow:0 2px 4px rgba(0,0,0,.5), 0 18px 46px -30px rgba(0,0,0,.95);
+}}
+:root[data-theme="dark"]{
+  --cream:#1C1712; --cream-2:#241E17; --cream-3:#2D251C;
+  --line:#40342A; --line-soft:#332A20;
+  --ink:#F2E9DA; --ink-2:#C4B49F; --ink-3:#91826D;
+  --terra:#E89574; --terra-soft:#3A2721;
+  --mustard:#E8BA66; --sage:#9CBB8F;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);
+  font-family:"Gothic A1","Malgun Gothic",sans-serif;line-height:1.75;word-break:keep-all}
+.shell{max-width:940px;margin:0 auto;padding:0 16px}
+a{color:var(--terra)}
+header.top{border-bottom:1px solid var(--line);background:var(--cream-2)}
+header.top .shell{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700}
+.stamp{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:7px;
+  background:var(--terra);color:#fff;font-family:"Gowun Batang",serif}
+header.top nav a{margin-left:14px;font-size:14px;text-decoration:none}
+h1{font-family:"Gowun Batang",serif;font-size:31px;line-height:1.35;margin:30px 0 6px}
+h2{font-family:"Gowun Batang",serif;font-size:22px;margin:34px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:16.5px;margin:18px 0 4px}
+p{margin:8px 0}
+.lede{font-size:17px;color:var(--ink-2)}
+.card{background:var(--cream-2);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:16px 0;box-shadow:var(--shadow)}
+.warm{background:var(--terra-soft);border-color:var(--terra)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:14px 0}
+.step{background:var(--cream-2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.step b{display:block;margin-bottom:4px}
+.step .n{color:var(--terra);font-weight:700;font-size:13px}
+table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:middle}
+th{background:var(--cream-3);font-weight:600}
+td.num,th.num{text-align:right;white-space:nowrap}
+/* 2026-10-03 — 아주 좁은 폰(360px)에서 표가 화면 밖으로 조금 나가던 것 */
+@media (max-width:430px){
+  table{font-size:13px}
+  th,td{padding:7px 6px}
+  th[style*="110px"],td.num,th.num{width:auto !important}
+}
+@media (max-width:340px){ table{font-size:12px} th,td{padding:6px 4px} }
+.pick{display:flex;align-items:center;gap:8px}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);
+  background:var(--cream);color:var(--ink);font-size:16px;cursor:pointer;line-height:1}
+.qty input{width:56px;height:30px;text-align:center;border-radius:8px;border:1px solid var(--line);
+  background:var(--cream-2);color:var(--ink);font-family:inherit;font-size:15px}
+input[type=text]{width:100%;height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);
+  background:var(--cream-2);color:var(--ink);font-family:inherit;font-size:15px}
+label{display:block;font-size:14px;color:var(--ink-2);margin:10px 0 3px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+@media (max-width:620px){ .grid2{grid-template-columns:1fr} }
+.btn{display:inline-block;padding:12px 22px;border-radius:12px;border:1px solid var(--terra);
+  background:var(--terra);color:#fff;font-family:inherit;font-size:16px;font-weight:600;
+  cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--terra)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.total{font-size:20px;font-weight:700}
+.small{font-size:13.5px;color:var(--ink-2)}
+footer{margin:50px 0 40px;font-size:13.5px;color:var(--ink-2);text-align:center}
+
+/* ── 견적서 ── */
+#종이{display:none;margin-top:18px}
+#종이.보임{display:block}
+.견적{background:#fff;color:#111;border:1px solid #ccc;border-radius:4px;padding:26px 28px;
+  font-family:"Malgun Gothic","Gothic A1",sans-serif;font-size:13.5px;line-height:1.6}
+.견적 h4{font-family:"Gowun Batang",serif;font-size:26px;letter-spacing:10px;text-align:center;
+  margin:0 0 16px;color:#111}
+.견적 table{font-size:13px;margin:8px 0}
+.견적 th,.견적 td{border:1px solid #999;color:#111;padding:6px 8px}
+.견적 th{background:#f1ece2}
+.견적 .공급자 th{width:58px;background:#f1ece2}
+.견적 .합계줄 td{background:#f7f3ec;font-weight:700}
+.도장{display:inline-grid;place-items:center;width:46px;height:46px;border:2px solid #b5482f;
+  border-radius:50%;color:#b5482f;font-family:"Gowun Batang",serif;font-size:13px;
+  line-height:1.15;text-align:center;transform:rotate(-8deg)}
+@media print{
+  /* 🚨 2026-09-28 — 인쇄해 보니 쪽 제목("① 필요한 것을 고르세요" 같은 것)까지 같이 찍혔다.
+     품의에 붙일 종이에 그런 글이 섞이면 안 된다. 견적서 «그것만» 남긴다. */
+  body{background:#fff}
+  header.top, footer{display:none !important}
+  main > *{display:none !important}
+  main > #종이{display:block !important;margin:0}
+  .견적{border:none;padding:0;border-radius:0}
+  @page{size:A4;margin:14mm}
+}
+
+.f label{display:block;font-weight:700;margin:14px 0 4px}
+.f input,.f textarea,.f select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--cream);color:var(--ink);font:inherit}
+.f textarea{min-height:110px}
+.f .hint{font-size:13.5px;color:var(--ink-2);margin:3px 0 0}
+.btn{display:inline-block;margin-top:18px;background:var(--terra);color:#fff;border:0;border-radius:12px;padding:13px 22px;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}
+.ex{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0}
+.ex div{background:var(--cream-2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.ex b{display:block;margin-bottom:4px}
+#msg{margin-top:10px;font-weight:700;color:var(--terra)}
+</style>
+</head><body>
+<header class="top"><div class="shell">
+  <a class="brand" href="en.html"><span class="stamp">値</span>VALUES</a>
+  <nav style="margin-left:auto">
+    <a href="en.html">Tools</a>
+    <a href="institution.html">For schools &amp; offices</a>
+  </nav>
+</div></header>
+<main class="shell">
+<h1>Custom tools, built for the work you repeat</h1>
+<p class="lede">Do you do the same task by hand every week? We turn it into <b>one click</b>.
+The program runs <b>only on your own computer</b> — your files never leave it.</p>
+<h2>What we can build</h2>
+<div class="ex">
+  <div><b>📑 Spreadsheet clean-up</b>Merge many Excel files into one, flag missing or wrong cells</div>
+  <div><b>📝 Document filling</b>Turn a list into one certificate, letter or form per person</div>
+  <div><b>🔍 Compare &amp; check</b>Match two lists or ledgers and pick out only the differences</div>
+  <div><b>📂 File sorting</b>Sort scattered files by name, date or type and rename them in bulk</div>
+  <div><b>📄 PDF tables</b>Pull tables out of PDFs into Excel</div>
+  <div><b>🗣 Transcripts &amp; subtitles</b>Transcribe and translate offline, on your own PC</div>
+</div>
+<p>Every tool on our shelf was built this way. <a href="en.html">See the tools</a></p>
+<h2>How it works</h2>
+<div class="steps">
+  <div class="step"><span class="n">1</span><b>Tell us the task</b>What you do and how often.</div>
+  <div class="step"><span class="n">2</span><b>Get a quote</b>Price and date by email. <b>The quote is free.</b></div>
+  <div class="step"><span class="n">3</span><b>Try a test version</b>Use it and tell us what to change.</div>
+  <div class="step"><span class="n">4</span><b>Done</b>You get the installer and a short guide.</div>
+</div>
+<div class="card warm">🔒 <b>Please don't send real files.</b> A sample with names removed, or just the column names, is enough.
+We take a limited number of jobs each month, so there may be a short wait.</div>
+<h2>Request a custom tool</h2>
+<div class="card f">
+  <label for="what">What would you like to automate?</label>
+  <textarea id="what" placeholder="e.g. Every month 20 teams send me an Excel file. I merge them and look for missing people."></textarea>
+  <label for="files">Which files?</label>
+  <select id="files"><option>Excel</option><option>PDF</option><option>Word</option><option>Video / audio</option><option>Several kinds</option><option>Not sure</option></select>
+  <label for="often">How often?</label>
+  <select id="often"><option>Daily</option><option>Weekly</option><option>Monthly</option><option>Every few months</option></select>
+  <label for="when">When do you need it?</label>
+  <input id="when" placeholder="e.g. by the end of next month / no rush">
+  <p class="hint">“Send by email” opens your mail app with this text filled in. Nothing is sent until you press send there. This page does not store what you type.</p>
+  <button class="btn" id="send">✉ Send by email</button>
+  <div id="msg"></div>
+  <p class="hint">If no mail app opens, write to <b>ranger7903@nate.com</b>.</p>
+</div>
+</main>
+<footer>© VALUES · valuestools.kr · <a href="privacy.html#english">Privacy</a></footer>
+<script>
+document.getElementById('send').onclick=function(){
+  var v=function(i){return document.getElementById(i).value.trim()};
+  if(!v('what')){document.getElementById('msg').textContent='Please describe the task in one line.';return;}
+  var body='[Custom tool request]\n\nTask:\n'+v('what')+'\n\nFiles: '+v('files')+'\nHow often: '+v('often')+'\nNeeded by: '+(v('when')||'-')+'\n';
+  location.href='mailto:ranger7903@nate.com?subject='+encodeURIComponent('[Custom tool] '+v('what').slice(0,40))+'&body='+encodeURIComponent(body);
+  document.getElementById('msg').textContent='If your mail app opened, please press send.';
+};
+</script>
+<script src="세기.js" defer></script>
+</body></html>
