@@ -1353,60 +1353,60 @@
    ]
   },
   "doccompare": {
-   "saveAs": "VALUES Doc Compare Setup (1.0.1).exe",
-   "version": "2026-12-14 v1.0.1",
-   "totalSize": 89100669,
-   "sha256": "967e60bd0f1c1805ab457a25cf67fafa20a6ddccfc8f3dae5d47ea2838a961eb",
+   "saveAs": "VALUES Doc Compare Setup (1.0.2).exe",
+   "version": "2026-12-23 v1.0.2",
+   "totalSize": 93444995,
+   "sha256": "778e6e2a92b4e415715ecaca9328a40c44c316f82f32e7423b2ad9e6c43a809f",
    "parts": [
     {
-     "name": "dist/doccompare_101.part000",
+     "name": "dist/doccompare_102.part000",
      "size": 9437184,
-     "sha256": "bc48b53f6bf9d0be55ce7fcfb4bc65666d865d3e19fb8a0947fd1f48fada7958"
+     "sha256": "842c0f4aea5e12e3e821d126b09d27810f811b9d1ae25fbd4477f74bce600196"
     },
     {
-     "name": "dist/doccompare_101.part001",
+     "name": "dist/doccompare_102.part001",
      "size": 9437184,
-     "sha256": "b3c5f9578e8c8aece83d9bc769022afad1d918a7e4aa21fac54ebc97cc675b77"
+     "sha256": "469355b08de5751b60b3c31ae7328467a043682d20feaa8ce926302a2e3dbc23"
     },
     {
-     "name": "dist/doccompare_101.part002",
+     "name": "dist/doccompare_102.part002",
      "size": 9437184,
-     "sha256": "2edfdcf63c998cfad69bb1dcfbb5cbb84f1d5bf199e1f0a832369cbe00dcf1d6"
+     "sha256": "fef73f5ea859d09fac91bad49b5b8284690ef2ffb1611279b30321e6da99c309"
     },
     {
-     "name": "dist/doccompare_101.part003",
+     "name": "dist/doccompare_102.part003",
      "size": 9437184,
-     "sha256": "f20255be895dfc0b8813cd80a7ecfde8624a8e32794bef6b777e13d438e5c75c"
+     "sha256": "2c302d3fa969e225a4161652311058a654907bebbbcc37521f60eb5a16211ecc"
     },
     {
-     "name": "dist/doccompare_101.part004",
+     "name": "dist/doccompare_102.part004",
      "size": 9437184,
-     "sha256": "2c52f681482764e6b74b14db628d0f69e98f90e0d8d134b8812a89f7bc5d215c"
+     "sha256": "f7ee8383ff8ef78dd50fe608d8dfc117f1200cce4e16ebba1dad95f6f4a74662"
     },
     {
-     "name": "dist/doccompare_101.part005",
+     "name": "dist/doccompare_102.part005",
      "size": 9437184,
-     "sha256": "8a21de05ea869d2d4e0f46b84368aab6b8fdb6873cd4431002fd7d5fba8d75c1"
+     "sha256": "ffc475f18cb9ed3a4013552ea049db2c5f0fe9f00b5c6dbc6d97928d43e6557b"
     },
     {
-     "name": "dist/doccompare_101.part006",
+     "name": "dist/doccompare_102.part006",
      "size": 9437184,
-     "sha256": "92fbe658bf76bf75922b4b3c269491a378d3216dadc0dddc437d2dc625b9acb7"
+     "sha256": "836a2b5aedae9fb3d070995dd2d4a85c167e00bb3afcb664cf9fc55e7282a898"
     },
     {
-     "name": "dist/doccompare_101.part007",
+     "name": "dist/doccompare_102.part007",
      "size": 9437184,
-     "sha256": "e02d60f459da1aeba929acc68a824b53f48468c68698aca15a881c9afe4e5ecc"
+     "sha256": "503cc9078fd3be7196f2b7948c960f78f5282a175ceb3c059a09012e89af31ac"
     },
     {
-     "name": "dist/doccompare_101.part008",
+     "name": "dist/doccompare_102.part008",
      "size": 9437184,
-     "sha256": "f35849e0fcefc0e8001fa7d4362dd04166c92bde8e020b40fc395f6a9cdf258b"
+     "sha256": "93705bb3f156fb5ba796b0446021be2b9c49d06cffd36eff9581fb7ee0c32b33"
     },
     {
-     "name": "dist/doccompare_101.part009",
-     "size": 4166013,
-     "sha256": "bbe939b8b070cd04fb28aa338c64b52b98144778d87aa7ecb2fcb49d069714cd"
+     "name": "dist/doccompare_102.part009",
+     "size": 8510339,
+     "sha256": "37ca3fcbccb80471f466b7148cda39c8d91313205ec23cf13faaa0e569fa34e8"
     }
    ]
   },
