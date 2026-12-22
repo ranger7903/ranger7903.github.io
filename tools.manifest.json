@@ -1469,6 +1469,34 @@
      "sha256": "1b537bfc39e166182bc546b64d3ddc18ed4e994d778d2750d3a494e767fc1a1e"
     }
    ]
+  },
+  "imposer": {
+   "saveAs": "VALUES Imposer Setup (1.0.1).exe",
+   "version": "2026-12-23 v1.0.1",
+   "totalSize": 36344989,
+   "sha256": "2a18aa82655a546a31607c44d59e5e59bd8f5d30878532d8bdbc3e90f310e552",
+   "parts": [
+    {
+     "name": "dist/imposer_101.part000",
+     "size": 9437184,
+     "sha256": "ba0e81fe4003100602a1283641f877e788f86d8cd78dc4b073f9c04d161c6241"
+    },
+    {
+     "name": "dist/imposer_101.part001",
+     "size": 9437184,
+     "sha256": "616ab59eb96a0e472e859a083e5830d9f58cd572e2330bb4e19f65d0414a0251"
+    },
+    {
+     "name": "dist/imposer_101.part002",
+     "size": 9437184,
+     "sha256": "288d7b9ef6dca99c3c958f202eb4952fdc74138300f3f5ce3c399aaf7d2b4a39"
+    },
+    {
+     "name": "dist/imposer_101.part003",
+     "size": 8033437,
+     "sha256": "5f5dd23f3c4de2aef483b540b3bc94a539bf5f1bb5f52ab5bb1a74b0aaeb1a3b"
+    }
+   ]
   }
  }
 }
