@@ -1283,6 +1283,185 @@
      "sha256": "af822dfe82252eb820421657f73bd0c88f0eac48e2a19e15a0a6a80bce268bf1"
     }
    ]
+  },
+  "dashcam": {
+   "saveAs": "VALUES Dashcam Player Setup (1.0.0).exe",
+   "version": "2026-12-13 v1.0.0",
+   "totalSize": 100048903,
+   "sha256": "98cbca6616cedb80230194e8f1cb5221c06fd3f1c0d6c0c2ea6046a1244282f7",
+   "parts": [
+    {
+     "name": "dist/dashcam_100.part000",
+     "size": 9437184,
+     "sha256": "1748f461faf9006c8398f32bb3c7d73896782a518cb186d12a245257ed6c02b4"
+    },
+    {
+     "name": "dist/dashcam_100.part001",
+     "size": 9437184,
+     "sha256": "5209b613e97bd0b6da5aaae0c20e0392981b117764ea5b9677bdd135548a4726"
+    },
+    {
+     "name": "dist/dashcam_100.part002",
+     "size": 9437184,
+     "sha256": "30590695c1ac818446bf576ccbc4c656ee2c29db8afd8155592617ea7b855643"
+    },
+    {
+     "name": "dist/dashcam_100.part003",
+     "size": 9437184,
+     "sha256": "9d792fc2f7aa1479047243666b8dc91ee070cf905d5b7b01009306cadb70640d"
+    },
+    {
+     "name": "dist/dashcam_100.part004",
+     "size": 9437184,
+     "sha256": "36a00fc434b0b0f99d386ce266cc5eac0e543ed8de33731e8feca26c3afd258f"
+    },
+    {
+     "name": "dist/dashcam_100.part005",
+     "size": 9437184,
+     "sha256": "efc2b9250973c10058358dbe2e786941d63c93fed3d6368cb7d3adfff2d4e587"
+    },
+    {
+     "name": "dist/dashcam_100.part006",
+     "size": 9437184,
+     "sha256": "0d3c8c49ef05c0cd08609a52ae066ada1e83e2840c5500925d9d89ef3baec630"
+    },
+    {
+     "name": "dist/dashcam_100.part007",
+     "size": 9437184,
+     "sha256": "686fa9331cfc682ef11b2b6f0a3bf500cf923228e52b553a97a4ee1cf8ade86b"
+    },
+    {
+     "name": "dist/dashcam_100.part008",
+     "size": 9437184,
+     "sha256": "19ea475de68136710055601e82baef10281ba0af15c4ed1317729c2945378129"
+    },
+    {
+     "name": "dist/dashcam_100.part009",
+     "size": 9437184,
+     "sha256": "b8c91aa235ab3f5835fcdc33c6804f7ecd916e31bbe22f345af7e288d34dc8e8"
+    },
+    {
+     "name": "dist/dashcam_100.part010",
+     "size": 5677063,
+     "sha256": "c45e3c7af0fd4658a6d5e92d40057b4b27801f9faf9b4336ab71db94be59d321"
+    }
+   ]
+  },
+  "doccompare": {
+   "saveAs": "VALUES Doc Compare Setup (1.0.1).exe",
+   "version": "2026-12-14 v1.0.1",
+   "totalSize": 89100669,
+   "sha256": "967e60bd0f1c1805ab457a25cf67fafa20a6ddccfc8f3dae5d47ea2838a961eb",
+   "parts": [
+    {
+     "name": "dist/doccompare_101.part000",
+     "size": 9437184,
+     "sha256": "bc48b53f6bf9d0be55ce7fcfb4bc65666d865d3e19fb8a0947fd1f48fada7958"
+    },
+    {
+     "name": "dist/doccompare_101.part001",
+     "size": 9437184,
+     "sha256": "b3c5f9578e8c8aece83d9bc769022afad1d918a7e4aa21fac54ebc97cc675b77"
+    },
+    {
+     "name": "dist/doccompare_101.part002",
+     "size": 9437184,
+     "sha256": "2edfdcf63c998cfad69bb1dcfbb5cbb84f1d5bf199e1f0a832369cbe00dcf1d6"
+    },
+    {
+     "name": "dist/doccompare_101.part003",
+     "size": 9437184,
+     "sha256": "f20255be895dfc0b8813cd80a7ecfde8624a8e32794bef6b777e13d438e5c75c"
+    },
+    {
+     "name": "dist/doccompare_101.part004",
+     "size": 9437184,
+     "sha256": "2c52f681482764e6b74b14db628d0f69e98f90e0d8d134b8812a89f7bc5d215c"
+    },
+    {
+     "name": "dist/doccompare_101.part005",
+     "size": 9437184,
+     "sha256": "8a21de05ea869d2d4e0f46b84368aab6b8fdb6873cd4431002fd7d5fba8d75c1"
+    },
+    {
+     "name": "dist/doccompare_101.part006",
+     "size": 9437184,
+     "sha256": "92fbe658bf76bf75922b4b3c269491a378d3216dadc0dddc437d2dc625b9acb7"
+    },
+    {
+     "name": "dist/doccompare_101.part007",
+     "size": 9437184,
+     "sha256": "e02d60f459da1aeba929acc68a824b53f48468c68698aca15a881c9afe4e5ecc"
+    },
+    {
+     "name": "dist/doccompare_101.part008",
+     "size": 9437184,
+     "sha256": "f35849e0fcefc0e8001fa7d4362dd04166c92bde8e020b40fc395f6a9cdf258b"
+    },
+    {
+     "name": "dist/doccompare_101.part009",
+     "size": 4166013,
+     "sha256": "bbe939b8b070cd04fb28aa338c64b52b98144778d87aa7ecb2fcb49d069714cd"
+    }
+   ]
+  },
+  "docbundle": {
+   "saveAs": "VALUES Doc Bundle Setup (1.0.0).exe",
+   "version": "2026-12-14 v1.0.0",
+   "totalSize": 91969558,
+   "sha256": "909fcc6e1178a49ffdbbff9301370e7e9b88d26185b3e6f532b9e0b726e02b41",
+   "parts": [
+    {
+     "name": "dist/docbundle_100.part000",
+     "size": 9437184,
+     "sha256": "3e7c3ce9eab59e4de033fa6a78b1d35a3b8941c69c6c970800c99b07060a93d4"
+    },
+    {
+     "name": "dist/docbundle_100.part001",
+     "size": 9437184,
+     "sha256": "fecc6ee2afa1cf6fc60b10c2c0d50e3edd9acb6531f595fcddeabeb1cc9c36ac"
+    },
+    {
+     "name": "dist/docbundle_100.part002",
+     "size": 9437184,
+     "sha256": "78d6c73121d16f63c5ff7568a114c10c5f7499f5e8cfcf225dfdc4197339f32a"
+    },
+    {
+     "name": "dist/docbundle_100.part003",
+     "size": 9437184,
+     "sha256": "b242ebb9d0ea9dc405132b36d3dce815fed78d4ae7ae56f1dba1df6c54ce6bc8"
+    },
+    {
+     "name": "dist/docbundle_100.part004",
+     "size": 9437184,
+     "sha256": "a22be218e644c31389f784c5fbf623668cad272b9ca86f78aea71a194fa47e20"
+    },
+    {
+     "name": "dist/docbundle_100.part005",
+     "size": 9437184,
+     "sha256": "5cfcd56a415a5f25b07d32d053412cbef12c6bf53c85fa3c38b58a7e00d83666"
+    },
+    {
+     "name": "dist/docbundle_100.part006",
+     "size": 9437184,
+     "sha256": "c333b2d7cfa51ab69e85d22a5c84a0bc20631de2d77a48affd3816d6a200d4c3"
+    },
+    {
+     "name": "dist/docbundle_100.part007",
+     "size": 9437184,
+     "sha256": "f30839ccf8f2609efbcee23da1c6c7e875c34449a7412e29d15bfae98b581c64"
+    },
+    {
+     "name": "dist/docbundle_100.part008",
+     "size": 9437184,
+     "sha256": "6793c3694fe130ada920010245ffdc435486d600502d36e94b5ddc5b5b65765a"
+    },
+    {
+     "name": "dist/docbundle_100.part009",
+     "size": 7034902,
+     "sha256": "ea3430cae7f4e170a550e8082348b575b164b8a36036372e90b8ada2e6b510f5"
+    }
+   ]
   }
  }
 }
