@@ -1289,69 +1289,6 @@
     }
    ]
   },
-  "dashcam": {
-   "saveAs": "VALUES Dashcam Player Setup (1.0.1).exe",
-   "version": "2026-12-23 v1.0.1",
-   "totalSize": 99779627,
-   "sha256": "a80a5a084497a4f1b6ddbc5b3de0a2be9f5a206a75f72b786238e27197561400",
-   "parts": [
-    {
-     "name": "dist/dashcam_101.part000",
-     "size": 9437184,
-     "sha256": "803d1a7d945add1cb9c11b78fdf76a03a6164af14720be821be2bd090d4ad4ba"
-    },
-    {
-     "name": "dist/dashcam_101.part001",
-     "size": 9437184,
-     "sha256": "f049e8ef2fb474d57e2f76231de22b36586c2e7344677d08aaf0e6295476faec"
-    },
-    {
-     "name": "dist/dashcam_101.part002",
-     "size": 9437184,
-     "sha256": "bea965a89ec813a5f14967a472809fbdedc5bd1574094a40e97b42aed1de2adc"
-    },
-    {
-     "name": "dist/dashcam_101.part003",
-     "size": 9437184,
-     "sha256": "2aa36d734514187154dc9296b1605f3b4e918ed4cd1af21dc11b0724400be944"
-    },
-    {
-     "name": "dist/dashcam_101.part004",
-     "size": 9437184,
-     "sha256": "32830cfec659415f98639df0f19aabfd9b4f81dc77afa66fedcae032f1585e6e"
-    },
-    {
-     "name": "dist/dashcam_101.part005",
-     "size": 9437184,
-     "sha256": "469277513b63555ee7b7c6daaca4daf35bbd9787f4465265e7d806578c2ab57c"
-    },
-    {
-     "name": "dist/dashcam_101.part006",
-     "size": 9437184,
-     "sha256": "1fd14b7558828ba2709194154b4843aa8fa8f5fd641a2a34b445100a5521b604"
-    },
-    {
-     "name": "dist/dashcam_101.part007",
-     "size": 9437184,
-     "sha256": "6c2f12fd98861af943543d78b75f1cdf7081d8429ff443847474bb4b6530a04a"
-    },
-    {
-     "name": "dist/dashcam_101.part008",
-     "size": 9437184,
-     "sha256": "71ff517a94807cd40ab2da83ebf3d75c10db14d80ed4dfcab44499fe0759def7"
-    },
-    {
-     "name": "dist/dashcam_101.part009",
-     "size": 9437184,
-     "sha256": "8b57ffdfa3b37d4f7fd586b1f7ee1bd22f3f55412023f2aec7e7ec5e533a9cb8"
-    },
-    {
-     "name": "dist/dashcam_101.part010",
-     "size": 5407787,
-     "sha256": "b7a1cc3eedc3d402a5a55509b0cd552860df31a6afc9f12a09f92d322ae8a813"
-    }
-   ]
-  },
   "doccompare": {
    "saveAs": "VALUES Doc Compare Setup (1.0.2).exe",
    "version": "2026-12-23 v1.0.2",
