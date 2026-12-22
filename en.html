@@ -201,10 +201,6 @@ so you can compare the two numbers. I answer personally.
 
 <h3 class="cat"><span>📄 Documents &amp; paperwork</span><small>Hangul, Word, PDF and Excel, all day long</small></h3>
 <div class="grid">
-<div class="tool" id="p-pdfgrab"><span class="em">📊</span><h3>Table Grabber</h3><p><b>Pulls the tables out of your PDFs into one Excel file — on your own computer.</b></p>
-<details class="more"><summary>More details</summary><p>Every easy tool for this uploads your file to somebody's server and charges per page (about $39 a month); the free ones need Python (Camelot) or a template per layout (Tabula). Drop in a whole folder, see a <b>preview of every table found</b>, tick the ones you want, and get them as one sheet per table, all in one sheet, or one sheet per PDF — each marked with the PDF and page it came from. Your originals are only read, never changed, and nothing leaves your machine. A scanned (photo) PDF has no text, so no table can be pulled out: it tells you that plainly instead of handing you an empty sheet.</p></details>
-<span class="price">$34.90 / year <small>about $2.91 a month · ₩49,000 · full refund within 14 days, no questions · cancel anytime</small></span>
-<a class="go" href="javascript:void(0)" onclick="payWithPaddle('pdfgrab','y')">Buy yearly</a></div>
 <div class="tool" id="p-stampcut"><span class="em">🔴</span><h3>Stamp Cutter <small style="font-size:12px;color:#C0684A">new</small></h3><p><b>Cuts a red seal or a signature off a scan or a phone photo as a clean see-through picture, and stamps it onto your PDF.</b></p>
 <details class="more"><summary>More details</summary><p>Word's and Hangul's &ldquo;set transparent colour&rdquo; keeps the black print that runs under the seal, plus some of the paper. We measured it on a real seal register: their way kept the seal and <b>all of the black print under it</b>; Stamp Cutter kept <b>100% of the seal ink and 0% of the print and paper</b>. It finds red seals by itself, straightens a tilted one, and lets you set the width in millimetres. A phone photo with a shadow across the paper works too (simple cut-by-brightness left 77% of the shadowed paper; ours 0%). Then pick a PDF or picture and it stamps the seal where you say, as a new file. Your originals are never changed and nothing leaves your computer. English and Korean screens. <b>Free trial: 3 saves, same quality.</b></p></details>
 <span class="price">$14.90 / year <small>about $1.24 a month · ₩19,000 · full refund within 14 days, no questions · cancel anytime</small></span>
@@ -303,7 +299,7 @@ The summarising happens <b>on your own computer</b> — no AI service, no server
 
 
 <div class="howbuy" id="everything">
-<b>🧡 VALUES Everything:</b> every paid Windows tool on this page — all twenty, including Interpreter Desk — plus every room in the <a href="ai/en.html">AI Store</a>, for <b>$10.99 a month (₩14,900)</b> or <b>$109.90 a year</b>. Bought one by one the twenty would cost about $423 a year. <span style="opacity:.75">(Capture Crayons, PDF Mending Kit, Folder Keeper and Name Tagger stay free for everyone. Automation Assistant and AI Office Worker are sold separately.)</span><br>
+<b>🧡 VALUES Everything:</b> every paid Windows tool on this page — all nineteen, including Interpreter Desk — plus every room in the <a href="ai/en.html">AI Store</a>, for <b>$10.99 a month (₩14,900)</b> or <b>$109.90 a year</b>. Bought one by one the nineteen would cost about $388 a year. <span style="opacity:.75">(Capture Crayons, PDF Mending Kit, Folder Keeper and Name Tagger stay free for everyone. Automation Assistant and AI Office Worker are sold separately.)</span><br>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('bundle')">Subscribe monthly</a> <a class="go line" href="javascript:void(0)" onclick="payWithPaddle('bundle','y')">Yearly $109.90</a>
 <br><br>
 <b>How international orders work:</b> card checkout above is powered by Paddle and works with international cards.
@@ -406,7 +402,6 @@ const PADDLE_PRICES = {
     money: "pri_01m7rtd2tv6grqdew30084cbn3",
   bisu:      "pri_01m40d0s3p0xqzp57e5n8dezj9",
   garifile:  "pri_01m7rtd2tv6grqdew30084cbn3",
-  pdfgrab:   "pri_01m7rtd3fhy6e8ngwknxjkx2dj",
   moahwp:    "pri_01m7rtd2tv6grqdew30084cbn3",
   gongmun:   "pri_01m7rtcq03pqeem2qggdtr0zg0",
   counter:   "pri_01m7rtcq03pqeem2qggdtr0zg0",
@@ -430,7 +425,7 @@ const PADDLE_PRICES = {
 };
 // [2026-11-19] Every paid tool is a plan (Small / Standard / Large / Everything). [2026-11-25] Small/Standard/Large: yearly only.
 const PLAN_YEAR = {small:"pri_01m7rtd2ghjhas1egcr0pej0qg",normal:"pri_01m7rtd35cc7xam5tzcbhbcnhj",large:"pri_01m7rtd3sy4ayk26fxgrw2ash6",all:"pri_01m7rtd4ejjm1b7ttq9wea7cgc"};
-const TOOL_PLAN = {garden:["small","garden"],handwrite:["small","handwrite"],counter:["small","register"],proofbox:["small","proofbox"],quick:["small","quick"],gongmun:["small","gongmun"],stampcut:["small","stampcut"],merger:["normal","merge"],formfiller:["normal","formfill"],booking:["normal","reservation"],scanlike:["normal","scanlike"],listcompare:["normal","compare"],moahwp:["normal","moahwp"],garifile:["normal","garifile"],money:["normal","money"],songfactory:["normal","songfactory"],pdfgrab:["large","pdfgrab"],hoeuirok:["large","hoeuirok"],settle:["large","settle"],translator_basic:["large","translator"],translator_all:["large","translator"],bundle:["all","all"]};
+const TOOL_PLAN = {garden:["small","garden"],handwrite:["small","handwrite"],counter:["small","register"],proofbox:["small","proofbox"],quick:["small","quick"],gongmun:["small","gongmun"],stampcut:["small","stampcut"],merger:["normal","merge"],formfiller:["normal","formfill"],booking:["normal","reservation"],scanlike:["normal","scanlike"],listcompare:["normal","compare"],moahwp:["normal","moahwp"],garifile:["normal","garifile"],money:["normal","money"],songfactory:["normal","songfactory"],hoeuirok:["large","hoeuirok"],settle:["large","settle"],translator_basic:["large","translator"],translator_all:["large","translator"],bundle:["all","all"]};
 
 Paddle.Initialize({ token: PADDLE_CLIENT_TOKEN });
 
