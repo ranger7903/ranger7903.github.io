@@ -78,35 +78,35 @@
    ]
   },
   "compare": {
-   "saveAs": "VALUES List Compare Setup (2.1.2).exe",
-   "version": "2026-12-13 v2.1.2",
-   "totalSize": 44869156,
-   "sha256": "56e2a5e2738c1112d50ad2b0716deddc06a74611ad3683c336d10c0a4a4c12e2",
+   "saveAs": "VALUES List Compare Setup (2.1.3).exe",
+   "version": "2026-12-23 v2.1.3",
+   "totalSize": 44663509,
+   "sha256": "1f3cce77031dd93434668b991feff3417f56dbf153f73ff5ab254bb8ad4caadb",
    "parts": [
     {
-     "name": "dist/compare_212.part000",
+     "name": "dist/compare_213.part000",
      "size": 9437184,
-     "sha256": "baa11886eeee2138d9a690ffd1ff36c2c6ad3e4d3e4c633ec881d55bd919b9a9"
+     "sha256": "039128c8bd13a3724c5daeb517611ca21be4c01cfeee0c21982b7b33e1ddc7b4"
     },
     {
-     "name": "dist/compare_212.part001",
+     "name": "dist/compare_213.part001",
      "size": 9437184,
-     "sha256": "e4da3638e75b35408be280d785aea70c8313e31fb7222911519bd61500bd4c6a"
+     "sha256": "e8e5ef0cbc40e11af8e23434712a88c241d47858f55e1963bba0617b29a356fd"
     },
     {
-     "name": "dist/compare_212.part002",
+     "name": "dist/compare_213.part002",
      "size": 9437184,
-     "sha256": "736e42895a50d595a02064077c49d4fa7d883a5d91e287f9071815f20fbd1cc5"
+     "sha256": "0a4f48e4689b75a054cd68aed2e0d16dcc9ea31ab1d753e24d634dd8cca42455"
     },
     {
-     "name": "dist/compare_212.part003",
+     "name": "dist/compare_213.part003",
      "size": 9437184,
-     "sha256": "fdd8a757619bbf828d50ff536995ccc11ccee839faf8e548cf00921cf5baf653"
+     "sha256": "8a8d98830fcb2dbbdfc2cd670d9a06da9f721482ea7ceba5ecaaad545e73d0f5"
     },
     {
-     "name": "dist/compare_212.part004",
-     "size": 7120420,
-     "sha256": "88563326945ea9116a7997f81bbd86051cf2b9b36065382c63d899952992f071"
+     "name": "dist/compare_213.part004",
+     "size": 6914773,
+     "sha256": "a55d28c17c1d61889936a357c2005e605c64bdca5089628f879be4534755ea01"
     }
    ]
   },
