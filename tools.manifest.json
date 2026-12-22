@@ -1290,65 +1290,65 @@
    ]
   },
   "dashcam": {
-   "saveAs": "VALUES Dashcam Player Setup (1.0.0).exe",
-   "version": "2026-12-13 v1.0.0",
-   "totalSize": 100048903,
-   "sha256": "98cbca6616cedb80230194e8f1cb5221c06fd3f1c0d6c0c2ea6046a1244282f7",
+   "saveAs": "VALUES Dashcam Player Setup (1.0.1).exe",
+   "version": "2026-12-23 v1.0.1",
+   "totalSize": 99779627,
+   "sha256": "a80a5a084497a4f1b6ddbc5b3de0a2be9f5a206a75f72b786238e27197561400",
    "parts": [
     {
-     "name": "dist/dashcam_100.part000",
+     "name": "dist/dashcam_101.part000",
      "size": 9437184,
-     "sha256": "1748f461faf9006c8398f32bb3c7d73896782a518cb186d12a245257ed6c02b4"
+     "sha256": "803d1a7d945add1cb9c11b78fdf76a03a6164af14720be821be2bd090d4ad4ba"
     },
     {
-     "name": "dist/dashcam_100.part001",
+     "name": "dist/dashcam_101.part001",
      "size": 9437184,
-     "sha256": "5209b613e97bd0b6da5aaae0c20e0392981b117764ea5b9677bdd135548a4726"
+     "sha256": "f049e8ef2fb474d57e2f76231de22b36586c2e7344677d08aaf0e6295476faec"
     },
     {
-     "name": "dist/dashcam_100.part002",
+     "name": "dist/dashcam_101.part002",
      "size": 9437184,
-     "sha256": "30590695c1ac818446bf576ccbc4c656ee2c29db8afd8155592617ea7b855643"
+     "sha256": "bea965a89ec813a5f14967a472809fbdedc5bd1574094a40e97b42aed1de2adc"
     },
     {
-     "name": "dist/dashcam_100.part003",
+     "name": "dist/dashcam_101.part003",
      "size": 9437184,
-     "sha256": "9d792fc2f7aa1479047243666b8dc91ee070cf905d5b7b01009306cadb70640d"
+     "sha256": "2aa36d734514187154dc9296b1605f3b4e918ed4cd1af21dc11b0724400be944"
     },
     {
-     "name": "dist/dashcam_100.part004",
+     "name": "dist/dashcam_101.part004",
      "size": 9437184,
-     "sha256": "36a00fc434b0b0f99d386ce266cc5eac0e543ed8de33731e8feca26c3afd258f"
+     "sha256": "32830cfec659415f98639df0f19aabfd9b4f81dc77afa66fedcae032f1585e6e"
     },
     {
-     "name": "dist/dashcam_100.part005",
+     "name": "dist/dashcam_101.part005",
      "size": 9437184,
-     "sha256": "efc2b9250973c10058358dbe2e786941d63c93fed3d6368cb7d3adfff2d4e587"
+     "sha256": "469277513b63555ee7b7c6daaca4daf35bbd9787f4465265e7d806578c2ab57c"
     },
     {
-     "name": "dist/dashcam_100.part006",
+     "name": "dist/dashcam_101.part006",
      "size": 9437184,
-     "sha256": "0d3c8c49ef05c0cd08609a52ae066ada1e83e2840c5500925d9d89ef3baec630"
+     "sha256": "1fd14b7558828ba2709194154b4843aa8fa8f5fd641a2a34b445100a5521b604"
     },
     {
-     "name": "dist/dashcam_100.part007",
+     "name": "dist/dashcam_101.part007",
      "size": 9437184,
-     "sha256": "686fa9331cfc682ef11b2b6f0a3bf500cf923228e52b553a97a4ee1cf8ade86b"
+     "sha256": "6c2f12fd98861af943543d78b75f1cdf7081d8429ff443847474bb4b6530a04a"
     },
     {
-     "name": "dist/dashcam_100.part008",
+     "name": "dist/dashcam_101.part008",
      "size": 9437184,
-     "sha256": "19ea475de68136710055601e82baef10281ba0af15c4ed1317729c2945378129"
+     "sha256": "71ff517a94807cd40ab2da83ebf3d75c10db14d80ed4dfcab44499fe0759def7"
     },
     {
-     "name": "dist/dashcam_100.part009",
+     "name": "dist/dashcam_101.part009",
      "size": 9437184,
-     "sha256": "b8c91aa235ab3f5835fcdc33c6804f7ecd916e31bbe22f345af7e288d34dc8e8"
+     "sha256": "8b57ffdfa3b37d4f7fd586b1f7ee1bd22f3f55412023f2aec7e7ec5e533a9cb8"
     },
     {
-     "name": "dist/dashcam_100.part010",
-     "size": 5677063,
-     "sha256": "c45e3c7af0fd4658a6d5e92d40057b4b27801f9faf9b4336ab71db94be59d321"
+     "name": "dist/dashcam_101.part010",
+     "size": 5407787,
+     "sha256": "b7a1cc3eedc3d402a5a55509b0cd552860df31a6afc9f12a09f92d322ae8a813"
     }
    ]
   },
