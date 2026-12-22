@@ -1081,30 +1081,90 @@
    ]
   },
   "stampcut": {
-   "saveAs": "VALUES-StampCutter-Setup-1.0.1.exe",
-   "version": "2026-11-19",
-   "totalSize": 36003765,
-   "sha256": "328394c47e47044e24100e9158759a26217799d2d2e7d0790b902fa553d1123d",
+   "saveAs": "VALUES Stamp Cutter Setup (1.1.4).exe",
+   "version": "2026-12-23 v1.1.4",
+   "totalSize": 55325827,
+   "sha256": "2ab55d83fc36f980a5cbf3b38464227bdb8cf455861f18bbb4a73312d67502e8",
    "parts": [
     {
-     "name": "dist/stampcut_1119.part000",
-     "size": 9437184,
-     "sha256": "feb2882281d1509266c585ec3b4fc9213d58dd69c5124eb9d8ce357280679b38"
+     "name": "dist/stampcut_114.part000",
+     "size": 3600000,
+     "sha256": "711f81d9273e29ed8c1198ed972c89d79cb6f7a4c05e48d02652d4292a04fe8b"
     },
     {
-     "name": "dist/stampcut_1119.part001",
-     "size": 9437184,
-     "sha256": "8f13307e5a2160400e592b2d6c5e3466e4c89f148dc1ac42d63695e4b28cfb5f"
+     "name": "dist/stampcut_114.part001",
+     "size": 3600000,
+     "sha256": "cc1c411dd30d3ab1441739ff24a0532a75f079144fb83b0e1d600adc9ad2ec25"
     },
     {
-     "name": "dist/stampcut_1119.part002",
-     "size": 9437184,
-     "sha256": "32d2e4ccfe35711199a2564fd057ff1e505815bf3a5a1fcbe613d9a4b1ca12f6"
+     "name": "dist/stampcut_114.part002",
+     "size": 3600000,
+     "sha256": "45343747192784c6e54233addaf91eea7935b5cf772e80e1226e915ccb4ef5ab"
     },
     {
-     "name": "dist/stampcut_1119.part003",
-     "size": 7692213,
-     "sha256": "6f732d3129ed2f3492db5b7e62afd030c197a83c83d8eb4be849a79584f01c01"
+     "name": "dist/stampcut_114.part003",
+     "size": 3600000,
+     "sha256": "15f18c41535bbfd7a89da726dd11590dfa6f5e73c1d6b89a238f8b61705d471d"
+    },
+    {
+     "name": "dist/stampcut_114.part004",
+     "size": 3600000,
+     "sha256": "d752b0b548122be123098156766398a8916a8c0b55425e630f5558ae141f4c84"
+    },
+    {
+     "name": "dist/stampcut_114.part005",
+     "size": 3600000,
+     "sha256": "5b1232e7dcdb51ff56df9cb2921bbe9a2e8f98ea912faed8e0d2fc2887c449df"
+    },
+    {
+     "name": "dist/stampcut_114.part006",
+     "size": 3600000,
+     "sha256": "982cfe5ca032969cfdc2a4f63da980e98a7814a307d4125bbe2b5ba8d823337c"
+    },
+    {
+     "name": "dist/stampcut_114.part007",
+     "size": 3600000,
+     "sha256": "f38e6ae2f14d9fae222a7e0383fcda6ffa0fc5a8cc8463ea635dc158d2c6379f"
+    },
+    {
+     "name": "dist/stampcut_114.part008",
+     "size": 3600000,
+     "sha256": "4bc35f2019080510ff719bf2aa18241a854246d5f490f697059de832c6782e0d"
+    },
+    {
+     "name": "dist/stampcut_114.part009",
+     "size": 3600000,
+     "sha256": "7a3da8c1c5ab35836fde326f6d005ff73f59215c0adafa90079b5009ae762ee4"
+    },
+    {
+     "name": "dist/stampcut_114.part010",
+     "size": 3600000,
+     "sha256": "d3bf2deda34df2bb162c1d5885bba35b5de9b95d35be2a3ae72e63bd8d89bdd7"
+    },
+    {
+     "name": "dist/stampcut_114.part011",
+     "size": 3600000,
+     "sha256": "be882fb8ea1bbc53f812763426c696396f70e9e7dc93fb5c824f185fb5825b06"
+    },
+    {
+     "name": "dist/stampcut_114.part012",
+     "size": 3600000,
+     "sha256": "356b3c6a7d8caf16faeed405ad854814d829d425c73a792c571cb7a93a677365"
+    },
+    {
+     "name": "dist/stampcut_114.part013",
+     "size": 3600000,
+     "sha256": "bbed29725f7082bad4d51a8ab5f62e06852c989f2c178d7c33c002ca038e02ba"
+    },
+    {
+     "name": "dist/stampcut_114.part014",
+     "size": 3600000,
+     "sha256": "18f20418f5f7983848306a23ac2324e08e5e3e832c9529618d4ed7d411fd95f2"
+    },
+    {
+     "name": "dist/stampcut_114.part015",
+     "size": 1325827,
+     "sha256": "aa56f10a67f39c28d11c0288ec430549ef8f3588585bccdc7f3f71adac2f0f29"
     }
    ]
   },
