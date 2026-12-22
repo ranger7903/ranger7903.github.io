@@ -111,35 +111,35 @@
    ]
   },
   "settle": {
-   "saveAs": "VALUES Settlement Checker Setup (2.0.0).exe",
-   "version": "2026-12-13 v2.0.0",
-   "totalSize": 44951422,
-   "sha256": "fea49ae0ac30b78f2998c9ba0aa932fa69a6a0fd15f4715969b6258388f3c2ea",
+   "saveAs": "VALUES Settlement Checker Setup (2.0.1).exe",
+   "version": "2026-12-23 v2.0.1",
+   "totalSize": 44794110,
+   "sha256": "fa2a55465652548fa8b55af23cc1f8b2d36f4378b98838974174eb6a6e550270",
    "parts": [
     {
-     "name": "dist/settle_200.part000",
+     "name": "dist/settle_201.part000",
      "size": 9437184,
-     "sha256": "6fb7e3b81fb7a698df6d7ad80779d76781b1d502d454cc7fd2db74b3d382647a"
+     "sha256": "9ce136ee90c16934e490dfc8590c89f1622ba5ac5b393fde0e47fd5c0c5967ad"
     },
     {
-     "name": "dist/settle_200.part001",
+     "name": "dist/settle_201.part001",
      "size": 9437184,
-     "sha256": "d92273bc9b8590c39827d27eb07ace67d32ed281eed7558fff0816ec1ec80f6a"
+     "sha256": "ae7c8ab8a17f4df83d5ea08e13877ab952d46088178695bfbfccdfd64d5ee4f0"
     },
     {
-     "name": "dist/settle_200.part002",
+     "name": "dist/settle_201.part002",
      "size": 9437184,
-     "sha256": "345b132c56d1130e5ba03334a34586d31b20316b0401573bd722763c4f882300"
+     "sha256": "700c3e597389c252a673d4c4fb079aeb9f83901fbdddcb42c306799a2c680a12"
     },
     {
-     "name": "dist/settle_200.part003",
+     "name": "dist/settle_201.part003",
      "size": 9437184,
-     "sha256": "46ff0df19ce5677535aba6f221cf3ae81e31c558ff54c391faf5c960bf314c10"
+     "sha256": "19f87afe1fac2feaedb72f5072a25323eaf913d543a6507227d73e957da73c91"
     },
     {
-     "name": "dist/settle_200.part004",
-     "size": 7202686,
-     "sha256": "d6a38c7b50d6e63d0741ea378a7d71674c4adaf30e665912eb104d5d6523191c"
+     "name": "dist/settle_201.part004",
+     "size": 7045374,
+     "sha256": "8769e40f60490a97ea58f17fa74dad1a9ea88cf00a6061d489d3b5803292c574"
     }
    ]
   },
