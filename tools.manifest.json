@@ -111,30 +111,35 @@
    ]
   },
   "settle": {
-   "saveAs": "밸류스 정산 대조기.zip",
-   "version": "2026-11-19",
-   "totalSize": 33319202,
-   "sha256": "d73e497c94c70bbde2d073aa860e4055246b301ed1ccd4c9e489ed36de4091f6",
+   "saveAs": "VALUES Settlement Checker Setup (2.0.0).exe",
+   "version": "2026-12-13 v2.0.0",
+   "totalSize": 44951422,
+   "sha256": "fea49ae0ac30b78f2998c9ba0aa932fa69a6a0fd15f4715969b6258388f3c2ea",
    "parts": [
     {
-     "name": "dist/settle_1119.part000",
+     "name": "dist/settle_200.part000",
      "size": 9437184,
-     "sha256": "c47a386202786e9e6f4186afdc83476e8cc6265cc6c913b4e5aeb3c5b144cea1"
+     "sha256": "6fb7e3b81fb7a698df6d7ad80779d76781b1d502d454cc7fd2db74b3d382647a"
     },
     {
-     "name": "dist/settle_1119.part001",
+     "name": "dist/settle_200.part001",
      "size": 9437184,
-     "sha256": "8f4fdf8c67f733c3036e970fcbcc1ed7da99518c270ec60dfe2f4f94d73cff15"
+     "sha256": "d92273bc9b8590c39827d27eb07ace67d32ed281eed7558fff0816ec1ec80f6a"
     },
     {
-     "name": "dist/settle_1119.part002",
+     "name": "dist/settle_200.part002",
      "size": 9437184,
-     "sha256": "acc6a2de19a3af58c2fccf06de8a0e5daeb0bc9ead7f3d01eab17ad32ac48a1e"
+     "sha256": "345b132c56d1130e5ba03334a34586d31b20316b0401573bd722763c4f882300"
     },
     {
-     "name": "dist/settle_1119.part003",
-     "size": 5007650,
-     "sha256": "203fff74592d786e995d54c369ddd7b4d058760cfa6443d95146ee7dd1f341d0"
+     "name": "dist/settle_200.part003",
+     "size": 9437184,
+     "sha256": "46ff0df19ce5677535aba6f221cf3ae81e31c558ff54c391faf5c960bf314c10"
+    },
+    {
+     "name": "dist/settle_200.part004",
+     "size": 7202686,
+     "sha256": "d6a38c7b50d6e63d0741ea378a7d71674c4adaf30e665912eb104d5d6523191c"
     }
    ]
   },
