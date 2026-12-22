@@ -1,0 +1,10 @@
+{
+ "transcribe": {
+  "version": "1.2.1",
+  "page": "https://valuestools.kr/transcribe.html"
+ },
+ "listcompare": {
+  "version": "2.1.2",
+  "page": "https://valuestools.kr/free-en.html"
+ }
+}

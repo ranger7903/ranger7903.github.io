@@ -78,40 +78,35 @@
    ]
   },
   "compare": {
-   "saveAs": "밸류스 스마트 명단대조기 설치.exe",
-   "version": "2026-11-19",
-   "totalSize": 56394517,
-   "sha256": "78a2504a89dc9f71328800fb667f87125c21da44cd565850db7b7809b425f6db",
+   "saveAs": "VALUES List Compare Setup (2.1.2).exe",
+   "version": "2026-12-13 v2.1.2",
+   "totalSize": 44869156,
+   "sha256": "56e2a5e2738c1112d50ad2b0716deddc06a74611ad3683c336d10c0a4a4c12e2",
    "parts": [
     {
-     "name": "dist/compare_1119.part000",
+     "name": "dist/compare_212.part000",
      "size": 9437184,
-     "sha256": "2bd620846771685b83f9667ba88e77fff476a7e529b06cb8b8561b5be54bf7e5"
+     "sha256": "baa11886eeee2138d9a690ffd1ff36c2c6ad3e4d3e4c633ec881d55bd919b9a9"
     },
     {
-     "name": "dist/compare_1119.part001",
+     "name": "dist/compare_212.part001",
      "size": 9437184,
-     "sha256": "8d169917652652f5ab5cb4d6211cfabc80a9a88c4fe15f49995068001f5b1ed8"
+     "sha256": "e4da3638e75b35408be280d785aea70c8313e31fb7222911519bd61500bd4c6a"
     },
     {
-     "name": "dist/compare_1119.part002",
+     "name": "dist/compare_212.part002",
      "size": 9437184,
-     "sha256": "62cb72fddc27b9b044986f7b9d7931a0a7da3ba552e7bf9c2ca5cc1217ab77eb"
+     "sha256": "736e42895a50d595a02064077c49d4fa7d883a5d91e287f9071815f20fbd1cc5"
     },
     {
-     "name": "dist/compare_1119.part003",
+     "name": "dist/compare_212.part003",
      "size": 9437184,
-     "sha256": "ce1aef5d2d674a28dcfd119adc53e97617367ff5bf757c7bb3f2e70bf8ae0556"
+     "sha256": "fdd8a757619bbf828d50ff536995ccc11ccee839faf8e548cf00921cf5baf653"
     },
     {
-     "name": "dist/compare_1119.part004",
-     "size": 9437184,
-     "sha256": "c962ab0f35e7ed4ba6c21354a1e5900377da33bcc34ae9fee6826b85e7b8f64a"
-    },
-    {
-     "name": "dist/compare_1119.part005",
-     "size": 9208597,
-     "sha256": "b52ee89db41ea1a1431e3f964af3ae40cd56292f2c4e6beb909a2174aaf4b8c7"
+     "name": "dist/compare_212.part004",
+     "size": 7120420,
+     "sha256": "88563326945ea9116a7997f81bbd86051cf2b9b36065382c63d899952992f071"
     }
    ]
   },
@@ -1123,6 +1118,159 @@
      "name": "dist/scanlike_1119.part003",
      "size": 5478934,
      "sha256": "8807c056f6631720db32949b1e6193f9d1342f0077f605323fc74e186e2699e4"
+    }
+   ]
+  },
+  "transcribe": {
+   "saveAs": "밸류스 받아쓰기 설치 (1.2.1).exe",
+   "version": "2026-12-12 v1.2.1",
+   "totalSize": 268016916,
+   "sha256": "bed026df0939d201f13a88dadb8633acd8b6c366dc29f53000856f4584fd0d47",
+   "parts": [
+    {
+     "name": "dist/transcribe_121.part000",
+     "size": 9437184,
+     "sha256": "21cf35889fba9ebd85b8bc8593b5ec1ead823b3e3adb4f56a7e275fe9bf4eae8"
+    },
+    {
+     "name": "dist/transcribe_121.part001",
+     "size": 9437184,
+     "sha256": "aee18e7aaf2cb5481e2141a4660747df0d7734814c36f176b386eaff7fa40fcb"
+    },
+    {
+     "name": "dist/transcribe_121.part002",
+     "size": 9437184,
+     "sha256": "5b4f6dcd89e5b9b9f0cb6c3dbbaaf1e5cc45de565d4ab1653508e45729125412"
+    },
+    {
+     "name": "dist/transcribe_121.part003",
+     "size": 9437184,
+     "sha256": "b0050fc4707545d5caee022d74b30a2e48ba074071ba3da273865a0ac6a5d43b"
+    },
+    {
+     "name": "dist/transcribe_121.part004",
+     "size": 9437184,
+     "sha256": "91f38e7b309ee0f0a5548e1e45f6a0f7c40f2838e1e4cee38ae3920043990a85"
+    },
+    {
+     "name": "dist/transcribe_121.part005",
+     "size": 9437184,
+     "sha256": "2c07b0ea7d7712623efbfacb330467a1509f68b398415372c0939de2178dcecc"
+    },
+    {
+     "name": "dist/transcribe_121.part006",
+     "size": 9437184,
+     "sha256": "33f1627a205aaed3b4b1af39edbb4181b0385decfef3db5240d21ef12c409bf5"
+    },
+    {
+     "name": "dist/transcribe_121.part007",
+     "size": 9437184,
+     "sha256": "5500f3df0c8202a9f338d793bb3ca8bf847fd988523b14a3e884ea06cae56f44"
+    },
+    {
+     "name": "dist/transcribe_121.part008",
+     "size": 9437184,
+     "sha256": "cf197df58a58e37b1488648a6bffe260aa8944165e7898369c5b9a66922b0b6e"
+    },
+    {
+     "name": "dist/transcribe_121.part009",
+     "size": 9437184,
+     "sha256": "9a808435744a45ed17d96885fe962f4dcdf7e76dba1b5ff7cc23eadd4f993c74"
+    },
+    {
+     "name": "dist/transcribe_121.part010",
+     "size": 9437184,
+     "sha256": "f8dcebd0fd96636af9bcb33298d39c598e1b2002277b6daa286303505e27c5aa"
+    },
+    {
+     "name": "dist/transcribe_121.part011",
+     "size": 9437184,
+     "sha256": "4f02e94bc651349fb11e02c06fdd31bc26621bd28f389c67a5c415fc6a082f4b"
+    },
+    {
+     "name": "dist/transcribe_121.part012",
+     "size": 9437184,
+     "sha256": "6a64d019715470a996677da05fe7da8a9c5f4685862540cbf6838f6edd61e4f0"
+    },
+    {
+     "name": "dist/transcribe_121.part013",
+     "size": 9437184,
+     "sha256": "ab1fff31ce6bd2b00f11ea2b793ce59a85bacf37a2882350865bfe2bd77faf29"
+    },
+    {
+     "name": "dist/transcribe_121.part014",
+     "size": 9437184,
+     "sha256": "4ba90e9e1ea631267f19bf078f7cc56f990921e962679992a53162a036e7c14b"
+    },
+    {
+     "name": "dist/transcribe_121.part015",
+     "size": 9437184,
+     "sha256": "cb55df47eaad62d55ef578e1b8e314fa858c2484bc1429f608e014d28c88f9b4"
+    },
+    {
+     "name": "dist/transcribe_121.part016",
+     "size": 9437184,
+     "sha256": "a9ea59c916335856f37e670d947a795bd4c00ed9487d6a86a575be7f0fe5e867"
+    },
+    {
+     "name": "dist/transcribe_121.part017",
+     "size": 9437184,
+     "sha256": "758f959867eebcf47d27713912f6a0bdc4924cef55e885c517ba52a1a3d51590"
+    },
+    {
+     "name": "dist/transcribe_121.part018",
+     "size": 9437184,
+     "sha256": "187e37910eba2a5bb3de02a3c852f530b7176a86d77673f87e646b80e03c9c45"
+    },
+    {
+     "name": "dist/transcribe_121.part019",
+     "size": 9437184,
+     "sha256": "ecb973d703c62120df8b1b9294c2cb5581c34bdd8a0ebba19ec6fac242f37bc2"
+    },
+    {
+     "name": "dist/transcribe_121.part020",
+     "size": 9437184,
+     "sha256": "cff51c41f14aec5c8ec857896de5ec21148ecc23d90886d66de8ae8fc5d75d0b"
+    },
+    {
+     "name": "dist/transcribe_121.part021",
+     "size": 9437184,
+     "sha256": "bdfd0e4690dbe792e9b56fd99ecafed525817b4791f63d217720aa93cdbc91dc"
+    },
+    {
+     "name": "dist/transcribe_121.part022",
+     "size": 9437184,
+     "sha256": "b4c38f13d2226801fe2796070734f3a3776c23291d69c36702723b2ff8d2a629"
+    },
+    {
+     "name": "dist/transcribe_121.part023",
+     "size": 9437184,
+     "sha256": "52e09c4e94efb367b48d7581433602fdf5fd955cdedc16be077bda678b0a358e"
+    },
+    {
+     "name": "dist/transcribe_121.part024",
+     "size": 9437184,
+     "sha256": "a2c4c07aca4b0f30fa76fde101bb5af69616b64c9c64520ccd0ed449ac20fdb2"
+    },
+    {
+     "name": "dist/transcribe_121.part025",
+     "size": 9437184,
+     "sha256": "d29f0f705304ed0f5e1bfc578601db1126e6e9916c6e6dd6367563db4a6d8af7"
+    },
+    {
+     "name": "dist/transcribe_121.part026",
+     "size": 9437184,
+     "sha256": "cba35a3130c71e47ab78c2c8f153259b3a4ec968d71d295830ddf046044529e0"
+    },
+    {
+     "name": "dist/transcribe_121.part027",
+     "size": 9437184,
+     "sha256": "0d4e6e09d7cd1c173ac9576485fdc3d8f600821d95fd0a1448f79d36ef881897"
+    },
+    {
+     "name": "dist/transcribe_121.part028",
+     "size": 3775764,
+     "sha256": "af822dfe82252eb820421657f73bd0c88f0eac48e2a19e15a0a6a80bce268bf1"
     }
    ]
   }
