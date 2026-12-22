@@ -1030,35 +1030,35 @@
    ]
   },
   "proofbox": {
-   "saveAs": "VALUES Proof Box Setup (1.1.1).exe",
-   "version": "2026-12-22 v1.1.1",
-   "totalSize": 39969456,
-   "sha256": "afd5742c63c670b1b809cb6b3a35b9ce409f8d89617cc0bb8849a91b3960624a",
+   "saveAs": "VALUES Proof Box Setup (1.1.2).exe",
+   "version": "2026-12-23 v1.1.2",
+   "totalSize": 39977416,
+   "sha256": "8551c85bb783629363846ed518c354f97ed3000c1c88b19018e277bc3b21f3cf",
    "parts": [
     {
-     "name": "dist/proofbox_111.part000",
+     "name": "dist/proofbox_112.part000",
      "size": 9437184,
-     "sha256": "5a820e6b12530f0e49ee3f4f209c54621192a88eab3db5cc8fb1dfa7af248ca8"
+     "sha256": "f762481bddb6a604bdc9634cf92b666df813d8cd88364dc3688f0eeea8d72d09"
     },
     {
-     "name": "dist/proofbox_111.part001",
+     "name": "dist/proofbox_112.part001",
      "size": 9437184,
-     "sha256": "6cf8ea236be74244b014ce87ba1c7877f8d0407d3449158cf0b6550d1125693c"
+     "sha256": "066ade869d00c6b75c4fae2309d9214ce3248d2105210a2690bac675e68ad021"
     },
     {
-     "name": "dist/proofbox_111.part002",
+     "name": "dist/proofbox_112.part002",
      "size": 9437184,
-     "sha256": "cb4a8c7c53f8541390c6cd0c51a310ae3d82cbf64dcfb4858a28fbd1460fee39"
+     "sha256": "6cd0b3502d234c780aef2ddd0044bb78b65e38278134f5d5ecad9bdbfd131ade"
     },
     {
-     "name": "dist/proofbox_111.part003",
+     "name": "dist/proofbox_112.part003",
      "size": 9437184,
-     "sha256": "4ef73e3a43a0a412d9ade8d3260c40657046af6d65ca32d3f7cf360ff3517671"
+     "sha256": "f2c3c908a7d78f5409aa3547693743fb64a04badb930b378ecabbc3abfbab65f"
     },
     {
-     "name": "dist/proofbox_111.part004",
-     "size": 2220720,
-     "sha256": "090f2a068fa3d6db4aab2a12effefec14219f663e9d032451a60e0daf050676c"
+     "name": "dist/proofbox_112.part004",
+     "size": 2228680,
+     "sha256": "5cb090ba60a5c1de42b9ea06197595bead5005bfb3be9197898c6f82eef036ad"
     }
    ]
   },
