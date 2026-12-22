@@ -1,0 +1,9 @@
+/* VALUES look (app pages and web tools) 2026-12-22. Fonts and shapes only; colours are in each page. */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap");
+body, button, input, select, textarea, h1, h2, h3, h4{
+font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif !important;
+}
+body{letter-spacing:-.02em}
+h1, h2, h3{letter-spacing:-.035em}
+h1{font-weight:900 !important}
+h2, h3{font-weight:800 !important}

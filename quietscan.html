@@ -16,11 +16,11 @@
    · 서버·계정·분석 없음. 작업 중인 스캔은 이 브라우저(IndexedDB)에만.
 -->
 <link rel="manifest" href="quietscan_manifest.json">
-<meta name="theme-color" content="#2F5D50">
+<meta name="theme-color" content="#0B7A6E">
 <link rel="icon" href="quietscan_icon192.png">
 <script src="nacl.min.js"></script>
 <style>
-:root{--bg:#F5F6F3;--card:#fff;--ink:#22282A;--ink2:#5F6A6C;--line:#DDE3DE;--deep:#2F5D50;--deep2:#E4EEE9;--bad:#A8402F;--badbg:#F8E7E3;--ok:#3E6B43}
+:root{--bg:#F6F5F1;--card:#fff;--ink:#14171A;--ink2:#5B6470;--line:#E4E2DC;--deep:#0B7A6E;--deep2:#E8F3F1;--bad:#A8402F;--badbg:#F8E7E3;--ok:#3E6B43}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.45}
 main{max-width:620px;margin:0 auto;padding:12px 14px 60px}
@@ -86,7 +86,7 @@ input[type=text]{width:100%;font:inherit;font-size:16px;border:1px solid var(--l
 .doc .t span{font-size:13px;color:var(--ink2)}
 .doc .acts{display:flex;flex-direction:column;gap:5px;flex:none;width:92px}
 .doc .acts button{padding:6px 4px;font-size:14px}
-#toast{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:#22282A;color:#fff;border-radius:12px;padding:10px 14px;font-size:15px;max-width:92vw;display:none;gap:12px;align-items:center;z-index:10;box-shadow:0 4px 18px rgba(0,0,0,.3)}
+#toast{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:#14171A;color:#fff;border-radius:12px;padding:10px 14px;font-size:15px;max-width:92vw;display:none;gap:12px;align-items:center;z-index:10;box-shadow:0 4px 18px rgba(0,0,0,.3)}
 #toast button{background:none;border:1px solid #fff6;color:#fff;border-radius:8px;padding:4px 10px;font-size:14px}
 #busy{position:fixed;inset:0;background:rgba(245,246,243,.82);display:none;align-items:center;justify-content:center;z-index:9;font-size:17px;font-weight:600;color:var(--deep);text-align:center;padding:20px}
 .hide-input{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
@@ -97,6 +97,7 @@ ul.plain li{margin:4px 0}
   .side .hint{margin-top:0}
 }
 </style>
+<link rel="stylesheet" href="look-app.css?v=1">
 </head>
 <body>
 <main id="app"></main>
