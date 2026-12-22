@@ -1,0 +1,40 @@
+/* VALUES look (inner pages) 2026-12-22. Remove the look-in.css link in <head> to go back. */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap");
+:root, :root[data-theme="light"]{
+--cream:#F6F5F1; --cream-2:#FFFFFF; --cream-3:#EEECE6; --card:#FFFFFF;
+--line:#E4E2DC; --line-soft:#E4E2DC;
+--ink:#14171A; --ink-2:#5B6470; --ink-3:#7C8590; --ink2:#5B6470; --ink3:#7C8590; --mut:#5B6470;
+--terra:#0B7A6E; --terra-soft:#E8F3F1; --accent:#0B7A6E;
+--mustard:#F2B84B; --gold:#F2B84B; --sage:#3F6F8F; --sage-soft:#E6EEF3;
+--shadow:0 1px 2px rgba(20,23,26,.04);
+}
+@media (prefers-color-scheme: dark){
+:root:not([data-theme="light"]){
+--cream:#101417; --cream-2:#1A2025; --cream-3:#222A30; --card:#1A2025;
+--line:#2A3238; --line-soft:#2A3238;
+--ink:#F2F4F5; --ink-2:#A9B4BD; --ink-3:#87939D; --ink2:#A9B4BD; --ink3:#87939D; --mut:#A9B4BD;
+--terra:#2FA898; --terra-soft:#17342F; --accent:#2FA898;
+--mustard:#F2B84B; --gold:#F2B84B; --sage:#6FA3C4; --sage-soft:#1B2A33;
+--shadow:0 1px 2px rgba(0,0,0,.4);
+}
+}
+:root[data-theme="dark"]{
+--cream:#101417; --cream-2:#1A2025; --cream-3:#222A30; --card:#1A2025;
+--line:#2A3238; --line-soft:#2A3238;
+--ink:#F2F4F5; --ink-2:#A9B4BD; --ink-3:#87939D; --ink2:#A9B4BD; --ink3:#87939D; --mut:#A9B4BD;
+--terra:#2FA898; --terra-soft:#17342F; --accent:#2FA898;
+--mustard:#F2B84B; --gold:#F2B84B; --sage:#6FA3C4; --sage-soft:#1B2A33;
+--shadow:0 1px 2px rgba(0,0,0,.4);
+}
+body, button, input, select, textarea, h1, h2, h3, h4, .serif, .hand, .brand b, .eyebrow, .caption{
+font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif !important;
+}
+body{letter-spacing:-.02em}
+h1, h2, h3{letter-spacing:-.035em}
+h1{font-weight:900 !important}
+h2, h3{font-weight:800 !important}
+.stamp{font-size:0 !important;width:13px !important;height:13px !important;border:0 !important;border-radius:4px !important;
+background:var(--terra) !important;transform:none !important}
+.brand b{font-weight:900 !important;letter-spacing:-.03em}
+.tape, .deco{display:none !important}
+.vt상담단추{background:#0B7A6E !important;color:#fff !important;border-radius:14px !important}
