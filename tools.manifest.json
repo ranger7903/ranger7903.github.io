@@ -1502,6 +1502,144 @@
      "sha256": "5f5dd23f3c4de2aef483b540b3bc94a539bf5f1bb5f52ab5bb1a74b0aaeb1a3b"
     }
    ]
+  },
+  "cctv": {
+   "saveAs": "VALUES CCTV Setup (1.0.0).exe",
+   "version": "2026-12-23 v1.0.0",
+   "totalSize": 92946658,
+   "sha256": "dee27740566781c9bbef345958fc16e9e7becda18f2eefe3a096e4e73260ac15",
+   "parts": [
+    {
+     "name": "dist/cctv_100.part000",
+     "size": 3600000,
+     "sha256": "f6d188e3ad75debd27b10c247e0108fae3f75b54d375217aeabcb2945f78f0da"
+    },
+    {
+     "name": "dist/cctv_100.part001",
+     "size": 3600000,
+     "sha256": "d8f7531e9aca03458214eb9c79b540f1d2ceb73f459943b01448ddac12f0ffce"
+    },
+    {
+     "name": "dist/cctv_100.part002",
+     "size": 3600000,
+     "sha256": "6a5b629d6e64789aed205215eaabc0160c875e12f2f5f86be5d1f814419fdb85"
+    },
+    {
+     "name": "dist/cctv_100.part003",
+     "size": 3600000,
+     "sha256": "e6d0fd672d1c5a88b381222c59688b038278552abd381382f48f89e1fe52bac8"
+    },
+    {
+     "name": "dist/cctv_100.part004",
+     "size": 3600000,
+     "sha256": "52d717f1e4fb33d47cb20cd1207ce9efcca8b0757ddc7920a64e23c0a7f84414"
+    },
+    {
+     "name": "dist/cctv_100.part005",
+     "size": 3600000,
+     "sha256": "c73021e71814dc47d6197a6123e74cf5bbd84aa72f79325ac4fa44f956591e5b"
+    },
+    {
+     "name": "dist/cctv_100.part006",
+     "size": 3600000,
+     "sha256": "d9d64b438fa7211ba118ee585414ef56e00696d8821b460097da7d87163667a7"
+    },
+    {
+     "name": "dist/cctv_100.part007",
+     "size": 3600000,
+     "sha256": "bb019c71e5c88b628f7960a3b51e5de5017c836f2d92e2e0d5cd963b63092447"
+    },
+    {
+     "name": "dist/cctv_100.part008",
+     "size": 3600000,
+     "sha256": "32959eb5f670ec126fe04c5e8ccb6b72db43cfffe849f58906ded3797dcc5fb8"
+    },
+    {
+     "name": "dist/cctv_100.part009",
+     "size": 3600000,
+     "sha256": "08bfdbad9a987642bd28060b390f7d45b1e0f5ea98f0d9f436cf43f01c9c2f61"
+    },
+    {
+     "name": "dist/cctv_100.part010",
+     "size": 3600000,
+     "sha256": "81dd338adc8bee15d39ea8d6294e93b7e861dde256bb66d8b8ab584186f741fe"
+    },
+    {
+     "name": "dist/cctv_100.part011",
+     "size": 3600000,
+     "sha256": "4712ed42028b52c996207866ad509260f09f0be1a57f1fa9b7b7aa5e3f286e12"
+    },
+    {
+     "name": "dist/cctv_100.part012",
+     "size": 3600000,
+     "sha256": "aeef2961cf8f6d1eb7df0bf27bb555f5efe08d53d5d125a3fdcd89aeb71ead5e"
+    },
+    {
+     "name": "dist/cctv_100.part013",
+     "size": 3600000,
+     "sha256": "9c1c62530ddadadf24806d8a19a6bc843d6ffb77ce0221186cd3cef9659f1353"
+    },
+    {
+     "name": "dist/cctv_100.part014",
+     "size": 3600000,
+     "sha256": "616f93c698896bc451f4236a66931216123a554ce6bb2d2eab86a269bfa5c492"
+    },
+    {
+     "name": "dist/cctv_100.part015",
+     "size": 3600000,
+     "sha256": "2ddc78680259cb2e9f35684fb25d170ed8b0cf9fc2ca4833ea068759d3648c5f"
+    },
+    {
+     "name": "dist/cctv_100.part016",
+     "size": 3600000,
+     "sha256": "8e31765ecd42764c1f088245c777e0983957f5fd8df8b0e298975d0a5769f023"
+    },
+    {
+     "name": "dist/cctv_100.part017",
+     "size": 3600000,
+     "sha256": "6f64f757c64781d47ab2acbd2f0fd1fa6078e1579244aed83077bc372b2a678e"
+    },
+    {
+     "name": "dist/cctv_100.part018",
+     "size": 3600000,
+     "sha256": "6645acd2266249a7606b6e70906cd3720c6a637bdc6fa65fd184cf2340b33740"
+    },
+    {
+     "name": "dist/cctv_100.part019",
+     "size": 3600000,
+     "sha256": "757757ad801f58cb50c0b959fd76f2289dff998713be6bbfbc7eabf4382e7620"
+    },
+    {
+     "name": "dist/cctv_100.part020",
+     "size": 3600000,
+     "sha256": "74bc87d9865c1109a130cbe5ad3d4cc3b26c42caedf8c56fd643a2ea4201916a"
+    },
+    {
+     "name": "dist/cctv_100.part021",
+     "size": 3600000,
+     "sha256": "a16e21a4691beffc27a01bbe4ce1de9081fc0c86871dc907b0c59d20a89bd810"
+    },
+    {
+     "name": "dist/cctv_100.part022",
+     "size": 3600000,
+     "sha256": "05df775b07a769cb56dfcf5e5c16d5501cd33ce0a9b70753de41a93eb735cf89"
+    },
+    {
+     "name": "dist/cctv_100.part023",
+     "size": 3600000,
+     "sha256": "479ff9d23dca58edc5be22f2f09a452feb18234c80db429eceb390be97146a09"
+    },
+    {
+     "name": "dist/cctv_100.part024",
+     "size": 3600000,
+     "sha256": "2ac3c802ba5b54083a1921d5109b3c7509c6b39606b8937e888246a4a432eed7"
+    },
+    {
+     "name": "dist/cctv_100.part025",
+     "size": 2946658,
+     "sha256": "3d70d7db202957b8aa3ac6a90749a6974c514c39d534184842b78d5e32621ebc"
+    }
+   ]
   }
  }
 }
