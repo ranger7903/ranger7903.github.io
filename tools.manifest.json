@@ -839,59 +839,59 @@
   },
   "receipt": {
    "saveAs": "밸류스 영수증 지갑.apk",
-   "version": "2026-12-24 v0.1.1",
-   "totalSize": 34740581,
-   "sha256": "fb4aeaa4f7195de277b5b34e68b3177aef03f833b7a5ecf621d353d022bf3e6d",
+   "version": "2026-12-24 v0.1.2",
+   "totalSize": 34937189,
+   "sha256": "c1d92aa73333ebf6adc3530600d74ff2d77af220f6aa500fe4ecdef0729998db",
    "parts": [
     {
-     "name": "dist/receipt_011.part000",
+     "name": "dist/receipt_012.part000",
      "size": 3700000,
      "sha256": "5e610bbe1255e03942a8fedbadc72eb2f837838781e604230721221462bde9e1"
     },
     {
-     "name": "dist/receipt_011.part001",
+     "name": "dist/receipt_012.part001",
      "size": 3700000,
-     "sha256": "218c842065c69f11fe5a8557ce9a405c125af9b81894cb309e2695fe414d99f7"
+     "sha256": "c89be8e1f315f48875542a86668ce5ee68b2813d6771eb8915e5de65f0ea8dd4"
     },
     {
-     "name": "dist/receipt_011.part002",
+     "name": "dist/receipt_012.part002",
      "size": 3700000,
-     "sha256": "8e36ef64efb61a1bce6feebe9f9f1ff453b30fff6faa0c5a752d758003280eb8"
+     "sha256": "99930b50bacc56dc691eec1e238ff0e62fe767e865974424dcc14238ed57e8ab"
     },
     {
-     "name": "dist/receipt_011.part003",
+     "name": "dist/receipt_012.part003",
      "size": 3700000,
-     "sha256": "274c3be5cc1cd4bab1ad5cdfee0028cce879ab358648bbc4bfbbc1df464fe172"
+     "sha256": "e25835f8f76416dbd71590b64eb172bd50ede52795d42695df4ad13f58edc837"
     },
     {
-     "name": "dist/receipt_011.part004",
+     "name": "dist/receipt_012.part004",
      "size": 3700000,
-     "sha256": "ddde445456405d9f2acd519380c606a05125948c7bfdb6ea10f5ad4b4efd4aff"
+     "sha256": "c0df1cbf41f42cce417741a065d79eb962cd8c99b537a3ae7a8c9dff26250022"
     },
     {
-     "name": "dist/receipt_011.part005",
+     "name": "dist/receipt_012.part005",
      "size": 3700000,
-     "sha256": "fcc0f598faa86806e1f885fc0b441171e1550e526d1963f5433fd83fc68cd27b"
+     "sha256": "570c35d6b40853469fa11c7b054d1cbf864acbb79c2dcdb66743e24a053e0028"
     },
     {
-     "name": "dist/receipt_011.part006",
+     "name": "dist/receipt_012.part006",
      "size": 3700000,
-     "sha256": "01ea51084ab712e66827278bf7016ee846e02aab229c1e9e9dcd085fbbe21f1c"
+     "sha256": "c409bd9e1dd8c0bccdd24df4d08c2685aaf8bbb3d83cdef1c46d2c82b6863634"
     },
     {
-     "name": "dist/receipt_011.part007",
+     "name": "dist/receipt_012.part007",
      "size": 3700000,
-     "sha256": "016c4eaaf166244c859b29f5dc6e0b69e22bc0417a784a11582f382bc5a4d9b8"
+     "sha256": "234f5fb2bd4b98ebe2538f861ebfb35565a0fe50b40ae0abb4480b6203e5c0bf"
     },
     {
-     "name": "dist/receipt_011.part008",
+     "name": "dist/receipt_012.part008",
      "size": 3700000,
-     "sha256": "f73b7e52c1677844ef3a799db6ebdc185a45018f2841a39e82e3f1f4b7bcace0"
+     "sha256": "cd6a7dd582c936829d2a9a0cf2e727e8250f1a03869be251070ed8d97c993252"
     },
     {
-     "name": "dist/receipt_011.part009",
-     "size": 1440581,
-     "sha256": "f17a9ccf1e405cfd98b17489731a1e7cee6c3f91f3e9f06a38cc27bd007bac09"
+     "name": "dist/receipt_012.part009",
+     "size": 1637189,
+     "sha256": "68f53b0c71bc8da22a96e5936658cffdd55b33d8e2e09b3255a3e2525dd8ae7a"
     }
    ]
   },
@@ -930,90 +930,190 @@
   },
   "dolbom": {
    "saveAs": "밸류스 부모님 돌봄 일지.apk",
-   "version": "2026-09-21",
-   "totalSize": 22001045,
-   "sha256": "5a27f0d6bf80c129a787993898484c708eb0a797a09e362ed34a46779bdf16d0",
+   "version": "2026-12-24 v1.0.1",
+   "totalSize": 22103781,
+   "sha256": "d207dd4a5a53faaa9733c79bfde80c6128b12b3dd1405df769b941e0fe04b86d",
    "parts": [
     {
-     "name": "dist/dolbom.part000",
-     "size": 9437184,
-     "sha256": "fa618ef37b66604953dce817ab760427e5fa466eaebb8fa2a9993126e6cdb985"
+     "name": "dist/dolbom_101.part000",
+     "size": 3700000,
+     "sha256": "d28db43bb78a522746f52d00dbc9307352f734c5ced85c07a0c99642d4c325ed"
     },
     {
-     "name": "dist/dolbom.part001",
-     "size": 9437184,
-     "sha256": "06063d4d8fc344727639dbeff9010db305a7bf56bd690c34ea9b6bddccfebe67"
+     "name": "dist/dolbom_101.part001",
+     "size": 3700000,
+     "sha256": "f279725ec74a7fde1032fa7e8e9859e138e148e2e5b6deb90df731c83d60ceaf"
     },
     {
-     "name": "dist/dolbom.part002",
-     "size": 3126677,
-     "sha256": "b8dacef64e4a8e43a17e819a52db5c4abe183b6ef778b6a864c9af68e9e0babd"
+     "name": "dist/dolbom_101.part002",
+     "size": 3700000,
+     "sha256": "908cc39250c953becbd929efd254fb5d314237e1e314aa52736c78fbbd9986aa"
+    },
+    {
+     "name": "dist/dolbom_101.part003",
+     "size": 3700000,
+     "sha256": "99ead004af0039efb7efdece3c6e723c9b206a3bf1550cc08b726db4d9b8ad3d"
+    },
+    {
+     "name": "dist/dolbom_101.part004",
+     "size": 3700000,
+     "sha256": "1436fdba57722767f2a3fa8753c1030580b649691e0113507139fff2fc0fda3f"
+    },
+    {
+     "name": "dist/dolbom_101.part005",
+     "size": 3603781,
+     "sha256": "cff87122ca8e0560ec40d9089a317c5d05148bc3c944c1e781c5f3cdfb3b2440"
     }
    ]
   },
   "dolbom_any": {
    "saveAs": "밸류스 부모님 돌봄 일지 (아무 전화기나).apk",
-   "version": "2026-09-21",
-   "totalSize": 56253286,
-   "sha256": "7b8e5a7f1ae591fe92642c6045e70ce8ebfef31b7d098daa60a1aa7393bce7de",
+   "version": "2026-12-24 v1.0.1",
+   "totalSize": 56268958,
+   "sha256": "266e20c42cacacc711b44b3770ed1166142c8fd7c58b6c709d7c75ba2ff19b64",
    "parts": [
     {
-     "name": "dist/dolbom_any.part000",
-     "size": 9437184,
-     "sha256": "fa618ef37b66604953dce817ab760427e5fa466eaebb8fa2a9993126e6cdb985"
+     "name": "dist/dolbom_any_101.part000",
+     "size": 3700000,
+     "sha256": "3a9f6769691e0991347a260e47e476e896bda500d23c2f9d1a09d09e80b6d037"
     },
     {
-     "name": "dist/dolbom_any.part001",
-     "size": 9437184,
-     "sha256": "06063d4d8fc344727639dbeff9010db305a7bf56bd690c34ea9b6bddccfebe67"
+     "name": "dist/dolbom_any_101.part001",
+     "size": 3700000,
+     "sha256": "c129a7aabddcdf989bbdfde75c086bcfe0b51969fa05a8d656f26b06c8348250"
     },
     {
-     "name": "dist/dolbom_any.part002",
-     "size": 9437184,
-     "sha256": "7a57923f6b786611d365ae89aa97ecb7dd2eb018e31fb9c91a1c3657c79601bc"
+     "name": "dist/dolbom_any_101.part002",
+     "size": 3700000,
+     "sha256": "62ce5a8dec2021ae4ae2c5a6ed3f9858064fa0cde1dbcec240b09559f997c284"
     },
     {
-     "name": "dist/dolbom_any.part003",
-     "size": 9437184,
-     "sha256": "cad5b0da3eb5cce0899f83d142037d4b5ea9e559b26203dc2c761e740ce2910b"
+     "name": "dist/dolbom_any_101.part003",
+     "size": 3700000,
+     "sha256": "99ead004af0039efb7efdece3c6e723c9b206a3bf1550cc08b726db4d9b8ad3d"
     },
     {
-     "name": "dist/dolbom_any.part004",
-     "size": 9437184,
-     "sha256": "503a90e9defa98faad829b2f1209d180b911fd59fdae12ff84410ac36229b6e5"
+     "name": "dist/dolbom_any_101.part004",
+     "size": 3700000,
+     "sha256": "1436fdba57722767f2a3fa8753c1030580b649691e0113507139fff2fc0fda3f"
     },
     {
-     "name": "dist/dolbom_any.part005",
-     "size": 9067366,
-     "sha256": "92836ada9418862e803818d0b59c202df4a1563ac9bbbfaf30bbf3bae29762e7"
+     "name": "dist/dolbom_any_101.part005",
+     "size": 3700000,
+     "sha256": "5b6eaeb5f3ffea815515319c5d3fc4b2fe3044a556648e54e19be40b72b130b7"
+    },
+    {
+     "name": "dist/dolbom_any_101.part006",
+     "size": 3700000,
+     "sha256": "0370c7ccfd67101eb82ece6247024c42bf6cd3dc812d9f426bd6ea6bb6f7ed62"
+    },
+    {
+     "name": "dist/dolbom_any_101.part007",
+     "size": 3700000,
+     "sha256": "927151800ed21e124b4836c0c57a9353d9ed2d25499ca196ac534218ac123a90"
+    },
+    {
+     "name": "dist/dolbom_any_101.part008",
+     "size": 3700000,
+     "sha256": "340506a16012ddd3f18168048bbd83050ec763512f118b5bfe2605a4bb8ba428"
+    },
+    {
+     "name": "dist/dolbom_any_101.part009",
+     "size": 3700000,
+     "sha256": "df2ef0fa187be2205b456890bf89af57148aad306a3c76390c15afa90caf8162"
+    },
+    {
+     "name": "dist/dolbom_any_101.part010",
+     "size": 3700000,
+     "sha256": "f30b1be80cca20b04799ec9fcffd2d8b84a083208a4b1cd03116dcf9e49fb465"
+    },
+    {
+     "name": "dist/dolbom_any_101.part011",
+     "size": 3700000,
+     "sha256": "e8d9fde476844972a1c6991c8fa19b268dc179d73b65440fd666de195bcf357a"
+    },
+    {
+     "name": "dist/dolbom_any_101.part012",
+     "size": 3700000,
+     "sha256": "201bc98453b1c8bfe5fe8562be84571a5f881ae6162ebb3df11b89937632a2e3"
+    },
+    {
+     "name": "dist/dolbom_any_101.part013",
+     "size": 3700000,
+     "sha256": "67edc19937c1f1b926c2a6a1a7eba44b688f11e2cb84d2a2a5b83c60194c356c"
+    },
+    {
+     "name": "dist/dolbom_any_101.part014",
+     "size": 3700000,
+     "sha256": "9f4b7f33bb47ee7952d1e1ce39647ff3c1507779580c5f5b59ca6074783ab7cb"
+    },
+    {
+     "name": "dist/dolbom_any_101.part015",
+     "size": 768958,
+     "sha256": "5f7a7781b555094535df5eb943d8dfb9f863641f794cc876116c9215dd4037a8"
     }
    ]
   },
   "yakbong": {
    "saveAs": "밸류스 약봉지 시간표.apk",
-   "version": "2026-10-05",
-   "totalSize": 37065757,
-   "sha256": "50ee3cb1e47c98b6c265c03619c22a1cd9521720e5df3432b7eabeccfd99e343",
+   "version": "2026-12-24 v1.0.1",
+   "totalSize": 37160337,
+   "sha256": "ce4ecb2376c5ac12cf3f61de7332a59f2bed3c300ee3f22bbe7ebfa9418b6e3e",
    "parts": [
     {
-     "name": "dist/yakbong.part000",
-     "size": 9437184,
-     "sha256": "c831407e058efd0c0590218ce3921d0a379811bf9bdcd91ee8945aefbba8f44a"
+     "name": "dist/yakbong_101.part000",
+     "size": 3700000,
+     "sha256": "9cc5aa58cb8017c18cafd9c87c6950934cebacdddadda66329b0be9c2431ba9c"
     },
     {
-     "name": "dist/yakbong.part001",
-     "size": 9437184,
-     "sha256": "0443ed93c2cfeb2a875476cb2aa1536f14ce86be38a2dc6ddbfb6e4d963f134c"
+     "name": "dist/yakbong_101.part001",
+     "size": 3700000,
+     "sha256": "5a2bd3b304f9f847f2f6fe1c3abe45a6500bb7687c971d1cf87193d14d47f03c"
     },
     {
-     "name": "dist/yakbong.part002",
-     "size": 9437184,
-     "sha256": "02df498b533ea89a09e8d715130a6f2ac877751215e04e85c1b3a5578d6f3449"
+     "name": "dist/yakbong_101.part002",
+     "size": 3700000,
+     "sha256": "3b4ba1f8264b23fa4eb7e4eb69a3e06dbf6c74e046701aff42f9864838789432"
     },
     {
-     "name": "dist/yakbong.part003",
-     "size": 8754205,
-     "sha256": "cb2ddc3bfb6802e217d2f39878378fa3b815c96d814737073698e3272762b080"
+     "name": "dist/yakbong_101.part003",
+     "size": 3700000,
+     "sha256": "e6f549ae5fd574932d1092e252ccc25e433326789598966036abfc9af5967b39"
+    },
+    {
+     "name": "dist/yakbong_101.part004",
+     "size": 3700000,
+     "sha256": "7b102fd1f89b14904dca94e868d7b267e7e079b9bced614831c23b63de4e8e65"
+    },
+    {
+     "name": "dist/yakbong_101.part005",
+     "size": 3700000,
+     "sha256": "75a9098be076182f6541aece3d451a1d3ecde1f139d2c822b22112744848c7ae"
+    },
+    {
+     "name": "dist/yakbong_101.part006",
+     "size": 3700000,
+     "sha256": "578d5bead359c30fa0e4263b678e92bafc52b7da408fd07ae19bbc3a2e2aa805"
+    },
+    {
+     "name": "dist/yakbong_101.part007",
+     "size": 3700000,
+     "sha256": "d810ef4af309a1d19959058d43f0d1a995ddb3a6ba76f4646615d634cf077253"
+    },
+    {
+     "name": "dist/yakbong_101.part008",
+     "size": 3700000,
+     "sha256": "a4f0bc10b02c45a4f42941d2916a7601834ce5f07e60916207e8c843c5dac56e"
+    },
+    {
+     "name": "dist/yakbong_101.part009",
+     "size": 3700000,
+     "sha256": "8ac29d7136c293fcece83c9f879c5cd2da2dba5143caa092e8cb97a4861c8020"
+    },
+    {
+     "name": "dist/yakbong_101.part010",
+     "size": 160337,
+     "sha256": "1bb116f4694189e65246b515e844c7342831aa3284db0fb3ef124b97d0d791d5"
     }
    ]
   },
