@@ -1119,59 +1119,134 @@
   },
   "yakbong_any": {
    "saveAs": "밸류스 약봉지 시간표 (아무 전화기나).apk",
-   "version": "2026-09-21",
-   "totalSize": 91793419,
-   "sha256": "885d3070433a3d0f4b800c2b9c5b91dc3668d9968ed729e5ded3fc4fefb1d21d",
+   "version": "2026-12-24 v1.0.1",
+   "totalSize": 91738255,
+   "sha256": "7ebd207e533c003a777aae5a3fb6474e48d71101687aef14a951b6e4bcc89c2e",
    "parts": [
     {
-     "name": "dist/yakbong_any.part000",
-     "size": 9437184,
-     "sha256": "b2415fff09a6bda784854cace6806038321594c1dfd3e51578741dfdb5b4cfab"
+     "name": "dist/yakbong_any_101.part000",
+     "size": 3700000,
+     "sha256": "20bbc0f3690fb3d4ad1850f81c0bf921974212698991e0586124857577d00b52"
     },
     {
-     "name": "dist/yakbong_any.part001",
-     "size": 9437184,
-     "sha256": "366a118611ce76e20862f7fd7ad618937d3f21f423d98d6ff3aeafdf1555806c"
+     "name": "dist/yakbong_any_101.part001",
+     "size": 3700000,
+     "sha256": "f51ad9d8e50bfdcc03b0e4b1934f10a201dddf66fc7e1fe09ab0e40646208fc8"
     },
     {
-     "name": "dist/yakbong_any.part002",
-     "size": 9437184,
-     "sha256": "318c1ef4182592f9389ed1ff516fcec30e41f646fdb542fe31e82a1991799b73"
+     "name": "dist/yakbong_any_101.part002",
+     "size": 3700000,
+     "sha256": "3b4ba1f8264b23fa4eb7e4eb69a3e06dbf6c74e046701aff42f9864838789432"
     },
     {
-     "name": "dist/yakbong_any.part003",
-     "size": 9437184,
-     "sha256": "0dc0a921f910ce3e3d14e974cb7eb94f95ed29d90e3bf8f398dc913279d84563"
+     "name": "dist/yakbong_any_101.part003",
+     "size": 3700000,
+     "sha256": "0d9b6acce260a6e13bff9d09b9e69979377bcadc6de3a8179b5829600ec742ee"
     },
     {
-     "name": "dist/yakbong_any.part004",
-     "size": 9437184,
-     "sha256": "a59760515b07834ab17a89651f30e51ec7c123e6e97c745c7770fc43af02d0a2"
+     "name": "dist/yakbong_any_101.part004",
+     "size": 3700000,
+     "sha256": "7b102fd1f89b14904dca94e868d7b267e7e079b9bced614831c23b63de4e8e65"
     },
     {
-     "name": "dist/yakbong_any.part005",
-     "size": 9437184,
-     "sha256": "dc8c371aba942973130ac82d47e6998aba2fb5e582b71713ac718f63f7f28892"
+     "name": "dist/yakbong_any_101.part005",
+     "size": 3700000,
+     "sha256": "75a9098be076182f6541aece3d451a1d3ecde1f139d2c822b22112744848c7ae"
     },
     {
-     "name": "dist/yakbong_any.part006",
-     "size": 9437184,
-     "sha256": "520d1d5fec1941484bd00d0c940a01029359540a7cc72a95d35c4fb2241bdda9"
+     "name": "dist/yakbong_any_101.part006",
+     "size": 3700000,
+     "sha256": "22b254d04e2996df5083e280b666d847ffce5809379fbb8e7b78ee5325684c2a"
     },
     {
-     "name": "dist/yakbong_any.part007",
-     "size": 9437184,
-     "sha256": "a5a4abe3b7f3f3ba85ad297607223b92264fbac5b2ada5e0d04fb36a21d5dec5"
+     "name": "dist/yakbong_any_101.part007",
+     "size": 3700000,
+     "sha256": "d810ef4af309a1d19959058d43f0d1a995ddb3a6ba76f4646615d634cf077253"
     },
     {
-     "name": "dist/yakbong_any.part008",
-     "size": 9437184,
-     "sha256": "04de5b778d22279444669daa3595c7f3a220c6779c6c98fe4d62abf077a298b8"
+     "name": "dist/yakbong_any_101.part008",
+     "size": 3700000,
+     "sha256": "a4f0bc10b02c45a4f42941d2916a7601834ce5f07e60916207e8c843c5dac56e"
     },
     {
-     "name": "dist/yakbong_any.part009",
-     "size": 6858763,
-     "sha256": "42fe42d15de92c9c0e9418ded391ad87bd947cbad1f6eb329ade89ab997340c3"
+     "name": "dist/yakbong_any_101.part009",
+     "size": 3700000,
+     "sha256": "ff413c72eb326c5412a22d4ecfa785c1c4c2c84cfd89a9c0c66c716cad0919ca"
+    },
+    {
+     "name": "dist/yakbong_any_101.part010",
+     "size": 3700000,
+     "sha256": "73e4daec38d4d1976085e93900c370dc19c787051f64848c90062535ef81965e"
+    },
+    {
+     "name": "dist/yakbong_any_101.part011",
+     "size": 3700000,
+     "sha256": "da8b7418c4192da0b4e955930ac2521308d4c1d1973edd68aca5b2abc8653c12"
+    },
+    {
+     "name": "dist/yakbong_any_101.part012",
+     "size": 3700000,
+     "sha256": "09022af36b80e9f0f6ef62a889572bee08fdad6f03a5c481645b2c022d062ce9"
+    },
+    {
+     "name": "dist/yakbong_any_101.part013",
+     "size": 3700000,
+     "sha256": "2f020ea1e30b7c1cdf474c6a201dcbb74a2df602b9346aade532bc65f8915536"
+    },
+    {
+     "name": "dist/yakbong_any_101.part014",
+     "size": 3700000,
+     "sha256": "3d98aac8d60e7362b0d528c3a43bfb4127c2cc56f010c1ca26ead4be94464bde"
+    },
+    {
+     "name": "dist/yakbong_any_101.part015",
+     "size": 3700000,
+     "sha256": "d0fe0e45ea874a06634833be3b063571716404fc309e412ca75b46ed7d0decc9"
+    },
+    {
+     "name": "dist/yakbong_any_101.part016",
+     "size": 3700000,
+     "sha256": "d5b08038e9e9e474c522d6cf55042dbf23fdd3822dd39a0aa461a96861bc10ea"
+    },
+    {
+     "name": "dist/yakbong_any_101.part017",
+     "size": 3700000,
+     "sha256": "935be29abbdc2e2a75a6ad31476dc41e3db2a4a9b454f09f55e332cdd526295a"
+    },
+    {
+     "name": "dist/yakbong_any_101.part018",
+     "size": 3700000,
+     "sha256": "11ff980c2f2e97c0b0ff5bd5adb8b62bbffd23943bacc3dfd7ee363c719b7cfe"
+    },
+    {
+     "name": "dist/yakbong_any_101.part019",
+     "size": 3700000,
+     "sha256": "7638a66db287922072fc3e47ae428f55782dc5f383c211e2e67910223e6a41ef"
+    },
+    {
+     "name": "dist/yakbong_any_101.part020",
+     "size": 3700000,
+     "sha256": "cbf3b1eb5ad7b8b610cabbce03dc1ded41bf5ccef45c6ec69d06a786303f2e4d"
+    },
+    {
+     "name": "dist/yakbong_any_101.part021",
+     "size": 3700000,
+     "sha256": "8c885414d8c118ea76e3224364cc77faa1ba053e92b19837db48ec1a31518312"
+    },
+    {
+     "name": "dist/yakbong_any_101.part022",
+     "size": 3700000,
+     "sha256": "b03594b41a3958e1851f5f50245aed8eda4a45dfd797a20a0dcc02d5b554517e"
+    },
+    {
+     "name": "dist/yakbong_any_101.part023",
+     "size": 3700000,
+     "sha256": "b6799df5e9d8871fac41608899fc2b6c63d8b37904dff9c24815624f696acab2"
+    },
+    {
+     "name": "dist/yakbong_any_101.part024",
+     "size": 2938255,
+     "sha256": "c1879e3cb545b69d36561620e3f7ba413835821462e2c738953ccf3c0757603f"
     }
    ]
   },
