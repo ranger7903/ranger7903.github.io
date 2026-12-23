@@ -1374,57 +1374,117 @@
   },
   "seoryu": {
    "saveAs": "밸류스 무슨 서류예요.apk",
-   "version": "2026-10-07",
-   "totalSize": 33704097,
-   "sha256": "eb02becde682b9eb1c778e114020bafe5980813e2d3ddc33a9e9be683d1ebd99",
+   "version": "2026-12-24 v0.1.1",
+   "totalSize": 33843756,
+   "sha256": "5d18670394b6b9c91cf0184b75ceb5f870a04903aaf8357a83ce1d08a5194b03",
    "parts": [
     {
-     "name": "dist/seoryu.part000",
-     "size": 9437184,
-     "sha256": "d5e9c27d5779a5db97fd85242ffb452cce52b410b3cc98e9a4f2720e8e0615cc"
+     "name": "dist/seoryu_011.part000",
+     "size": 3700000,
+     "sha256": "d352e5e3a6922016b1e135fa432b82c76f78e902345a66750931b6e9dc625b91"
     },
     {
-     "name": "dist/seoryu.part001",
-     "size": 9437184,
-     "sha256": "ac9f43cca5d26c4530cd805fd130c7aee626b4d287d349081a894f4927573b11"
+     "name": "dist/seoryu_011.part001",
+     "size": 3700000,
+     "sha256": "c785ff746edcd997f85f29b67af92e90fdb6d169b466378588960244fc10dbf2"
     },
     {
-     "name": "dist/seoryu.part002",
-     "size": 9437184,
-     "sha256": "59d51e55032f829c58f46d8c26e3bc1b458cc0a71aef69d95085b506ceab48ac"
+     "name": "dist/seoryu_011.part002",
+     "size": 3700000,
+     "sha256": "c16eaabb3a6427e9cd5d0be02944fbb890f7cf4e78a301b4667ebe054d07b00d"
     },
     {
-     "name": "dist/seoryu.part003",
-     "size": 5392545,
-     "sha256": "62c0e4f3be881845af61d0c600022c452a9b429bbd9aec2ee9e3836bf4c238e3"
+     "name": "dist/seoryu_011.part003",
+     "size": 3700000,
+     "sha256": "2f379dadb41647e82d337d5e4ad17819b6d0f189c64a68c8d2291f406068efd4"
+    },
+    {
+     "name": "dist/seoryu_011.part004",
+     "size": 3700000,
+     "sha256": "c594e5304f51b5774542160962f15181beca7db7ba02ce5026522b195e81fc7d"
+    },
+    {
+     "name": "dist/seoryu_011.part005",
+     "size": 3700000,
+     "sha256": "37f7609e359d01beb58f2b829600c1c88d3e01674d0e20be0a7f33c16ae2474a"
+    },
+    {
+     "name": "dist/seoryu_011.part006",
+     "size": 3700000,
+     "sha256": "d2b34c6576ab090549da5a2bdc97663ab919d0a8b78b303d649bde740cb6a565"
+    },
+    {
+     "name": "dist/seoryu_011.part007",
+     "size": 3700000,
+     "sha256": "65dcb81af7ddd98502160fd1b908044243c96ff028e823d52c5497465b5099a2"
+    },
+    {
+     "name": "dist/seoryu_011.part008",
+     "size": 3700000,
+     "sha256": "f674e7aebc37474406b02f6eb7e6f255dcc2c33520320099f6b9f4de38319d81"
+    },
+    {
+     "name": "dist/seoryu_011.part009",
+     "size": 543756,
+     "sha256": "dcf752353eafc9a16f76e99aa0aadaf2e3d5a8ab33486d253cc08838c4d03eab"
     }
    ]
   },
   "allergy": {
    "saveAs": "밸류스 이거 먹어도 돼요.apk",
-   "version": "2026-10-07",
-   "totalSize": 33615066,
-   "sha256": "68e4412178042ef17720e86c3b18da9c9a4149f263d1c6afdcb32cdabefd55d0",
+   "version": "2026-12-24 v0.1.1",
+   "totalSize": 33757485,
+   "sha256": "de9a0aeb0bb404a093cdcad036c8d9481cec56fdb7a91a7aca3eed62f91a8495",
    "parts": [
     {
-     "name": "dist/allergy.part000",
-     "size": 9437184,
-     "sha256": "bd66da402ebf7ff1e64106c98b1647332451aeec6c3815a2192b763cf076d2db"
+     "name": "dist/allergy_011.part000",
+     "size": 3700000,
+     "sha256": "a0c5cb15a6139ca49621bd8db78c6533d0f3db6f89b1a01783d77236c160422c"
     },
     {
-     "name": "dist/allergy.part001",
-     "size": 9437184,
-     "sha256": "efce2314e1576a4fa2a821b29a708847c0b19cbe88c744b34216e58d87cd3daf"
+     "name": "dist/allergy_011.part001",
+     "size": 3700000,
+     "sha256": "314448d355021a15436411cd13cf5e01f9f23743333636b993ceeff5aacd8c2f"
     },
     {
-     "name": "dist/allergy.part002",
-     "size": 9437184,
-     "sha256": "da8f3170136d0460705d7975a1d1ca44144dc431c492c6c1e247448f3482be37"
+     "name": "dist/allergy_011.part002",
+     "size": 3700000,
+     "sha256": "72acd13cdeaa26d9511c013839ed1f146ba573af3ea5751c7ee1aa95553e9667"
     },
     {
-     "name": "dist/allergy.part003",
-     "size": 5303514,
-     "sha256": "68e962b306d1677b8e93079c357d5dbe0026227db18a7a1476cab46174e09745"
+     "name": "dist/allergy_011.part003",
+     "size": 3700000,
+     "sha256": "4e9cb04d4e183f01d2bc8c4fa36a4aebfb9b212a60334931388c6d2f7707c364"
+    },
+    {
+     "name": "dist/allergy_011.part004",
+     "size": 3700000,
+     "sha256": "23c7710a500d842dca84a7525325a5765cd23eeab52850ab3663b50a40d7e373"
+    },
+    {
+     "name": "dist/allergy_011.part005",
+     "size": 3700000,
+     "sha256": "51918057d61ac0319bcbb97c58614a7e484874f71040abd06c083ac13b3afcf7"
+    },
+    {
+     "name": "dist/allergy_011.part006",
+     "size": 3700000,
+     "sha256": "a31c6540e16861ab8f41c113f67b7a4f9d5f60883c83065b7150ea45047834f0"
+    },
+    {
+     "name": "dist/allergy_011.part007",
+     "size": 3700000,
+     "sha256": "47b221222daa201d16f1751290b906c1040908a3c27087101e75df23c843de02"
+    },
+    {
+     "name": "dist/allergy_011.part008",
+     "size": 3700000,
+     "sha256": "b781126461c5d9879603f42b0e2db22a8a8bc85785e9ce115b52d1ed73e86ccf"
+    },
+    {
+     "name": "dist/allergy_011.part009",
+     "size": 457485,
+     "sha256": "7abe61dbf52d61c5353eaef9844c34c83b614d071f4822a7bfc832eda68a2cbc"
     }
    ]
   },
