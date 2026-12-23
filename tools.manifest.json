@@ -711,105 +711,220 @@
   },
   "garisend": {
    "saveAs": "밸류스 가려서 보내기.apk",
-   "version": "2026-09-07",
-   "totalSize": 85285149,
-   "sha256": "441f018133de124e619ef31f00e4ef6844ef8fe037032da71252c5d4ae8a96b2",
+   "version": "2026-12-24 v0.1.1",
+   "totalSize": 85371245,
+   "sha256": "61fa99013adfd8dbf0b394f489db5d404ccd69eb4922b5cdc942912954ffc49e",
    "parts": [
     {
-     "name": "dist/garisend.part000",
-     "size": 9437184,
-     "sha256": "a77aa4dda73b91302d75fc3e9087193c6558c8c9d6d6b5fd6dea45968ad5168d"
+     "name": "dist/gari_011.part000",
+     "size": 3700000,
+     "sha256": "b415f4be692804302375265cde91ff7aa1198bdb2d95745c11b6cb6add1974dc"
     },
     {
-     "name": "dist/garisend.part001",
-     "size": 9437184,
-     "sha256": "ef18c2f5f1255d04de21f1c9a582fa1554085ce5f409c9e0675d27537ef12591"
+     "name": "dist/gari_011.part001",
+     "size": 3700000,
+     "sha256": "e0ff5ecb4ffc0bbd88746081ef58e9d40d97168300cbe5075874c6a954e32aa3"
     },
     {
-     "name": "dist/garisend.part002",
-     "size": 9437184,
-     "sha256": "b1454623d7687d3b69f4e481bf1fcdcb94d40ca3e8a9319b70005ac7ed85fccb"
+     "name": "dist/gari_011.part002",
+     "size": 3700000,
+     "sha256": "b9ad4d8fd1fffdf3c1d06aa33958cfee408a8319752497816d12c74b59327071"
     },
     {
-     "name": "dist/garisend.part003",
-     "size": 9437184,
-     "sha256": "ccca3f8fc34ad8375cb517c49f1688f1d685afab12b786d7cfddbdc6efcf5e4b"
+     "name": "dist/gari_011.part003",
+     "size": 3700000,
+     "sha256": "e43278d2225150ae6199de01a1dec27d12698cda5d77b4e1e295c5166d2cdc88"
     },
     {
-     "name": "dist/garisend.part004",
-     "size": 9437184,
-     "sha256": "b502bb670644766d93daf61a7811973f39b729c49abcec8c2a858bf2f1dfdc79"
+     "name": "dist/gari_011.part004",
+     "size": 3700000,
+     "sha256": "682f8d4af876bdadd02d13298b88161ca481d6075e0f3dc43f362741d6a42343"
     },
     {
-     "name": "dist/garisend.part005",
-     "size": 9437184,
-     "sha256": "fe2608d939e624d741d00085a75db3d949a942978a31b6ad6bb22d5fcd7275d5"
+     "name": "dist/gari_011.part005",
+     "size": 3700000,
+     "sha256": "bbfae83c8ca2c9894aa9726f64e7cc7a7520a40fb57762853462e752f974ab2c"
     },
     {
-     "name": "dist/garisend.part006",
-     "size": 9437184,
-     "sha256": "afd1c444850b70969739888940470fd9b86c9436b47149f29ef4abb9878a8b50"
+     "name": "dist/gari_011.part006",
+     "size": 3700000,
+     "sha256": "87c216bbc24505d0e7ed051f0c193c7d356feb81f31b67f3e7fdd4f0ee347186"
     },
     {
-     "name": "dist/garisend.part007",
-     "size": 9437184,
-     "sha256": "0adc7eb625b92d35086a681a333fcd92fb48023468c3df1f01edf6f074c40dbc"
+     "name": "dist/gari_011.part007",
+     "size": 3700000,
+     "sha256": "3230611725736ebfd80f0fbdd99a7579b764dbba12064c489e621e5825a322e0"
     },
     {
-     "name": "dist/garisend.part008",
-     "size": 9437184,
-     "sha256": "17a8dc795b8a3570aa54d18a855a40798a4561126716c7b762fb7f033b827bb4"
+     "name": "dist/gari_011.part008",
+     "size": 3700000,
+     "sha256": "8d56b53843f7efe103aff64562caa7daad02da0dcf80815400479e75dca2d20a"
     },
     {
-     "name": "dist/garisend.part009",
-     "size": 350493,
-     "sha256": "b7455174031b40772d6ce09bbf67942b0ff439bdb406aa37a5e620d2541d670b"
+     "name": "dist/gari_011.part009",
+     "size": 3700000,
+     "sha256": "5c394711f985fcc7a7d7844f94ba9a79e780306a1272ba1d081341c90c297506"
+    },
+    {
+     "name": "dist/gari_011.part010",
+     "size": 3700000,
+     "sha256": "fb737d647b7c04a760bfb72ca0a732cd2a963a65cc0f20d45aff80d1126cbe1f"
+    },
+    {
+     "name": "dist/gari_011.part011",
+     "size": 3700000,
+     "sha256": "bbea8c31c567077ec74ac84ccf830c952f4e4087562170b8e8cbf7ea31247005"
+    },
+    {
+     "name": "dist/gari_011.part012",
+     "size": 3700000,
+     "sha256": "4aab719dd5941e7adfb96ed12be5b720276045503a479b3de35c7ff1a5d0726e"
+    },
+    {
+     "name": "dist/gari_011.part013",
+     "size": 3700000,
+     "sha256": "f2522f64525a5662b5d95588417e27f06b35b69f1dbbb9473a0592d48b574d26"
+    },
+    {
+     "name": "dist/gari_011.part014",
+     "size": 3700000,
+     "sha256": "dfe30414061d25e03f63f26cb06d9818abd3b3e62e60f3c3cb217a43b71a2c85"
+    },
+    {
+     "name": "dist/gari_011.part015",
+     "size": 3700000,
+     "sha256": "d8a13919cb29170d8559442d548da41055b860fa4974c246d555983d6fe85c2c"
+    },
+    {
+     "name": "dist/gari_011.part016",
+     "size": 3700000,
+     "sha256": "6a7350a99cbcb29ccc4262d4e1124ec6aee8e9972c191415a79c6eacc0eb9193"
+    },
+    {
+     "name": "dist/gari_011.part017",
+     "size": 3700000,
+     "sha256": "27f0804deb4cfeaf9031c5ad8921460b75867cf2ac2c5b3272b5afd448f17c36"
+    },
+    {
+     "name": "dist/gari_011.part018",
+     "size": 3700000,
+     "sha256": "39a3948c1a4ff833d7515d6fc91eeb3c17c4bef9a6f6ecb9c7e40405a8454312"
+    },
+    {
+     "name": "dist/gari_011.part019",
+     "size": 3700000,
+     "sha256": "c5dc8ac16c092bec4c8af3c7bdef183b6c81314006cbd7ba7ef863fa2277d479"
+    },
+    {
+     "name": "dist/gari_011.part020",
+     "size": 3700000,
+     "sha256": "113d706f8e0e4d13cab25494e2cd2cce1615b82bd4bb40f7171e00fc821f7e0b"
+    },
+    {
+     "name": "dist/gari_011.part021",
+     "size": 3700000,
+     "sha256": "cda8fc677b7f8316f6bd8f295f99a8526c2e0825a515f49ff8e9480d3a273b0c"
+    },
+    {
+     "name": "dist/gari_011.part022",
+     "size": 3700000,
+     "sha256": "fc143889829d066d44c2bfbbc10ca10698722e397f2b3c5fba0e9848ff75f101"
+    },
+    {
+     "name": "dist/gari_011.part023",
+     "size": 271245,
+     "sha256": "fa6f433db095c35baad9f280ce3214a48cc1a005ac0f2e4f77668cf2e29b9947"
     }
    ]
   },
   "receipt": {
    "saveAs": "밸류스 영수증 지갑.apk",
-   "version": "2026-09-12",
-   "totalSize": 34288079,
-   "sha256": "0a8151b70f3b589d57e8a884699ea8bb2d075ac6b5f7f056655ff23c32533118",
+   "version": "2026-12-24 v0.1.1",
+   "totalSize": 34740581,
+   "sha256": "fb4aeaa4f7195de277b5b34e68b3177aef03f833b7a5ecf621d353d022bf3e6d",
    "parts": [
     {
-     "name": "dist/receipt.part000",
-     "size": 9437184,
-     "sha256": "c017ea74357f576033fca2bebc4cf1db6a955626a2076752c598b8bd033fb80d"
+     "name": "dist/receipt_011.part000",
+     "size": 3700000,
+     "sha256": "5e610bbe1255e03942a8fedbadc72eb2f837838781e604230721221462bde9e1"
     },
     {
-     "name": "dist/receipt.part001",
-     "size": 9437184,
-     "sha256": "a87fcac085143cea04163beb98f5872d07bf0c88b27aa84e6eea2ccb7b8c9e55"
+     "name": "dist/receipt_011.part001",
+     "size": 3700000,
+     "sha256": "218c842065c69f11fe5a8557ce9a405c125af9b81894cb309e2695fe414d99f7"
     },
     {
-     "name": "dist/receipt.part002",
-     "size": 9437184,
-     "sha256": "c625c303a470738cdcd5f097cf22b4bb8fe9e1693a1139c22c3ba21525e8ab20"
+     "name": "dist/receipt_011.part002",
+     "size": 3700000,
+     "sha256": "8e36ef64efb61a1bce6feebe9f9f1ff453b30fff6faa0c5a752d758003280eb8"
     },
     {
-     "name": "dist/receipt.part003",
-     "size": 5976527,
-     "sha256": "3ec8acbffa9cef3b44772f5440be152a853c277bbb382eeffd6b58c101419ee9"
+     "name": "dist/receipt_011.part003",
+     "size": 3700000,
+     "sha256": "274c3be5cc1cd4bab1ad5cdfee0028cce879ab358648bbc4bfbbc1df464fe172"
+    },
+    {
+     "name": "dist/receipt_011.part004",
+     "size": 3700000,
+     "sha256": "ddde445456405d9f2acd519380c606a05125948c7bfdb6ea10f5ad4b4efd4aff"
+    },
+    {
+     "name": "dist/receipt_011.part005",
+     "size": 3700000,
+     "sha256": "fcc0f598faa86806e1f885fc0b441171e1550e526d1963f5433fd83fc68cd27b"
+    },
+    {
+     "name": "dist/receipt_011.part006",
+     "size": 3700000,
+     "sha256": "01ea51084ab712e66827278bf7016ee846e02aab229c1e9e9dcd085fbbe21f1c"
+    },
+    {
+     "name": "dist/receipt_011.part007",
+     "size": 3700000,
+     "sha256": "016c4eaaf166244c859b29f5dc6e0b69e22bc0417a784a11582f382bc5a4d9b8"
+    },
+    {
+     "name": "dist/receipt_011.part008",
+     "size": 3700000,
+     "sha256": "f73b7e52c1677844ef3a799db6ebdc185a45018f2841a39e82e3f1f4b7bcace0"
+    },
+    {
+     "name": "dist/receipt_011.part009",
+     "size": 1440581,
+     "sha256": "f17a9ccf1e405cfd98b17489731a1e7cee6c3f91f3e9f06a38cc27bd007bac09"
     }
    ]
   },
   "sonmal": {
    "saveAs": "밸류스 손말.apk",
-   "version": "2026-09-19",
-   "totalSize": 15496221,
-   "sha256": "67c92bbc26124e1fd5a819e66ebfcdfe729d7594e00a980b49e423cd55d3db24",
+   "version": "2026-12-24 v1.1.1",
+   "totalSize": 15115891,
+   "sha256": "6d4a4c2834241bd031c44409076b1a6adeb4bbe6bed1988610df2148de608930",
    "parts": [
     {
-     "name": "dist/sonmal.part000",
-     "size": 9437184,
-     "sha256": "e99815069d3710a8e4c1b3bdfa91f28037a38ed238c4aa6b4ba660dd98a31668"
+     "name": "dist/sonmal_111.part000",
+     "size": 3700000,
+     "sha256": "e7ed29be49a9e689a85f07ba2a0df4c4660f219fefa29c6491276bc94b0de2e0"
     },
     {
-     "name": "dist/sonmal.part001",
-     "size": 6059037,
-     "sha256": "fb60eb9f91986e3d4b9ee158a13c3d9356f97020af8503c8048c6c472fc2b0ef"
+     "name": "dist/sonmal_111.part001",
+     "size": 3700000,
+     "sha256": "7657d470e668e36cce52a0602d0ef0646fd50a0c7a3e8542b87e3c5a0b66f3cc"
+    },
+    {
+     "name": "dist/sonmal_111.part002",
+     "size": 3700000,
+     "sha256": "8882a77615cd0d2ae2a4d1f4af68d446943e8d1084b36952c4993a57c1d8b4e8"
+    },
+    {
+     "name": "dist/sonmal_111.part003",
+     "size": 3700000,
+     "sha256": "6873ae90a0444d5a6d0d01e50cf805edfcb2235255b4c558cfbd7b088b212f83"
+    },
+    {
+     "name": "dist/sonmal_111.part004",
+     "size": 315891,
+     "sha256": "c4a262c9d763746691d440243dd19fff547c8a729018d907727b276a0d686246"
     }
    ]
   },
