@@ -191,7 +191,7 @@ const PADDLE_PRICES = {
     settle: "pri_01m7rtd3fhy6e8ngwknxjkx2dj",
     money: "pri_01m7rtd2tv6grqdew30084cbn3",
   bisu:      "pri_01m40d0s3p0xqzp57e5n8dezj9",
-  garifile:  "pri_01m7rtd2tv6grqdew30084cbn3",
+  garifile:  "pri_01mafjxph6hpg1m1bjtedmbdna",   // [2026-12-23] 파일판은 한 번 결제(평생) — 칸 구독에서 떼어 냄
   moahwp:    "pri_01m7rtd2tv6grqdew30084cbn3",
   gongmun:   "pri_01m7rtcq03pqeem2qggdtr0zg0",
   merger:      "pri_01m7rtd2tv6grqdew30084cbn3",
@@ -222,7 +222,7 @@ const PADDLE_PRICES = {
 // 위 표의 값 열쇠는 그 도구가 들어 있는 칸의 «달마다» 값이다. 1년 값은 아래 표에 있다.
 // 어느 도구를 샀는지는 결제창의 customData.tool 로 열쇠 발급소에 알려 준다.
 const PLAN_YEAR = {small:"pri_01m7rtd2ghjhas1egcr0pej0qg",normal:"pri_01m7rtd35cc7xam5tzcbhbcnhj",large:"pri_01m7rtd3sy4ayk26fxgrw2ash6",all:"pri_01m7rtd4ejjm1b7ttq9wea7cgc"};
-const TOOL_PLAN = {garden:["small","garden"],handwrite:["small","handwrite"],counter:["small","register"],proofbox:["small","proofbox"],quick:["small","quick"],gongmun:["small","gongmun"],stampcut:["small","stampcut"],merger:["normal","merge"],formfiller:["normal","formfill"],booking:["normal","reservation"],scanlike:["normal","scanlike"],listcompare:["normal","compare"],moahwp:["normal","moahwp"],garifile:["normal","garifile"],money:["normal","money"],songfactory:["normal","songfactory"],hoeuirok:["large","hoeuirok"],settle:["large","settle"],translator_basic:["large","translator"],translator_all:["large","translator"],bundle:["all","all"]};
+const TOOL_PLAN = {garden:["small","garden"],handwrite:["small","handwrite"],counter:["small","register"],proofbox:["small","proofbox"],quick:["small","quick"],gongmun:["small","gongmun"],stampcut:["small","stampcut"],merger:["normal","merge"],formfiller:["normal","formfill"],booking:["normal","reservation"],scanlike:["normal","scanlike"],listcompare:["normal","compare"],moahwp:["normal","moahwp"],money:["normal","money"],songfactory:["normal","songfactory"],hoeuirok:["large","hoeuirok"],settle:["large","settle"],translator_basic:["large","translator"],translator_all:["large","translator"],bundle:["all","all"]};
 const PADDLE_SUCCESS = { office: "https://valuestools.kr/download.html?paid=1" };
 Paddle.Initialize({ token: PADDLE_CLIENT_TOKEN });
 function payWithPaddle(key, cycle) {
@@ -903,19 +903,9 @@ article.goods.hide{display:none !important}
       "offers": {
        "@type": "Offer",
        "priceCurrency": "KRW",
-       "price": "29000",
+       "price": "25000",
        "availability": "https://schema.org/InStock",
-       "url": "https://valuestools.kr/",
-       "priceSpecification": {
-        "@type": "UnitPriceSpecification",
-        "price": "29000",
-        "priceCurrency": "KRW",
-        "referenceQuantity": {
-         "@type": "QuantitativeValue",
-         "value": 1,
-         "unitCode": "ANN"
-        }
-       }
+       "url": "https://valuestools.kr/"
       },
       "author": {
        "@type": "Organization",
@@ -1460,11 +1450,11 @@ article.goods.hide{display:none !important}
 <li>폴더를 통째로 골라 한꺼번에 — 한/영 화면 전환</li></ul>
       </details>
 <div class="g-buy">
-        <span class="g-price">29,000<small>원</small></span><small style="font-size:14px;color:var(--ink-2)"> / 1년</small>
-        <span class="g-note">한 달에 2,417원꼴 · 1년에 한 번 결제<br>산 뒤 14일 안에는 묻지 않고 돌려드려요</span>
-        <a class="btn fill" href="javascript:void(0)" onclick="payWithPaddle('garifile','y')">1년 결제하기</a>
-        <a class="btn line" href="파일판.html">체험판 먼저 써 보기</a>
-        <span class="g-note">체험판은 한 번에 3장까지 가릴 수 있어요 — 가리는 방식은 정품과 똑같고, 장수만 막아요.</span>
+        <span class="g-price">25,000<small>원</small></span><small style="font-size:14px;color:var(--ink-2)"> / 한 번 결제 · 평생</small>
+        <span class="g-note">3장까지는 무료 · 프로는 한 번만 내면 계속 써요(다시 결제 없음)<br>산 뒤 14일 안에는 묻지 않고 돌려드려요</span>
+        <a class="btn fill" href="javascript:void(0)" onclick="payWithPaddle('garifile')">프로 한 번 결제하기</a>
+        <a class="btn line" href="파일판.html">무료로 먼저 써 보기</a>
+        <span class="g-note">무료판은 한 번에 3장까지 가릴 수 있어요 — 가리는 방식은 프로와 똑같고, 장수만 막아요.</span>
       </div>
 
       <details class="g-reviews">
@@ -1856,8 +1846,8 @@ article.goods.hide{display:none !important}
     <div style="display:flex;flex-wrap:wrap;align-items:center;gap:22px">
       <div style="flex:1 1 320px">
         <div class="g-head"><span class="g-emoji">🧡</span><h3>밸류스 전부 — 윈도우 프로그램 열여섯 가지 + AI 백화점</h3></div>
-        <p class="g-tag">낱개로 다 사면 1년 474,000원, 전부로는 1년 149,000원입니다 (한 달 14,900원으로도 됩니다)</p>
-        <p class="g-story">이 가게에서 1년 결제로 파는 <b>열여섯 가지가 전부</b> 열립니다 — 회의록 만들개 · 정산 대조기 · 통역책상(열다섯 말) · 밸류스 자료취합기 · 밸류스 서식채우기 · 한글 모아담기 · 가려서 보내기 파일판 · 돈 맞추개 · 예약수첩 · 스캔한 것처럼 · 노래 공장 · 빠른입력기 · 공문 검사개 · 밸류스 계산대 · 책상 위 정원 · 마음 서랍.
+        <p class="g-tag">낱개로 다 사면 470,000원, 전부로는 1년 149,000원입니다 (한 달 14,900원으로도 됩니다)</p>
+        <p class="g-story">이 가게에서 낱개로 파는 <b>열여섯 가지가 전부</b> 열립니다 — 회의록 만들개 · 정산 대조기 · 통역책상(열다섯 말) · 밸류스 자료취합기 · 밸류스 서식채우기 · 한글 모아담기 · 가려서 보내기 파일판 · 돈 맞추개 · 예약수첩 · 스캔한 것처럼 · 노래 공장 · 빠른입력기 · 공문 검사개 · 밸류스 계산대 · 책상 위 정원 · 마음 서랍.
           <a href="ai/?lang=ko">AI 백화점</a>의 방도 전부 함께 쓰십니다. 무료로 드리는 도구(캡처 색연필 · PDF 반짇고리 · 폴더지킴이 · 명단대조기 · 받아쓰기 · 작업 증거 상자 · 문서 견주기 · 서류 묶음 · 도장 오리개 · 쪽 앉히기)와 「밸류스 단추」도 물론 같이 옵니다.</p>
         <p class="g-note" style="max-width:none;margin-top:8px">※ <b>자동화 비서 · AI 사무직원</b>은 따로 파는 큰 물건이라 이 묶음에 들어 있지 않습니다. 있는 그대로 알려 드립니다.</p>
       </div>

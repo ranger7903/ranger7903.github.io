@@ -223,7 +223,7 @@ fetch('prices.json', {cache:'no-store'}).then(function(r){ return r.json(); }).t
     if (v['무료'] || !v['원'] || skip[k]) return;
     if (!v['paddle']) return;
     // [2026-11-19] Every paid tool is now a plan; schools and offices get the yearly price.
-    items.push({ key:k, name:(EN[k] || v['이름']) + (v['1년원'] ? ' (1 year)' : ''), won:(v['1년원'] || v['원']), pid:(v['paddle_1년'] || v['paddle']), tool:(v['설치파일'] === '*' ? 'all' : v['설치파일']) });
+    items.push({ key:k, name:(EN[k] || v['이름']) + (v['1년원'] ? ' (1 year)' : v['한번결제'] ? ' (one-time, lifetime)' : ''), won:(v['1년원'] || v['원']), pid:(v['paddle_1년'] || v['paddle']), tool:(v['설치파일'] === '*' ? 'all' : v['설치파일']) });
   });
   items.sort(function(a,b){ return b.won - a.won; });
   draw();

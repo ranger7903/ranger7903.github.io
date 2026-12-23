@@ -349,25 +349,30 @@
    ]
   },
   "garifile": {
-   "saveAs": "밸류스 가려서 보내기 파일판 설치.exe",
-   "version": "2026-11-19",
-   "totalSize": 20556943,
-   "sha256": "8a8015141f4dbc2fc6e8fa61da9415198b5f31a5f13f7c9c55adc067576a962f",
+   "saveAs": "VALUES Send Safely (Files) Setup (1.5.1).exe",
+   "version": "2026-12-23 v1.5.1",
+   "totalSize": 31273895,
+   "sha256": "af3639e7ccfa7b09f9e81cedc4769733c9c0d65784ec02d8983ce16f58ce2627",
    "parts": [
     {
-     "name": "dist/garifile_1119.part000",
+     "name": "dist/garifile_151.part000",
      "size": 9437184,
-     "sha256": "9bd2aa430efe7a267e573bf94b41ef2b53bec4a063eecea14dca94dd65df135c"
+     "sha256": "61e0fd023916d617061d90e61f720c076bc05963c6c6b291ee6ebd956eed6ebc"
     },
     {
-     "name": "dist/garifile_1119.part001",
+     "name": "dist/garifile_151.part001",
      "size": 9437184,
-     "sha256": "bf4c517b3f76fb4224855678fc3ce8461b89fa779012fa3c72f9f4a893126cf4"
+     "sha256": "c3f0a997669cf161181dcce282d107be6cb375db5e244a5f51d0adeff3348dd2"
     },
     {
-     "name": "dist/garifile_1119.part002",
-     "size": 1682575,
-     "sha256": "e62307aeddbbd275b1db803a5401fc005fa3c39e8742cb05a44b168f953b02c3"
+     "name": "dist/garifile_151.part002",
+     "size": 9437184,
+     "sha256": "3b20c98dfdac4bbc4569d2b732883a10c9e14411536a75c6062782d51977bd3a"
+    },
+    {
+     "name": "dist/garifile_151.part003",
+     "size": 2962343,
+     "sha256": "a20d42c0c7aa98fe82688605c7c2fef8b2b9ed55ebc6c5a4855b9761467b718c"
     }
    ]
   },
