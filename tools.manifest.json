@@ -2,78 +2,118 @@
  "base": "https://raw.githubusercontent.com/ranger7903/ranger7903.github.io/",
  "files": {
   "merge": {
-   "saveAs": "밸류스 스마트 자료취합기 설치.exe",
-   "version": "2026-11-19",
-   "totalSize": 56373896,
-   "sha256": "a1036fdd9f531d4f513e7dc4686d92bcf48e0225810032ccf5f8bfbca8bf1b02",
+   "saveAs": "밸류스 자료취합기 설치.exe",
+   "version": "2026-12-23 v1.6.1",
+   "totalSize": 36438219,
+   "sha256": "4570ea96eac52fce6b5d1bac307d693c738206e75ee65c9427664a8ce1d36856",
    "parts": [
     {
-     "name": "dist/merge_1119.part000",
-     "size": 9437184,
-     "sha256": "7aef94029018049bd764893cdd18fbaf184f77d7a31e919d602688ae9ea9796f"
+     "name": "dist/merge_161.part000",
+     "size": 3700000,
+     "sha256": "b17dc383c11ba6aeb05c71a1db589ed117b13e7a0f8e7d1509f8d155e31fac96"
     },
     {
-     "name": "dist/merge_1119.part001",
-     "size": 9437184,
-     "sha256": "00d1422abc072b8f964ba1f9354b3a93e57e423eed5e2993d2f05b5e78db19a7"
+     "name": "dist/merge_161.part001",
+     "size": 3700000,
+     "sha256": "b0ecaa3f05ac3b3d5671aa531152682d6820f4d3ccb460f652a8f090ab362ae6"
     },
     {
-     "name": "dist/merge_1119.part002",
-     "size": 9437184,
-     "sha256": "15c748d65375d7f371c2f985bd5f00837b192ff63888a50548a6cbd928569e35"
+     "name": "dist/merge_161.part002",
+     "size": 3700000,
+     "sha256": "ec009675aa562b5d5fe2ad9abb0ca03ca91dfb898a49abd557096addd193ee6c"
     },
     {
-     "name": "dist/merge_1119.part003",
-     "size": 9437184,
-     "sha256": "6513ba153f42df8f807fc02198ab28eb0c8e9ed7d214aadaa0d80c1bc7f58fb9"
+     "name": "dist/merge_161.part003",
+     "size": 3700000,
+     "sha256": "044b59ab50de93af3ecc4bf495279c983b72de36a153a9703a1b38ab134d1aca"
     },
     {
-     "name": "dist/merge_1119.part004",
-     "size": 9437184,
-     "sha256": "7f48282b49a3c0f29a8c68f7a238b732941fd5a3499d8b44491445f751e4dab8"
+     "name": "dist/merge_161.part004",
+     "size": 3700000,
+     "sha256": "c62e6b32fe5531771d6ca31b306e3327a7ebc6371dcf8feacc942a7fa2846500"
     },
     {
-     "name": "dist/merge_1119.part005",
-     "size": 9187976,
-     "sha256": "62440d453a4677e2ce4c00ad88d0968930e4750483c5ca72255ffbe2df1f8ed6"
+     "name": "dist/merge_161.part005",
+     "size": 3700000,
+     "sha256": "cba6609c27dd954ab7b19c339212d54c1f62c4cb61ae5b34bbbbe0ecc88ca82b"
+    },
+    {
+     "name": "dist/merge_161.part006",
+     "size": 3700000,
+     "sha256": "756b5a54cf1a3a9f6ba55682a0b17ab3cac40c47f11b623fb66395f3e580c0c6"
+    },
+    {
+     "name": "dist/merge_161.part007",
+     "size": 3700000,
+     "sha256": "f9da8957a68f032f5612bab511678c53e28b630bacc2cc6a948c4b3942435701"
+    },
+    {
+     "name": "dist/merge_161.part008",
+     "size": 3700000,
+     "sha256": "b80f990a17259b713174918a5891e7a55ab15f15a845e3c45df63c66d0665cd9"
+    },
+    {
+     "name": "dist/merge_161.part009",
+     "size": 3138219,
+     "sha256": "d6522e2244d4f0baa84090b3ce2714001c2dc217687dde6fcd670e48e0af0fa7"
     }
    ]
   },
   "formfill": {
-   "saveAs": "밸류스 스마트 서식채우기 설치.exe",
-   "version": "2026-11-19",
-   "totalSize": 56399469,
-   "sha256": "3f1d86bbe4737235bba69225431744aedf5836d554c5844c17f9af6de0035d03",
+   "saveAs": "밸류스 서식채우기 설치.exe",
+   "version": "2026-12-23 v1.5.5",
+   "totalSize": 36486007,
+   "sha256": "5cd1155a8c561399f73021377e173b97375b15639c4c43ee734d8b3210d5c9f2",
    "parts": [
     {
-     "name": "dist/formfill_1119.part000",
-     "size": 9437184,
-     "sha256": "9e42969107acdedec9b1549bdbebb1e43018c0a9a60b3f1a23f66ff373afd37c"
+     "name": "dist/formfill_155.part000",
+     "size": 3700000,
+     "sha256": "4d64e27ea339f6420d8e575522a5e7e6c7debb4d03f7a93ee7f0ce276e63d290"
     },
     {
-     "name": "dist/formfill_1119.part001",
-     "size": 9437184,
-     "sha256": "f47914b99e75facd6cb219d808b98438cf4771a1b9eb07427c251d10b0452bac"
+     "name": "dist/formfill_155.part001",
+     "size": 3700000,
+     "sha256": "e713cf9ce7bcfd4825f685773241b9e3cc6767f5c59b3feb8ce26f12d669fde6"
     },
     {
-     "name": "dist/formfill_1119.part002",
-     "size": 9437184,
-     "sha256": "258ad00e90b2e9faee25236d3bd43484617729e71f1b9163255a898e94b4f3be"
+     "name": "dist/formfill_155.part002",
+     "size": 3700000,
+     "sha256": "ce607d5dc24cea353c09bd58f7b98c3350e667bb0fa249d9b56fc51b5b68d512"
     },
     {
-     "name": "dist/formfill_1119.part003",
-     "size": 9437184,
-     "sha256": "ab939b0207fff03bf3f151cbba46d33c8afda9f0f0c526e49eb81ed7540730c7"
+     "name": "dist/formfill_155.part003",
+     "size": 3700000,
+     "sha256": "d752cf8ace2c3d7018da5bda79e0b235839c73ae655e5448327c64b047699d7f"
     },
     {
-     "name": "dist/formfill_1119.part004",
-     "size": 9437184,
-     "sha256": "08c32fc5fba3613b273900d34bf9d6be743ba8774fa562ac47d33149e8ba9426"
+     "name": "dist/formfill_155.part004",
+     "size": 3700000,
+     "sha256": "24159f5bd2ef14109e8a671f90a7917b83e5bf0d0ea61c454bf0fa88b89bc8fa"
     },
     {
-     "name": "dist/formfill_1119.part005",
-     "size": 9213549,
-     "sha256": "c1a01430dfd899b89ababcfe8433b72240b656dc501465fc7a208f59d9f5dad8"
+     "name": "dist/formfill_155.part005",
+     "size": 3700000,
+     "sha256": "5e6e5498e34007359971e7ed9972bd605baca6ff5cec9e89c215e6ef0edadc38"
+    },
+    {
+     "name": "dist/formfill_155.part006",
+     "size": 3700000,
+     "sha256": "079a63f881c1082754d0e4b9e8de5bc450bb2c0709f4d8580b2b422752aa54f5"
+    },
+    {
+     "name": "dist/formfill_155.part007",
+     "size": 3700000,
+     "sha256": "b260033274000dd02728bca5534bdcee0134f6ba89bd719db8220574c86712b8"
+    },
+    {
+     "name": "dist/formfill_155.part008",
+     "size": 3700000,
+     "sha256": "9058fb73dfaa13f06eb5694f616bc3ce2ae8142609208a92d2274a130a5b608a"
+    },
+    {
+     "name": "dist/formfill_155.part009",
+     "size": 3186007,
+     "sha256": "10709589ef71567bcaa5f96ec56ac2d239dd8606d8ad78e0c58afdfb6c6ea542"
     }
    ]
   },
