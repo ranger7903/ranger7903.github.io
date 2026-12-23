@@ -185,29 +185,94 @@
   },
   "money": {
    "saveAs": "밸류스 돈 맞추개.zip",
-   "version": "2026-11-19",
-   "totalSize": 33312533,
-   "sha256": "f61d812667e47783b8a8a68e5f8355a4edc61f09cc18fb2520693906be6bcaa2",
+   "version": "2026-12-24",
+   "totalSize": 62838677,
+   "sha256": "2aeef54e9b2af78a73ce6df6ac1297d603a0a7bfc05e8616123fedac59fb4579",
    "parts": [
     {
-     "name": "dist/money_1119.part000",
-     "size": 9437184,
-     "sha256": "ad59e46f178ae2145b605e0f399e62c307b2164a354d709b652ca230157084aa"
+     "name": "dist/money_1223.part000",
+     "size": 3700000,
+     "sha256": "80355536f2ff71d47dae13cae2a2c2379f469468fb8e2b3f947e913d438836e5"
     },
     {
-     "name": "dist/money_1119.part001",
-     "size": 9437184,
-     "sha256": "05ffbe6c4692395e733bfabc44f8b69425810dc99f87ba74e0a3342b62408f88"
+     "name": "dist/money_1223.part001",
+     "size": 3700000,
+     "sha256": "d9125444a4c346d246981c68cfe89355cdda8a53da550454ef87f3f5a48d96b2"
     },
     {
-     "name": "dist/money_1119.part002",
-     "size": 9437184,
-     "sha256": "6c9679ec3db17e970a7429cf9630ece65ebc239e179078b711f20c4937566039"
+     "name": "dist/money_1223.part002",
+     "size": 3700000,
+     "sha256": "76115587e3c7eadfb7392418254f87529fbf2b6b11caa2dd05f21bc3b4f6324e"
     },
     {
-     "name": "dist/money_1119.part003",
-     "size": 5000981,
-     "sha256": "1c115d4443cfbac327cc5dda9ef31a33efd789aa131d77cad12b453d7ca9bb42"
+     "name": "dist/money_1223.part003",
+     "size": 3700000,
+     "sha256": "ab59b66c26b631b6b27c863576f085455e497f79bc4405d8fbc7ae471a3aad20"
+    },
+    {
+     "name": "dist/money_1223.part004",
+     "size": 3700000,
+     "sha256": "ad245538bd19516881c0e2f10f5208d244e344fd8d7466099ac4821522040128"
+    },
+    {
+     "name": "dist/money_1223.part005",
+     "size": 3700000,
+     "sha256": "b8ad8b391631fdfd7293a263cddc6e7cd004136bc91f6e201c6ebdba78e1bcf5"
+    },
+    {
+     "name": "dist/money_1223.part006",
+     "size": 3700000,
+     "sha256": "45c7c9809ea3fdd673738a16b0bdde618f0f5e1bce90157c442d44d30c564902"
+    },
+    {
+     "name": "dist/money_1223.part007",
+     "size": 3700000,
+     "sha256": "36db9a9dae20be79dcc75aa433ff04b10c887456f44df6605dd2ed5321417175"
+    },
+    {
+     "name": "dist/money_1223.part008",
+     "size": 3700000,
+     "sha256": "d888725f2ba66e3dc5688ea74eae417a140c336712e984c8e710b96281ef1d96"
+    },
+    {
+     "name": "dist/money_1223.part009",
+     "size": 3700000,
+     "sha256": "82b7a55cf84914b2b0ca6a82c5dc6b6718515bfbc0f11840b0e1c0f938407544"
+    },
+    {
+     "name": "dist/money_1223.part010",
+     "size": 3700000,
+     "sha256": "9f532ad4b9e4afc85be88024601f653f1a82271980168a8d31b723bf5a95e5b2"
+    },
+    {
+     "name": "dist/money_1223.part011",
+     "size": 3700000,
+     "sha256": "149099b4fecb659ffed6e0e4b7f479138c6839b3a229898a9ee48f0b1ed4d6f1"
+    },
+    {
+     "name": "dist/money_1223.part012",
+     "size": 3700000,
+     "sha256": "f3410e9149f093f05f13e9dc7ca6735cc91e35b10242fbdc26fc1c903e9144bd"
+    },
+    {
+     "name": "dist/money_1223.part013",
+     "size": 3700000,
+     "sha256": "b214d65559711409de1b54499d48fcd692ef508f080476ac779525ca04621b73"
+    },
+    {
+     "name": "dist/money_1223.part014",
+     "size": 3700000,
+     "sha256": "fa5e730ad797780b651bba607e6fc3811d28944b55f9319205cd186c31b18945"
+    },
+    {
+     "name": "dist/money_1223.part015",
+     "size": 3700000,
+     "sha256": "f85176a02229add934db9b8d8c78636f53b28e114384851ea6cc5dba78128317"
+    },
+    {
+     "name": "dist/money_1223.part016",
+     "size": 3638677,
+     "sha256": "ce8045e753c370beb77e4478db01565b6529ef07bcb4c9c562fea99f7e8ac59e"
     }
    ]
   },
@@ -1075,74 +1140,169 @@
   },
   "hoeuirok": {
    "saveAs": "밸류스 회의록 만들개 설치.exe",
-   "version": "2026-11-19",
-   "totalSize": 115064427,
-   "sha256": "4f465f84966abe3bca390df67b0c8ec3c630165cce19a43b4b137b7774e7e24b",
+   "version": "2026-12-24 v1.1.3",
+   "totalSize": 115053657,
+   "sha256": "57c5553e32fdb3c34a2f0a82390e20dbe884a5433f86abeabd2ce33fbd9c3d67",
    "parts": [
     {
-     "name": "dist/hoeuirok_1119.part000",
-     "size": 9437184,
-     "sha256": "5cc569bed1a8d01c585c0da7d073f631d702e4b74e5138aa96eda8be9380c0c9"
+     "name": "dist/hoeuirok_113.part000",
+     "size": 3700000,
+     "sha256": "301a196c29a0e95b96f7c12fe226bb7736f2e2d0fa853adca69e1c0f2201ceca"
     },
     {
-     "name": "dist/hoeuirok_1119.part001",
-     "size": 9437184,
-     "sha256": "e707754847a822d126db500773b3430a36ff11c753cf0d51309525cab59e69bc"
+     "name": "dist/hoeuirok_113.part001",
+     "size": 3700000,
+     "sha256": "f36e3c9f29a6f05b40f92fdd1d1b92fa88c909cf2a0ef0db86b2e8f49de493b5"
     },
     {
-     "name": "dist/hoeuirok_1119.part002",
-     "size": 9437184,
-     "sha256": "9d144717928cea8b3dfa743e293f927640667c2367e02815067a3c4b087f42c1"
+     "name": "dist/hoeuirok_113.part002",
+     "size": 3700000,
+     "sha256": "a33c0311e0707d732c0a59fe599bea4f8b687b481f7ca3d37b30bbca80186540"
     },
     {
-     "name": "dist/hoeuirok_1119.part003",
-     "size": 9437184,
-     "sha256": "64b18bda1fc80a42e8fa31ba8a7838333bd09547019a73a0bde0d41cd52edfb4"
+     "name": "dist/hoeuirok_113.part003",
+     "size": 3700000,
+     "sha256": "d5bbcad83fb06b7171485c9534a603ec982c4f139dbd89d3b2329483f9dc7797"
     },
     {
-     "name": "dist/hoeuirok_1119.part004",
-     "size": 9437184,
-     "sha256": "ac51074e4da9376f9ab569c7c3212abcb7216e0dfc989781fb8eed753ee94cb1"
+     "name": "dist/hoeuirok_113.part004",
+     "size": 3700000,
+     "sha256": "5cb4aa8c5dd8c2bf5121250a092064049dad776b93ca080276cf4ee84f757078"
     },
     {
-     "name": "dist/hoeuirok_1119.part005",
-     "size": 9437184,
-     "sha256": "036b1346267964d9ccb189ec7f10623651fec6a6c5efb56f089324e999b10c2d"
+     "name": "dist/hoeuirok_113.part005",
+     "size": 3700000,
+     "sha256": "5a1741ff5429c4fef5eb1d053eaad174208e9cadadcaf028a798e5d55b771117"
     },
     {
-     "name": "dist/hoeuirok_1119.part006",
-     "size": 9437184,
-     "sha256": "6c4e33db26f26b5f3764a635f4986a109b6be77ac45cd24f35690b1ce73bd272"
+     "name": "dist/hoeuirok_113.part006",
+     "size": 3700000,
+     "sha256": "86c89a49a2cafedcf27081a460069930cfa3ec1f893266f1ede22465aeebd880"
     },
     {
-     "name": "dist/hoeuirok_1119.part007",
-     "size": 9437184,
-     "sha256": "6b031d67625a88441ab36a486f003e86d93043a9eb6e4046d8b44eddcd2b6fe0"
+     "name": "dist/hoeuirok_113.part007",
+     "size": 3700000,
+     "sha256": "c799f34f66cf5fcf5745a373d5ba008f610d4fe541d36c20a4108ed1093ab8a7"
     },
     {
-     "name": "dist/hoeuirok_1119.part008",
-     "size": 9437184,
-     "sha256": "882e87408c500e10b9084659c81a024357940cb0a884493dc45fd74c46265d54"
+     "name": "dist/hoeuirok_113.part008",
+     "size": 3700000,
+     "sha256": "aaaa93b336fa0b3aecc50805ba198f78c91d1312dad0130ea176ea6cf05d0420"
     },
     {
-     "name": "dist/hoeuirok_1119.part009",
-     "size": 9437184,
-     "sha256": "a648bc0514e9059f0e70bc812023526dfe94787fc4be664947a63ecd7a22cc87"
+     "name": "dist/hoeuirok_113.part009",
+     "size": 3700000,
+     "sha256": "9a56ea294b312f7630ecad4c90b2c0c5e4f4f42c45852fd083bcad73d34388fe"
     },
     {
-     "name": "dist/hoeuirok_1119.part010",
-     "size": 9437184,
-     "sha256": "3a7a21bfe7d4e516b5835104f3f312df83610d381ec16f24e22a384225a8faf2"
+     "name": "dist/hoeuirok_113.part010",
+     "size": 3700000,
+     "sha256": "e250e113e8ee12968b6cfa92c5e0b20367e9ab047f231b34fa70cbe069847ab9"
     },
     {
-     "name": "dist/hoeuirok_1119.part011",
-     "size": 9437184,
-     "sha256": "eee0cfe0442bc9839f2f8c0c1714c23f970d5cb1454a3380a2bc39966d82eb16"
+     "name": "dist/hoeuirok_113.part011",
+     "size": 3700000,
+     "sha256": "98e141dd69811e77f9741bc36591a6f7a4ab2dead406bb807d6a32b5b2bda85b"
     },
     {
-     "name": "dist/hoeuirok_1119.part012",
-     "size": 1818219,
-     "sha256": "3ff8013e27aa8fa3e70eab2f9b0e75d4cb4aeb1fe70f22e7dc333df5612db459"
+     "name": "dist/hoeuirok_113.part012",
+     "size": 3700000,
+     "sha256": "dd92f81d02bd3f642b88ee87eb9dbb1a0914be223de8d8dcb2bbda20954d97dd"
+    },
+    {
+     "name": "dist/hoeuirok_113.part013",
+     "size": 3700000,
+     "sha256": "c8adf67254f5e8313824674886c432b0fbe7db034f018c9d2415e719e40f8d44"
+    },
+    {
+     "name": "dist/hoeuirok_113.part014",
+     "size": 3700000,
+     "sha256": "8a9e850a0aad133fb34d4994f7e7c6b53f1b87194b3b3decbf719c87b2786d82"
+    },
+    {
+     "name": "dist/hoeuirok_113.part015",
+     "size": 3700000,
+     "sha256": "b845f8688abc6a80f6ba565a83b12988c444e8efa15c96ce23413813f8478de1"
+    },
+    {
+     "name": "dist/hoeuirok_113.part016",
+     "size": 3700000,
+     "sha256": "0bcf033496bd5fcd88de462802774a35b04ce9b9828c0c46d345752000070f93"
+    },
+    {
+     "name": "dist/hoeuirok_113.part017",
+     "size": 3700000,
+     "sha256": "248ed62441c5fa8780807d26de9bbfd413daa9478fc519355d57134542ae68fc"
+    },
+    {
+     "name": "dist/hoeuirok_113.part018",
+     "size": 3700000,
+     "sha256": "6ec7d9839bfa1b31f3065267312a56f982a6858848226857752b731f2be3e5ad"
+    },
+    {
+     "name": "dist/hoeuirok_113.part019",
+     "size": 3700000,
+     "sha256": "6593ada947279759fdee733c297af2e4114b50398e63c8be379afb8e551556e6"
+    },
+    {
+     "name": "dist/hoeuirok_113.part020",
+     "size": 3700000,
+     "sha256": "47345fcba320e9f421225d156c9634b1036df6e593e24b69bffefb9786e0dd60"
+    },
+    {
+     "name": "dist/hoeuirok_113.part021",
+     "size": 3700000,
+     "sha256": "e3d90c00d42a79422cdfb790660a1dd508fea51d5c4ab81f7de3a931f1a83651"
+    },
+    {
+     "name": "dist/hoeuirok_113.part022",
+     "size": 3700000,
+     "sha256": "5894cdeb0d1f937eadcab1ea8797a3a322828a6ef6a663749fa9aec5217e32cb"
+    },
+    {
+     "name": "dist/hoeuirok_113.part023",
+     "size": 3700000,
+     "sha256": "3d833689b0ac396212374ce77caaebe8be77506fa4983959107d0134e72deb26"
+    },
+    {
+     "name": "dist/hoeuirok_113.part024",
+     "size": 3700000,
+     "sha256": "61b8526a61ebf21569183a2d2a7e24a90eb0477375872b97ddf96d92ff254e23"
+    },
+    {
+     "name": "dist/hoeuirok_113.part025",
+     "size": 3700000,
+     "sha256": "d8c4a55acd86971e7c0ec91a81253780f6612baa57276d8d8f05566591854485"
+    },
+    {
+     "name": "dist/hoeuirok_113.part026",
+     "size": 3700000,
+     "sha256": "45fc2680e8b0b6d1abda6fd65b34495938e67e4c71c40ef38f1e7b6db79cd944"
+    },
+    {
+     "name": "dist/hoeuirok_113.part027",
+     "size": 3700000,
+     "sha256": "ec3e19ff359a355eabdd63e80d7fad55cda0b47b83581e0f64ffa9a0d54caa3f"
+    },
+    {
+     "name": "dist/hoeuirok_113.part028",
+     "size": 3700000,
+     "sha256": "0658cd3ec8dd9cec95fbecc4385eaf262af46f2ecd96a2b9b52be56f9b6bb028"
+    },
+    {
+     "name": "dist/hoeuirok_113.part029",
+     "size": 3700000,
+     "sha256": "9eef0532b7181447fd8c58f42db1c0c69bff07420b311e7b65fbfd5ec70e43db"
+    },
+    {
+     "name": "dist/hoeuirok_113.part030",
+     "size": 3700000,
+     "sha256": "6362cc55fd6933a9d95d8d7c129a2a4f90d668564b40b96fe3411b063ca46e4f"
+    },
+    {
+     "name": "dist/hoeuirok_113.part031",
+     "size": 353657,
+     "sha256": "9868ac1c60a77e7a6064387ccbad3eb5ab0fcf9d5d9587fc95091496dd9f2f5d"
     }
    ]
   },
