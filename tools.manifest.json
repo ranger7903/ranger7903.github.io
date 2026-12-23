@@ -191,37 +191,57 @@
   },
   "keeper": {
    "saveAs": "밸류스 폴더지킴이 설치.exe",
-   "version": "2026-11-17 v1.3",
-   "totalSize": 13650336,
-   "sha256": "11be9c53e5f95279a869756c42af8e06ead5d53d9238358b7b12eae1a65c07ae",
+   "version": "2026-12-23 v1.3.1",
+   "totalSize": 12570912,
+   "sha256": "53c41a07af04415a05ed5be0d08ed495dec01bd29256e7be016d4889bb3ac28c",
    "parts": [
     {
-     "name": "dist/keeper_1117.part000",
-     "size": 9437184,
-     "sha256": "1b40aa2f65f4c72d8ec16c262a4ed2e85c81f59e5ddad652805a21b952731f28"
+     "name": "dist/keeper_131.part000",
+     "size": 3700000,
+     "sha256": "58e283cf71c932dc88459cc23d921b37b46f6fb38e33816c6a3c18b67aa0dc54"
     },
     {
-     "name": "dist/keeper_1117.part001",
-     "size": 4213152,
-     "sha256": "93964afd6f71b1d12130bbc51b65df92fa77860842408cac621b874c6490a7a5"
+     "name": "dist/keeper_131.part001",
+     "size": 3700000,
+     "sha256": "d9ebb2d020ee995795665287b25e11ca5d404263b604fe75809b053691c12e5b"
+    },
+    {
+     "name": "dist/keeper_131.part002",
+     "size": 3700000,
+     "sha256": "b296a54ad8ed64557100926cc9f676084226000eb8a9dc53aef81b09cb9f783a"
+    },
+    {
+     "name": "dist/keeper_131.part003",
+     "size": 1470912,
+     "sha256": "21b6d406bf8aab5857b3c0a0f4bca323e5d8f7bf90f38b49a74d9a58b63daf82"
     }
    ]
   },
   "garden": {
    "saveAs": "밸류스 책상 위 정원 설치.exe",
-   "version": "2026-11-19",
-   "totalSize": 13686386,
-   "sha256": "40e7d0f18dc94731e2c18345527cb170c6be2e710bce118cc4fea4d7fb2a60e9",
+   "version": "2026-12-23 v1.5.2",
+   "totalSize": 13056703,
+   "sha256": "2a50488e5b1bc665105c57ef184858d5ff44d1138235fd8b4ee2217ae288cd59",
    "parts": [
     {
-     "name": "dist/garden_1119.part000",
-     "size": 9437184,
-     "sha256": "70544762add6ceef6b744eea41a17e6ed812f2f2382e1c53c40e3c7da92783c5"
+     "name": "dist/garden_152.part000",
+     "size": 3700000,
+     "sha256": "6b725cfaa54436687e99232654a5b950138cad85480bd7301a4f52b8d5f34063"
     },
     {
-     "name": "dist/garden_1119.part001",
-     "size": 4249202,
-     "sha256": "0709af708e8865d3016ab2de2537badb3cd87b9efb8398d3ffed328bfff6f634"
+     "name": "dist/garden_152.part001",
+     "size": 3700000,
+     "sha256": "3e44e3523634d7137721c9537df658e09afe18668ebb541b27c1556f7fe49f66"
+    },
+    {
+     "name": "dist/garden_152.part002",
+     "size": 3700000,
+     "sha256": "4ff779c5c84826d2d2e31b89e41a773284ecbb6557664769d16d755952eb21bc"
+    },
+    {
+     "name": "dist/garden_152.part003",
+     "size": 1956703,
+     "sha256": "09169e074c06fa91f03c19921953eae1d4ee35fc7c5219f1e599260f1cb79110"
     }
    ]
   },
@@ -314,19 +334,29 @@
   },
   "reservation": {
    "saveAs": "밸류스 예약수첩 설치.exe",
-   "version": "2026-11-19",
-   "totalSize": 13646628,
-   "sha256": "3105c509583f4b8b7086f3a25656c0f58d3c705643b20f5e8d3f8f24a528d820",
+   "version": "2026-12-23 v1.5.2",
+   "totalSize": 13018191,
+   "sha256": "787b040435de1525d13480bb7ee613a54beb723275494cbc5f114d64abf75249",
    "parts": [
     {
-     "name": "dist/reservation_1119.part000",
-     "size": 9437184,
-     "sha256": "32e6871735bef122fc42bed66e9a14ad95ddca3516b59f8929f57dfd35ff3769"
+     "name": "dist/reservation_152.part000",
+     "size": 3700000,
+     "sha256": "33beeb55bbadeab0cffc7e6a15f1f285b27ac391c75dad77069852887032195c"
     },
     {
-     "name": "dist/reservation_1119.part001",
-     "size": 4209444,
-     "sha256": "16c149d216623e47a81cb1bfd7c17d9bf01367641342261c992eac21123eec50"
+     "name": "dist/reservation_152.part001",
+     "size": 3700000,
+     "sha256": "dc5a4e334567a1e3a76683b7b3c5c0ea9a8de47d48b6ef2b94446ba519ef6c0a"
+    },
+    {
+     "name": "dist/reservation_152.part002",
+     "size": 3700000,
+     "sha256": "fe6ffcee3491fa86d61dafeef4c6ec04a2b720b354827f12af308131fdb595fc"
+    },
+    {
+     "name": "dist/reservation_152.part003",
+     "size": 1918191,
+     "sha256": "53002bd75b5fefddfdd86dd4026a5474aebd87982b624698d4137ddc168f14be"
     }
    ]
   },
