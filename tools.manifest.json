@@ -173,19 +173,29 @@
   },
   "quick": {
    "saveAs": "밸류스 빠른입력기 설치.exe",
-   "version": "2026-11-19",
-   "totalSize": 13805708,
-   "sha256": "676bf84bfd166e0d333cec0597f1df6869a8ea6487b87a0c7af3ad3a6d41844b",
+   "version": "2026-12-23 v1.5.1",
+   "totalSize": 13807682,
+   "sha256": "cbade84d36ffe7be14c12e56cf2ad3a258b64b6a1bf37c8e40a7e4e77f73d1c0",
    "parts": [
     {
-     "name": "dist/quick_1119.part000",
-     "size": 9437184,
-     "sha256": "8afe48be753f910172dd2e0394c7a007fdeb4ec30ead7479ce16907a4f165789"
+     "name": "dist/quick_151b.part000",
+     "size": 3700000,
+     "sha256": "f293bd9059d9d66d9460a6ddda5c5de0b34351926d043099321dd1bb42c7b724"
     },
     {
-     "name": "dist/quick_1119.part001",
-     "size": 4368524,
-     "sha256": "21d0a029c2cd120a1d0fdf23eee7be6d334d1042b3e2e7ef123d6bc3c40f99c5"
+     "name": "dist/quick_151b.part001",
+     "size": 3700000,
+     "sha256": "442e2aa1138f9a907bd64ca6960205ed651406d9109bf4a6690cbc91ea8306a5"
+    },
+    {
+     "name": "dist/quick_151b.part002",
+     "size": 3700000,
+     "sha256": "d043a4971f1df69b31cee080a32e2f0397b2e664e405bdb30fb12effd123fa38"
+    },
+    {
+     "name": "dist/quick_151b.part003",
+     "size": 2707682,
+     "sha256": "531395f9b11e352d47ad53026285fb135d68e934efaf721fd234e6ac3114509d"
     }
    ]
   },
@@ -247,88 +257,148 @@
   },
   "handwrite": {
    "saveAs": "밸류스 마음 서랍 설치.exe",
-   "version": "2026-11-19",
-   "totalSize": 13704492,
-   "sha256": "d6c0addfca62b0e496a42b529b8cadd07393bf8a6112e84ffe9b26caba8d8e15",
+   "version": "2026-12-23 v1.5.2",
+   "totalSize": 13071241,
+   "sha256": "87f5f957f292349494b2a6bfd40b9c3b5d032cf9e2f9987d86b059d399675f3b",
    "parts": [
     {
-     "name": "dist/handwrite_1119.part000",
-     "size": 9437184,
-     "sha256": "090fd31d2ba90e99d222b5e6501ad0fd73aa1ebe471248ee1513d05c91592ab9"
+     "name": "dist/handwrite_152b.part000",
+     "size": 3700000,
+     "sha256": "8dee1b7cdbabb8d7fc7030c9a188154bde142cf7c166414f7410b4e271a07807"
     },
     {
-     "name": "dist/handwrite_1119.part001",
-     "size": 4267308,
-     "sha256": "57de170ead0d4fd8fae4120a1ad68a0fb90a3b71649307737847fbeb71a7ce7c"
+     "name": "dist/handwrite_152b.part001",
+     "size": 3700000,
+     "sha256": "a5fc713b35e7ec670ab8ca5f3ccf978690e1dde4f13dbe2488b5ecfb39da8f30"
+    },
+    {
+     "name": "dist/handwrite_152b.part002",
+     "size": 3700000,
+     "sha256": "fe341263caf6cc377ab844f97c71e2ce57088637e688981f72fb06b22c16eca3"
+    },
+    {
+     "name": "dist/handwrite_152b.part003",
+     "size": 1971241,
+     "sha256": "5b96811405683d74b0598f07eaefc34d8defa0982de4dfd91241804f89b79263"
     }
    ]
   },
   "pdfkit": {
    "saveAs": "밸류스 PDF 반짇고리 설치.exe",
-   "version": "2026-11-14",
-   "totalSize": 19873309,
-   "sha256": "f57ac857ed091d7e6820791aef7a0412310ae13a3cc3cfa352c9a0ce5d492ff9",
+   "version": "2026-12-23 v1.6.1",
+   "totalSize": 19868732,
+   "sha256": "7244ceebe0bdc02b2376b6bd2f205ef79846cabfa6214c6cf741838015081512",
    "parts": [
     {
-     "name": "dist/pdfkit_1114w.part000",
-     "size": 9437184,
-     "sha256": "2d58e71488ef033a20318273318e14eb788e4766e608a4c9dd41cb24b09b55e3"
+     "name": "dist/pdfkit_161.part000",
+     "size": 3700000,
+     "sha256": "3d326d85833d10e3ea39a6e42185fecbbcc03824e9064546676251fa30b59322"
     },
     {
-     "name": "dist/pdfkit_1114w.part001",
-     "size": 9437184,
-     "sha256": "9056520c1113f2ff32f83914e697da36dd21007b01c5c20e6b07e7fac9f92cd2"
+     "name": "dist/pdfkit_161.part001",
+     "size": 3700000,
+     "sha256": "4d0aea9404a235bb7f8149446a075d300d507779ac721df9ef485d3271b12840"
     },
     {
-     "name": "dist/pdfkit_1114w.part002",
-     "size": 998941,
-     "sha256": "94bf933334c2e0b00ef2f85f0283c69adf7938bc94a2ca1bc6777fa5251c0936"
+     "name": "dist/pdfkit_161.part002",
+     "size": 3700000,
+     "sha256": "580acf569e2f36fed2a91f39efa582a121459ca60653b7a3d32310d02aee3cb4"
+    },
+    {
+     "name": "dist/pdfkit_161.part003",
+     "size": 3700000,
+     "sha256": "8b34749507b7735af8251ad01fd4209dd2479025cc60850bfb8f216cb82f90d8"
+    },
+    {
+     "name": "dist/pdfkit_161.part004",
+     "size": 3700000,
+     "sha256": "17ea332752f304b96db0c6b37fd6ea92a03b7eb00a1129e28fd8d2ab8ccd38b8"
+    },
+    {
+     "name": "dist/pdfkit_161.part005",
+     "size": 1368732,
+     "sha256": "3a81cc1a558b0f10d09a00aaa5f483c142df7ca317f8c3fb383e37237a94d11f"
     }
    ]
   },
   "crayon": {
    "saveAs": "밸류스 캡처 색연필 설치.exe",
-   "version": "2026-11-14",
-   "totalSize": 24794822,
-   "sha256": "0fd0e14d528926b6db2add2305181f02929f58bed362155640e222eced6dceda",
+   "version": "2026-12-23 v1.5.1",
+   "totalSize": 24737015,
+   "sha256": "d68626e5d1220c44c3071188524f5ac7ade538fcbae5e3b6271382588b9794f4",
    "parts": [
     {
-     "name": "dist/crayon_1114w.part000",
-     "size": 9437184,
-     "sha256": "6becabb4ae3d9b82ec367a9b5ab923a40d7efb42cb9d2e705578b53faaa94c50"
+     "name": "dist/crayon_151.part000",
+     "size": 3700000,
+     "sha256": "efc5bfcd2ca04623020dc644c68927d76e3bf0305cf74b840e7ded1db50c42e2"
     },
     {
-     "name": "dist/crayon_1114w.part001",
-     "size": 9437184,
-     "sha256": "861731d59ba01b66650d300c2c21f89c95f45c3b4df98af87d324cafcf0d3cd4"
+     "name": "dist/crayon_151.part001",
+     "size": 3700000,
+     "sha256": "7e98e893fc8374dc1667e64a7158b18061b7c678f9b47c57b7181e2189c06b1d"
     },
     {
-     "name": "dist/crayon_1114w.part002",
-     "size": 5920454,
-     "sha256": "2730a9b055e53cacecf96235c5d93167b8d4acbd783a1052734823ecdbee4488"
+     "name": "dist/crayon_151.part002",
+     "size": 3700000,
+     "sha256": "dfae14ba33a8a2331969df29a7abcceca5e94d6f75a30a67a1bc0901dc91432f"
+    },
+    {
+     "name": "dist/crayon_151.part003",
+     "size": 3700000,
+     "sha256": "30bd564d9670fd3d4032692cdc2dc840be2bb76d57560d1d636ed2d81b40f4e0"
+    },
+    {
+     "name": "dist/crayon_151.part004",
+     "size": 3700000,
+     "sha256": "702161186ae6d5a4906456b949b75e758df3ab5b9fc086b6905ab72c157635ac"
+    },
+    {
+     "name": "dist/crayon_151.part005",
+     "size": 3700000,
+     "sha256": "c86d6691441bd3013ae8eca42fb0251463085f535baf418ee216ce466a919698"
+    },
+    {
+     "name": "dist/crayon_151.part006",
+     "size": 2537015,
+     "sha256": "8187ec888c144fffa234dc8afe83989d6d2db5a3234e428735a7e9313f70faed"
     }
    ]
   },
   "register": {
    "saveAs": "밸류스 계산대 설치.exe",
-   "version": "2026-11-19",
-   "totalSize": 19089749,
-   "sha256": "9cd0f5dc3f0eb5e112e9853d29c886bfe890890ffc674bf9b26be12ced2bffb6",
+   "version": "2026-12-23 v1.5.2",
+   "totalSize": 19067250,
+   "sha256": "4ed2f417a84c9d540b9dbe1935554bb1e9a7ecd6b7e94b3301c73fe2bb8bc119",
    "parts": [
     {
-     "name": "dist/register_1119.part000",
-     "size": 9437184,
-     "sha256": "600af3ca02cd34fd053079d90562248eb56193c8d2f831c2f798af34f1d07800"
+     "name": "dist/register_152b.part000",
+     "size": 3700000,
+     "sha256": "ecab302672d9000b66e51b97fb1b6a4009ac36d8dfe71b99c4249a1ab59bea3a"
     },
     {
-     "name": "dist/register_1119.part001",
-     "size": 9437184,
-     "sha256": "c97abd2507db54a8d5f86c00d13e5aa2011a156613b181f3ed9dc817f4a899d9"
+     "name": "dist/register_152b.part001",
+     "size": 3700000,
+     "sha256": "3fb532646592fad7738c7c9589e9571e8c394f7ddb4fd4e8c303b5c89eff2a74"
     },
     {
-     "name": "dist/register_1119.part002",
-     "size": 215381,
-     "sha256": "d2ce6b89a2d62fe8dbc5c98e9c8b0247759432ff7a751b309ffcfcf84e7dd464"
+     "name": "dist/register_152b.part002",
+     "size": 3700000,
+     "sha256": "e66923787aa3983cc1f37ba24b612c44c476f16982b35d24ba5fd33614b5a644"
+    },
+    {
+     "name": "dist/register_152b.part003",
+     "size": 3700000,
+     "sha256": "d255bb453ab86578551b2e6f7f5bcf235d26364be401df857c26e068ed94d856"
+    },
+    {
+     "name": "dist/register_152b.part004",
+     "size": 3700000,
+     "sha256": "4788d95355e6af30aa8e4de8102e1a90780d0d093ee78d7c78202cbbf4a9d644"
+    },
+    {
+     "name": "dist/register_152b.part005",
+     "size": 567250,
+     "sha256": "83edd87e8fe7930c235547a70e7c118e40d208c9540c986f10fda6dd875a6630"
     }
    ]
   },
