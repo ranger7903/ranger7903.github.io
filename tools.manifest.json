@@ -186,93 +186,93 @@
   "money": {
    "saveAs": "밸류스 돈 맞추개.zip",
    "version": "2026-12-24",
-   "totalSize": 62838677,
-   "sha256": "2aeef54e9b2af78a73ce6df6ac1297d603a0a7bfc05e8616123fedac59fb4579",
+   "totalSize": 62838814,
+   "sha256": "8e8c28b63fe4d3fa22b2346b50fe944d3ab0497da0aaac5cf82bd44e6d05d5c0",
    "parts": [
     {
-     "name": "dist/money_1223.part000",
+     "name": "dist/money_1224.part000",
      "size": 3700000,
-     "sha256": "80355536f2ff71d47dae13cae2a2c2379f469468fb8e2b3f947e913d438836e5"
+     "sha256": "de5b3cefda9d674ab35b4775221edf23f305af155b0a501d9a167c8bd525c043"
     },
     {
-     "name": "dist/money_1223.part001",
+     "name": "dist/money_1224.part001",
      "size": 3700000,
-     "sha256": "d9125444a4c346d246981c68cfe89355cdda8a53da550454ef87f3f5a48d96b2"
+     "sha256": "f3331005fee8d7870b13ec336731cc17c620dd9f70b2915161361dc111da0c7b"
     },
     {
-     "name": "dist/money_1223.part002",
+     "name": "dist/money_1224.part002",
      "size": 3700000,
-     "sha256": "76115587e3c7eadfb7392418254f87529fbf2b6b11caa2dd05f21bc3b4f6324e"
+     "sha256": "a5e9369072d798dfa0128200c4bf9d171634a120794c0e19739ab2b42c9fece8"
     },
     {
-     "name": "dist/money_1223.part003",
+     "name": "dist/money_1224.part003",
      "size": 3700000,
-     "sha256": "ab59b66c26b631b6b27c863576f085455e497f79bc4405d8fbc7ae471a3aad20"
+     "sha256": "c7cde87fd7f7e3a7eaf9fe64f334e37717d259e0ab3b009b73fb81381fdfaab8"
     },
     {
-     "name": "dist/money_1223.part004",
+     "name": "dist/money_1224.part004",
      "size": 3700000,
-     "sha256": "ad245538bd19516881c0e2f10f5208d244e344fd8d7466099ac4821522040128"
+     "sha256": "8497201c5a85532bdac307c6d61ef0ddd1e9d02f9cad1f9f8cec2a62e42fd4e8"
     },
     {
-     "name": "dist/money_1223.part005",
+     "name": "dist/money_1224.part005",
      "size": 3700000,
-     "sha256": "b8ad8b391631fdfd7293a263cddc6e7cd004136bc91f6e201c6ebdba78e1bcf5"
+     "sha256": "4df3d4f72d3242a7944480d602d8c1e71d6f8f1303ad11496ba8b0bc2fd53e84"
     },
     {
-     "name": "dist/money_1223.part006",
+     "name": "dist/money_1224.part006",
      "size": 3700000,
-     "sha256": "45c7c9809ea3fdd673738a16b0bdde618f0f5e1bce90157c442d44d30c564902"
+     "sha256": "6bfc1983be1493cde352810f3ebabe9dc3ed6e9ebb35e0bdd109468078b59a0e"
     },
     {
-     "name": "dist/money_1223.part007",
+     "name": "dist/money_1224.part007",
      "size": 3700000,
-     "sha256": "36db9a9dae20be79dcc75aa433ff04b10c887456f44df6605dd2ed5321417175"
+     "sha256": "5ea87165f98dc0af68fd33eca370c2b4731ad4dc785b4a5fa09dd03b3de232c1"
     },
     {
-     "name": "dist/money_1223.part008",
+     "name": "dist/money_1224.part008",
      "size": 3700000,
-     "sha256": "d888725f2ba66e3dc5688ea74eae417a140c336712e984c8e710b96281ef1d96"
+     "sha256": "f2d823cd9d62856459ecb9890460526f709272a45ac7a5403da82db715535aa6"
     },
     {
-     "name": "dist/money_1223.part009",
+     "name": "dist/money_1224.part009",
      "size": 3700000,
-     "sha256": "82b7a55cf84914b2b0ca6a82c5dc6b6718515bfbc0f11840b0e1c0f938407544"
+     "sha256": "b17633205402b5b61ce540a52ad302a4832bf672648887c21475cb2198277f9a"
     },
     {
-     "name": "dist/money_1223.part010",
+     "name": "dist/money_1224.part010",
      "size": 3700000,
-     "sha256": "9f532ad4b9e4afc85be88024601f653f1a82271980168a8d31b723bf5a95e5b2"
+     "sha256": "cfc4fb0576ca0306da0184aef12d9fdc9fea2a2cb456ccd996b3a9b47ac7da7c"
     },
     {
-     "name": "dist/money_1223.part011",
+     "name": "dist/money_1224.part011",
      "size": 3700000,
-     "sha256": "149099b4fecb659ffed6e0e4b7f479138c6839b3a229898a9ee48f0b1ed4d6f1"
+     "sha256": "29219f8cbfddf137f40838d836a7e15084e6e58b02148c2f16e49948cb3c1db5"
     },
     {
-     "name": "dist/money_1223.part012",
+     "name": "dist/money_1224.part012",
      "size": 3700000,
-     "sha256": "f3410e9149f093f05f13e9dc7ca6735cc91e35b10242fbdc26fc1c903e9144bd"
+     "sha256": "50d0f9a6e002cca7b2f844b93b656337f79c5318053e6b6ddf35f1a21ee3365f"
     },
     {
-     "name": "dist/money_1223.part013",
+     "name": "dist/money_1224.part013",
      "size": 3700000,
-     "sha256": "b214d65559711409de1b54499d48fcd692ef508f080476ac779525ca04621b73"
+     "sha256": "8d8672c7e6c6f2fbff6f681a9fdff2ad541f388b91a4595422d832b641879957"
     },
     {
-     "name": "dist/money_1223.part014",
+     "name": "dist/money_1224.part014",
      "size": 3700000,
-     "sha256": "fa5e730ad797780b651bba607e6fc3811d28944b55f9319205cd186c31b18945"
+     "sha256": "6e02e666c52a44b8294116bf9fd1b452e9950451432cc2443552edde01052f1f"
     },
     {
-     "name": "dist/money_1223.part015",
+     "name": "dist/money_1224.part015",
      "size": 3700000,
-     "sha256": "f85176a02229add934db9b8d8c78636f53b28e114384851ea6cc5dba78128317"
+     "sha256": "85757811573a7bf05a304d588a22b4c72cc8df17d6af156a69836f5ae2486e9a"
     },
     {
-     "name": "dist/money_1223.part016",
-     "size": 3638677,
-     "sha256": "ce8045e753c370beb77e4478db01565b6529ef07bcb4c9c562fea99f7e8ac59e"
+     "name": "dist/money_1224.part016",
+     "size": 3638814,
+     "sha256": "4aa851a47d846c3fc61e7369f5dc24a2224e93cf2188f9dfc2d087ddb2887778"
     }
    ]
   },
