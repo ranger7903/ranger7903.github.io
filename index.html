@@ -226,6 +226,8 @@ const TOOL_PLAN = {garden:["small","garden"],handwrite:["small","handwrite"],cou
 const PADDLE_SUCCESS = { office: "https://valuestools.kr/download.html?paid=1" };
 Paddle.Initialize({ token: PADDLE_CLIENT_TOKEN });
 function payWithPaddle(key, cycle) {
+  // [2026-12-24] 통역책상은 더 좋게 고치는 동안 새로 팔지 않는다 (사장님 13:26)
+  if (/^translator/.test(key)) { alert("통역책상은 더 좋게 고치는 중이라 지금은 팔지 않습니다."); return; }
   var tp = TOOL_PLAN[key];
   // [2026-11-25] 낱개 도구(작은·보통·큰)는 1년 결제만 판다 — 결제 한 번에 붙는 수수료(5%+50센트) 때문.
   //   달 결제는 「밸류스 전부」(all)만 남긴다. Paddle 의 달 값은 지우지 않았다(되돌리기 쉽게).
@@ -772,7 +774,7 @@ article.goods.hide{display:none !important}
        "@type": "Offer",
        "priceCurrency": "KRW",
        "price": "49000",
-       "availability": "https://schema.org/InStock",
+       "availability": "https://schema.org/OutOfStock",
        "url": "https://valuestools.kr/",
        "priceSpecification": {
         "@type": "UnitPriceSpecification",
@@ -805,7 +807,7 @@ article.goods.hide{display:none !important}
        "@type": "Offer",
        "priceCurrency": "KRW",
        "price": "49000",
-       "availability": "https://schema.org/InStock",
+       "availability": "https://schema.org/OutOfStock",
        "url": "https://valuestools.kr/",
        "priceSpecification": {
         "@type": "UnitPriceSpecification",
@@ -1870,8 +1872,8 @@ article.goods.hide{display:none !important}
     <div style="display:flex;flex-wrap:wrap;align-items:center;gap:22px">
       <div style="flex:1 1 320px">
         <div class="g-head"><span class="g-emoji">🧡</span><h3>밸류스 전부 — 윈도우 프로그램 열여섯 가지 + AI 백화점</h3></div>
-        <p class="g-tag">낱개로 다 사면 470,000원, 전부로는 1년 149,000원입니다 (한 달 14,900원으로도 됩니다)</p>
-        <p class="g-story">이 가게에서 낱개로 파는 <b>열여섯 가지가 전부</b> 열립니다 — 회의록 만들개 · 정산 대조기 · 통역책상(열다섯 말) · 밸류스 자료취합기 · 밸류스 서식채우기 · 한글 모아담기 · 가려서 보내기 파일판 · 돈 맞추개 · 예약수첩 · 스캔한 것처럼 · 노래 공장 · 빠른입력기 · 공문 검사개 · 밸류스 계산대 · 책상 위 정원 · 마음 서랍.
+        <p class="g-tag">낱개로 파는 열다섯 가지를 다 사면 421,000원, 전부로는 1년 149,000원입니다 (한 달 14,900원으로도 됩니다)</p>
+        <p class="g-story">값을 받는 윈도우 프로그램 <b>열여섯 가지가 전부</b> 열립니다 — 회의록 만들개 · 정산 대조기 · 통역책상(더 좋게 고치는 중 — 지금 판을 쓰실 수 있습니다) · 밸류스 자료취합기 · 밸류스 서식채우기 · 한글 모아담기 · 가려서 보내기 파일판 · 돈 맞추개 · 예약수첩 · 스캔한 것처럼 · 노래 공장 · 빠른입력기 · 공문 검사개 · 밸류스 계산대 · 책상 위 정원 · 마음 서랍.
           <a href="ai/?lang=ko">AI 백화점</a>의 방도 전부 함께 쓰십니다. 무료로 드리는 도구(캡처 색연필 · PDF 반짇고리 · 폴더지킴이 · 명단대조기 · 받아쓰기 · 작업 증거 상자 · CCTV · 문서 견주기 · 서류 묶음 · 도장 오리개 · 쪽 앉히기)와 「밸류스 단추」도 물론 같이 옵니다.</p>
         <p class="g-note" style="max-width:none;margin-top:8px">※ <b>자동화 비서 · AI 사무직원</b>은 따로 파는 큰 물건이라 이 묶음에 들어 있지 않습니다. 있는 그대로 알려 드립니다.</p>
       </div>
@@ -2108,16 +2110,14 @@ article.goods.hide{display:none !important}
 <li><b>처음 준비가 빨라졌습니다</b> — 손님 컴퓨터가 한 번 받아 두는 「귀」를 같은 모델의 가벼운 판으로 바꿨습니다. 1.6GB → 0.78GB. 열네 말로 재 보니 알아듣는 솜씨는 그대로거나 오히려 나았습니다</li>
 <li><b>숫자·날짜·금액은 번역기가 못 건드립니다</b> — 「9월 3일」이 「9월 5일」로 바뀌는 일이 없도록 옮기는 동안 숫자를 잠가 두고, 옮긴 뒤 원래 숫자를 그대로 되돌려 놓습니다</li>
 <li><b>번역 두뇌를 직접 고를 수 있습니다</b> — 한국어 창 아래 <b>「🧠 번역 두뇌」</b> 를 누르면 「자동 · 아주 가벼움 · 보통 · 좋음 · 큰 두뇌(시험용)」 중에서 고릅니다. 그대로 두시면 컴퓨터 사정을 보고 알아서 고릅니다 — 램이 넉넉하면 <b>「좋음」</b>이 켜집니다. 학교 사무실에서 쓰는 문장 열 개(등록금·시간·인원수가 든 문장)를 일곱 나라 말로 옮겨 <b>직접 재 보니</b> 「좋음」이 가장 고르게 잘했습니다. 「큰 두뇌(시험용)」는 영어·중국어·네팔어는 더 낫지만 <b>우즈베크어·베트남어에서 엉뚱한 문장이 나올 때가 있어</b> 저절로는 켜지지 않습니다(손으로만 고를 수 있습니다). 램이 작은 컴퓨터는 지금까지와 똑같이 돌아갑니다</li>
-<li><b>내 컴퓨터로 될까요?</b> — <b>램(기억 공간) 4GB 미만이면 사지 마세요.</b> 4GB부터 돌아가고, 6GB부터 알아듣는 귀가 좋아지고, 8GB부터 번역이 한 단계 좋아집니다. 램 보는 법 : <b>Ctrl + Shift + Esc</b> → 「성능」 → 「메모리」 → 오른쪽 위에 「8.0GB」처럼 적혀 있습니다. 처음 한 번은 번역 두뇌를 1~3.5GB 받습니다(학교·회사 인터넷이 막아 두었다면 휴대폰 핫스팟이나 USB로 옮길 수 있습니다)</li>
+<li><b>내 컴퓨터로 될까요?</b> — <b>램(기억 공간) 4GB 미만이면 사지 마세요.</b> 4GB부터 돌아가고, 6GB부터 알아듣는 귀가 좋아지고, 10GB 넘게 있으면 번역이 한 단계 좋아집니다. 램 보는 법 : <b>Ctrl + Shift + Esc</b> → 「성능」 → 「메모리」 → 오른쪽 위에 「8.0GB」처럼 적혀 있습니다. 처음 한 번은 번역 두뇌를 1~3.5GB 받습니다(학교·회사 인터넷이 막아 두었다면 휴대폰 핫스팟이나 USB로 옮길 수 있습니다)</li>
 <li>사람 이름·상품 이름을 적어 두면 엉뚱하게 번역되지 않아요</li>
 <li>전부 내 컴퓨터 안에서 — 대화가 밖으로 한 발짝도 안 나가요</li></ul>
       </div>
       <div style="flex:1 1 260px;text-align:center;min-width:0;max-width:100%">
         <div style="font-size:13px;color:var(--ink-2);margin-bottom:2px">열다섯 가지 말 전부<br><span style="font-size:11px">(통역 열 말 + 받아쓰기 다섯 말)</span></div>
-        <span class="g-price" style="font-size:32px">49,000<small>원</small></span><small style="font-size:14px;color:var(--ink-2)"> / 1년</small>
-        <div class="g-note" style="margin:8px 0 12px">한 달에 4,083원꼴 · 1년에 한 번 결제<br>산 뒤 14일 안에는 묻지 않고 돌려드려요</div>
-        <a class="btn fill" href="javascript:void(0)" onclick="payWithPaddle('translator_basic','y')">1년 결제하기</a>
-        <div class="g-note" style="margin-top:10px;line-height:1.6">결제하시면 <b>정품 키가 바로 메일로</b> 갑니다.<br>위 차림표의 <b>「업데이트 받는 곳」</b>에서 키를 넣으시면 그 자리에서 바로 내려받으실 수 있습니다. (약 280MB)</div>
+        <div id="translator-paused" style="margin:10px 0 0;border:2px solid #C8553D;background:#fff7f1;color:#3b3128;border-radius:14px;padding:16px 15px;line-height:1.65;font-size:14.5px"><b style="font-size:18px;color:#A63E28">더 좋게 고치는 중입니다</b><br>번역이 틀리는 때가 있어 <b>지금은 팔지 않습니다.</b><br>더 나아졌다고 자신할 때 다시 열겠습니다.</div>
+        <div class="g-note" style="margin-top:10px;line-height:1.6"><b>이미 사신 분</b>은 그대로 쓰시면 됩니다.<br>설치파일은 위 차림표의 <b>「업데이트 받는 곳」</b>에서 정품 키로 받으실 수 있습니다.</div>
         <div class="g-note" style="margin-top:10px;line-height:1.6;color:#5f5648;border:1px solid #e6dcce;background:#faf6ef;border-radius:10px;padding:9px 11px;text-align:left"><b>말마다 얼마나 되는지, 재 보고 적었습니다.</b><br>스무 개 말을 <b>사람이 옮긴 글과 하나하나 견주어</b> 재 봤습니다. 그래서 위에 통역까지 되는 열 말과 <b>받아쓰기 전용</b>인 다섯 말을 나눠 적어 두었습니다. 혹시 이 다섯 말 때문에 사셨다면 언제든 물러 드립니다.</div>
       </div>
 
