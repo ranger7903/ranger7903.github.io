@@ -318,7 +318,7 @@ The summarising happens <b>on your own computer</b> — no AI service, no server
 
 
 <div class="howbuy" id="everything">
-<b>🧡 VALUES Everything:</b> all sixteen paid Windows tools (including the current builds of Interpreter Desk, Meeting Minutes and Korean Form Gatherer, which we are improving and do not sell separately right now) plus every room in the <a href="ai/en.html">AI Store</a>, for <b>$10.99 a month (₩14,900)</b> or <b>$109.90 a year</b>. The thirteen sold one by one would cost about $248. <span style="opacity:.75">(Capture Crayons, PDF Mending Kit, Folder Keeper, Name Tagger, Smart List Compare, Proof Box, VALUES Transcribe, VALUES CCTV, Doc Compare, Doc Bundle, Stamp Cutter and Imposer are free for everyone. Automation Assistant and AI Office Worker are sold separately.)</span><br>
+<b>🧡 VALUES Everything:</b> all sixteen paid Windows tools (including the Pro extras of Korean Form Gatherer, and the current builds of Interpreter Desk and Meeting Minutes, which we are improving and do not sell separately right now) plus every room in the <a href="ai/en.html">AI Store</a>, for <b>$10.99 a month (₩14,900)</b> or <b>$109.90 a year</b>. The thirteen sold one by one would cost about $248. <span style="opacity:.75">(Capture Crayons, PDF Mending Kit, Folder Keeper, Name Tagger, Smart List Compare, Proof Box, VALUES Transcribe, VALUES CCTV, Doc Compare, Doc Bundle, Stamp Cutter and Imposer are free for everyone. Automation Assistant and AI Office Worker are sold separately.)</span><br>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('bundle')">Subscribe monthly</a> <a class="go line" href="javascript:void(0)" onclick="payWithPaddle('bundle','y')">Yearly $109.90</a>
 <br><br>
 <b>How international orders work:</b> card checkout above is powered by Paddle and works with international cards.
@@ -465,7 +465,8 @@ const TOOL_PLAN = {garden:["small","garden"],handwrite:["small","handwrite"],cou
 Paddle.Initialize({ token: PADDLE_CLIENT_TOKEN });
 
 function payWithPaddle(key, cycle) {
-  if (key === 'moahwp' || key === 'hoeuirok') { alert("This tool is off sale while we prepare a better version."); return; }
+  if (key === 'moahwp') { alert("Korean Form Gatherer is free now — get it on the free tools page."); return; }
+  if (key === 'hoeuirok') { alert("This tool is off sale while we prepare a better version."); return; }
   if (/^translator/.test(key)) { alert("Interpreter Desk is off sale while we make it better."); return; }
   var tp = TOOL_PLAN[key];
   // [2026-11-25] Single tools are sold yearly only (per-payment fee); only Everything keeps a monthly plan.

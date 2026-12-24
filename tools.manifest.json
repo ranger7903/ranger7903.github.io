@@ -1280,24 +1280,49 @@
   },
   "moahwp": {
    "saveAs": "밸류스 한글 모아담기 설치.exe",
-   "version": "2026-11-19",
-   "totalSize": 22712660,
-   "sha256": "bbc00e7968687e27b5c745ac48b8ac1fd08b28abc5af71a73df0c5e3456f60e4",
+   "version": "2026-12-24 v1.6.2",
+   "totalSize": 27800955,
+   "sha256": "a9c03fff21a45c7695108c5f9c8de06597004a8d9f1af501442eda22bb7eafc1",
    "parts": [
     {
-     "name": "dist/moahwp_1119.part000",
-     "size": 9437184,
-     "sha256": "4f7239cfb6d9a2a5b2e2e71c9b9a81b38ac21d73d4e292327899acd563da948d"
+     "name": "dist/moahwp_1224.part000",
+     "size": 3700000,
+     "sha256": "aac6e298f7e1c6a78379a60c0772d33b04258395e8d24a9e7bd8157af878e7ea"
     },
     {
-     "name": "dist/moahwp_1119.part001",
-     "size": 9437184,
-     "sha256": "e545400060974af9db0c013c77d189fb6c69ef8c96b1a6ab280299cdf8f3f469"
+     "name": "dist/moahwp_1224.part001",
+     "size": 3700000,
+     "sha256": "a85fbc97c002a37ff937eb9282c2fe0ff2396a37cb5c9b1d8a1579fd2f212019"
     },
     {
-     "name": "dist/moahwp_1119.part002",
-     "size": 3838292,
-     "sha256": "cc5f6b682e5474b451a074bf494a7323ec83b118f57d7989049459150fb1cf02"
+     "name": "dist/moahwp_1224.part002",
+     "size": 3700000,
+     "sha256": "b1bd96f7d58b988f3c6b654bede98f5a1b4b906e14cddd0b0ee05dccbee3bd94"
+    },
+    {
+     "name": "dist/moahwp_1224.part003",
+     "size": 3700000,
+     "sha256": "e639baa8c45b1d1a8d91625998530eb512b220d975f308ab35c7fd8a87d85b31"
+    },
+    {
+     "name": "dist/moahwp_1224.part004",
+     "size": 3700000,
+     "sha256": "f82d0c5397f431528ed385a83cc3aded91c13a515518050e0166801ec67c1554"
+    },
+    {
+     "name": "dist/moahwp_1224.part005",
+     "size": 3700000,
+     "sha256": "ef1612842d71d22b6ba6c14d0f7df64e4e38df1fab6ac9813413ff071da5cce0"
+    },
+    {
+     "name": "dist/moahwp_1224.part006",
+     "size": 3700000,
+     "sha256": "c1593a8aa911d1b46531eacd7cb8b4cb68e08f0c0cf8924a1846f53915e08fad"
+    },
+    {
+     "name": "dist/moahwp_1224.part007",
+     "size": 1900955,
+     "sha256": "9f9ea9ec59d6b636d221a8227fce4e48edd6277b1ec696b21cca2d8aaccc1c60"
     }
    ]
   },
