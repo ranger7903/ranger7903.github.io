@@ -1856,6 +1856,7 @@
    "version": "2026-12-22 v1.2.2",
    "totalSize": 268015276,
    "sha256": "115c6a33e90b7752f0606ee95d3dc95409ee7cbf897e52aa3a5d487c973ddbe1",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Transcribe-Setup-1.2.2.exe",
    "parts": [
     {
      "name": "dist/transcribe_122.part000",

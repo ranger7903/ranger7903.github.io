@@ -199,6 +199,11 @@ function 그리기(){
     btn.textContent = 됨 ? '🎁 Download free' : 'Coming soon';
     if(!됨) btn.disabled = true;
     (function(slug,b,bb){ b.onclick=function(){ 받기(slug,b,bb); }; })(x.slug, btn, bar);
+    if(됨 && f.direct){   /* 큰 파일은 조각을 붙이지 않고 한 번에 받는다 — 화면을 닫아도 크롬이 이어서 받는다 */
+      var d = document.createElement('a'); d.className='get';
+      d.href = f.direct; d.setAttribute('download', f.direct.split('/').pop()); d.textContent='🎁 Download free';
+      row.appendChild(d); box.appendChild(row); return;
+    }
     row.appendChild(btn); row.appendChild(bar);
     box.appendChild(row);
   });
