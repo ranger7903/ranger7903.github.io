@@ -1877,151 +1877,151 @@
    ]
   },
   "transcribe": {
-   "saveAs": "밸류스 받아쓰기와 회의록 설치 (1.3.1).exe",
-   "version": "2026-12-26 v1.3.1",
-   "totalSize": 262824166,
-   "sha256": "239ae55c71b21ca2b6bc60b64f2e97856a9591844370e5bbff8abb9fe1681abc",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Transcribe-and-Minutes-Setup-1.3.1.exe",
+   "saveAs": "밸류스 회의록(번역) 설치 (1.3.2).exe",
+   "version": "2026-12-26 v1.3.2",
+   "totalSize": 262824339,
+   "sha256": "85e43155c9c92d3f03a4c3fa5ad66234b0a4bf9294ab7daf8d48686d8f9ec8e5",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Scribe-Setup-1.3.2.exe",
    "parts": [
     {
-     "name": "dist/transcribe_131.part000",
+     "name": "dist/transcribe_132.part000",
      "size": 9437184,
-     "sha256": "79219abe9b72e8fec44aeedd32fcd080df0d5668a216c79962fd49a633530071"
+     "sha256": "91ba7b8454bf009b7f57b143cf7a3347452205cde8119532b81c6758137d28c3"
     },
     {
-     "name": "dist/transcribe_131.part001",
+     "name": "dist/transcribe_132.part001",
      "size": 9437184,
-     "sha256": "834ab135b0079cae17f0dbac481773ffa12a67bf26788e0fbb57e732f071a2a7"
+     "sha256": "4f9010015922cfb16e589a51a66eb2324d4c8fa2e7df8ab09a944b949749a39b"
     },
     {
-     "name": "dist/transcribe_131.part002",
+     "name": "dist/transcribe_132.part002",
      "size": 9437184,
-     "sha256": "bb710d82923387843ae0806f76644ec198a3f3cb51a2156242a2efed16048c33"
+     "sha256": "94e5e459017d2d18a327024d620bf25162c4f21fa84bcc06c8bac62a28a9502a"
     },
     {
-     "name": "dist/transcribe_131.part003",
+     "name": "dist/transcribe_132.part003",
      "size": 9437184,
-     "sha256": "1c11fcb2654e50a23c3663b5a58559a017c1768a979533b925fb415b894102fe"
+     "sha256": "cc6a92c2824b4bb4b4d3abfa3536728f9585e5527e6c6873d69ef3f4485c7d1c"
     },
     {
-     "name": "dist/transcribe_131.part004",
+     "name": "dist/transcribe_132.part004",
      "size": 9437184,
-     "sha256": "9d7e7efada3ca01689269410ffa285e8dacc32ae004bf0f2bad8839ddf090588"
+     "sha256": "9bbc604bfe2a934484f98f7d204d0c56a965b79823b872eddce9b379bdc00c0c"
     },
     {
-     "name": "dist/transcribe_131.part005",
+     "name": "dist/transcribe_132.part005",
      "size": 9437184,
-     "sha256": "7adab5e5b42ceede848d6a6208bf952936f22210062ee07f182de9474821ca6e"
+     "sha256": "36c3430ab39e7beba9c7058f0fa71b0191113595d439d30d1a29c40f09cd0358"
     },
     {
-     "name": "dist/transcribe_131.part006",
+     "name": "dist/transcribe_132.part006",
      "size": 9437184,
-     "sha256": "bf3b6610f26562555b9fe406c725aa85556bd1da928e16a87cd5754d8b2e641f"
+     "sha256": "bef5986bd252d1ee8a0723cf2917546e80b738475c44ab2d97455975ee2a9f48"
     },
     {
-     "name": "dist/transcribe_131.part007",
+     "name": "dist/transcribe_132.part007",
      "size": 9437184,
-     "sha256": "ff406334c970ca86eb7ec0a9d731e582b791fa9c8f601725de5524f9152873be"
+     "sha256": "c203c00c030e6160418593d719bb50aea153bcee69d9b3731cc822b4f922d620"
     },
     {
-     "name": "dist/transcribe_131.part008",
+     "name": "dist/transcribe_132.part008",
      "size": 9437184,
-     "sha256": "7a71cb4c82e30550cac49b011935b871863a371381496bf94de571811bf5acec"
+     "sha256": "89694e1d617401b7116d1dd680255bac299ffe44423d232015512facee238aeb"
     },
     {
-     "name": "dist/transcribe_131.part009",
+     "name": "dist/transcribe_132.part009",
      "size": 9437184,
-     "sha256": "d6f9dc471bfceef52c2b87cbc49c86ef50c55027d042dff5fadc4e3c0fc5f783"
+     "sha256": "c6a43f68bee8f4fa5753d9a90a3996a135446447d7129590226017dbfe4560fc"
     },
     {
-     "name": "dist/transcribe_131.part010",
+     "name": "dist/transcribe_132.part010",
      "size": 9437184,
-     "sha256": "9e4588106ee2f6abf127c251354adb1b2a7b8265d7e1369a5417954b62383365"
+     "sha256": "407b3f4e7d70e3cd8a44931567692992653d576296771ee4c8aea71f67fee6ac"
     },
     {
-     "name": "dist/transcribe_131.part011",
+     "name": "dist/transcribe_132.part011",
      "size": 9437184,
-     "sha256": "f280dc6dd68125a6fa68d0d8ef6573c9bd82173de435940e62dcebc9a94e5426"
+     "sha256": "1eeb3e9219f6b818c4f465edfba8fe4dfff7d670557e124b234c6ae41429d05c"
     },
     {
-     "name": "dist/transcribe_131.part012",
+     "name": "dist/transcribe_132.part012",
      "size": 9437184,
-     "sha256": "f193c40eabd525e0fd6177ccf4db08b3045158ac381a8423d6bb65911c857a2b"
+     "sha256": "78fcdef6e239847c1c2b69bdf17f2e682918d1c5759b0c79d21d0221c8beda99"
     },
     {
-     "name": "dist/transcribe_131.part013",
+     "name": "dist/transcribe_132.part013",
      "size": 9437184,
-     "sha256": "f61cd4c5da1c5922714029e9e85a46df632a193550cc428f537900e61c38cc42"
+     "sha256": "8468f1aa8655c355ace8e30ab83ed614e4f95ef9cbf0d3697a9fd904066426b9"
     },
     {
-     "name": "dist/transcribe_131.part014",
+     "name": "dist/transcribe_132.part014",
      "size": 9437184,
-     "sha256": "fd73219ed4eb924d7b6d70cf249771a96d7a281e03808d3e38c15f2a4f1e4a56"
+     "sha256": "c028b29dc8490218ca732f4bc14479646a2fe944110a7d385089d545b9bd12b0"
     },
     {
-     "name": "dist/transcribe_131.part015",
+     "name": "dist/transcribe_132.part015",
      "size": 9437184,
-     "sha256": "4646da05c9c3abea75af49049e0e09cf221903c4e7550f025d5b983a80b78c71"
+     "sha256": "48e29ca9f0b628f5328a7e57aeada751f9ec6375072d3a86fc791051edb8430d"
     },
     {
-     "name": "dist/transcribe_131.part016",
+     "name": "dist/transcribe_132.part016",
      "size": 9437184,
-     "sha256": "8a64a2a720e880c707710ba99c037aa7f583f4f399a76b49bbed9f53b09450f6"
+     "sha256": "8204ad3095a9912c403f70e24662d5f2fe8f19b7cb284901ec2d90a8cb38ecda"
     },
     {
-     "name": "dist/transcribe_131.part017",
+     "name": "dist/transcribe_132.part017",
      "size": 9437184,
-     "sha256": "d56fb7fb60418d33a6182c226bdda77f0b90209cf0705f0c89a100c04198ae63"
+     "sha256": "f0a6f8a9751476ec43996c939b817c1fb55c9abbe705b4118841ee8c1541c523"
     },
     {
-     "name": "dist/transcribe_131.part018",
+     "name": "dist/transcribe_132.part018",
      "size": 9437184,
-     "sha256": "51cf8b988da2d7b7fd928f640940ca3181cacd7768f1f797c5b3c5bda5e84250"
+     "sha256": "caab3def9e34e34b14f75cfc9d13df0d2372fbc13981d7d97e5c29d8cdaab240"
     },
     {
-     "name": "dist/transcribe_131.part019",
+     "name": "dist/transcribe_132.part019",
      "size": 9437184,
-     "sha256": "02d5278f0fa74179c3d2b51405fa122d2a2fc270c7f7e8cd2739546362a56dda"
+     "sha256": "3b26acbf69391f56bc595078d528447a1d59d518a087e1bc6c06355b26757f27"
     },
     {
-     "name": "dist/transcribe_131.part020",
+     "name": "dist/transcribe_132.part020",
      "size": 9437184,
-     "sha256": "a5f1e0ac656176a73cc6fc6e33e7f5495df6618b64906a4c5f58a830fcb8508b"
+     "sha256": "8b46f479ed94e35aaad66280891618dbe510b6faa5de61110c5748020d60aee5"
     },
     {
-     "name": "dist/transcribe_131.part021",
+     "name": "dist/transcribe_132.part021",
      "size": 9437184,
-     "sha256": "252b24e82a95e413cbbd63cb638864bccaf22d4d00e25b23e4461f2033d2cc48"
+     "sha256": "79df042fba8712940b817a7a30648a75f5ecf9c48dc331acb6edcab4d4bacd2c"
     },
     {
-     "name": "dist/transcribe_131.part022",
+     "name": "dist/transcribe_132.part022",
      "size": 9437184,
-     "sha256": "8f87c4192910aee4e606de42a039e0d3e281f4c7035a1ef57cfaf51686704469"
+     "sha256": "91c7dd59ae941641b224ee63d595cd27e6ef7cb82f47a3d8d5bee3dd3896b6f5"
     },
     {
-     "name": "dist/transcribe_131.part023",
+     "name": "dist/transcribe_132.part023",
      "size": 9437184,
-     "sha256": "95489eb84c227bcdd7ffee1c9c6bc255db50c91c4922cec754a033447d570c1f"
+     "sha256": "46510b43370013840119dce9b6320f7a83dc1fc1b763f08a8a3583f647643e2f"
     },
     {
-     "name": "dist/transcribe_131.part024",
+     "name": "dist/transcribe_132.part024",
      "size": 9437184,
-     "sha256": "f23117cf28955779453cffc5ef01bd52f0bb457802b456b87342b7aa76b52822"
+     "sha256": "e02c49f366670e1934c99f0567173b7b7d40272288e91838b169f6a5a24b876b"
     },
     {
-     "name": "dist/transcribe_131.part025",
+     "name": "dist/transcribe_132.part025",
      "size": 9437184,
-     "sha256": "f84a9fc47b21c465fef1fac877ed3573db0115831d9308360b34f7e0cf5fa6f5"
+     "sha256": "9e19ace7a89374ec72b054ed6b224beb7100a28c7714041221d63cdcf9b4872b"
     },
     {
-     "name": "dist/transcribe_131.part026",
+     "name": "dist/transcribe_132.part026",
      "size": 9437184,
-     "sha256": "df7c05eb6bfaf16a43e55483b3af58b0d38312ae2305284a1f5feaeeba6619dc"
+     "sha256": "87e8d069cbc3e30a451a7583d27af225ff9aa0659ba2f7ef5c59b1ef3689e7c7"
     },
     {
-     "name": "dist/transcribe_131.part027",
-     "size": 8020198,
-     "sha256": "d39415e884cd03531b6416a9ade18ca059de14efbef9aebf8bd23598e7a3ef9b"
+     "name": "dist/transcribe_132.part027",
+     "size": 8020371,
+     "sha256": "f79a1289bd6c967b9752c725d17a8555469fd0c8f7b00f98354ae6f21420e0ab"
     }
    ]
   },

@@ -230,7 +230,7 @@ function payWithPaddle(key, cycle) {
   // [2026-12-24] 통역책상은 더 좋게 고치는 동안 새로 팔지 않는다 (사장님 13:26)
   // [2026-12-24] 한글 모아담기(12-24 저녁 1.6.2 로 모으기 무료)·회의록 만들개(받아쓰기와 합칠 때까지)도 멈춤 (사장님 13:37)
   if (key === 'moahwp') { alert("한글 모아담기는 이제 무료입니다. 「무료로 받기」에서 받으세요."); return; }
-  if (key === 'hoeuirok') { alert("회의록 만들개는 무료 «밸류스 받아쓰기와 회의록»으로 합쳤습니다. 무료로 받기 쪽에서 받으세요."); return; }
+  if (key === 'hoeuirok') { alert("회의록 만들개는 무료 «밸류스 회의록(번역)»으로 합쳤습니다. 무료로 받기 쪽에서 받으세요."); return; }
   if (/^translator/.test(key)) { alert("통역책상은 더 좋게 고치는 중이라 지금은 팔지 않습니다."); return; }
   var tp = TOOL_PLAN[key];
   // [2026-11-25] 낱개 도구(작은·보통·큰)는 1년 결제만 판다 — 결제 한 번에 붙는 수수료(5%+50센트) 때문.
@@ -1007,7 +1007,7 @@ article.goods.hide{display:none !important}
 </head>
 <body>
 
-<div class="ribbon">🎁 이제 무료 — <b>한글 모아담기</b> · <b>받아쓰기와 회의록</b> · <b>명단대조기</b> · <b>작업 증거 상자</b> · <b>CCTV</b> · <b>문서 견주기</b> · <b>서류 묶음</b> · <b>도장 오리개</b> · <b>쪽 앉히기</b> <a href="free.html" style="color:#FFF8F2;text-decoration:underline">무료로 받기</a> · ✨ 새로 나왔어요 — <b>스캔한 것처럼</b>(1년 29,000원) · <b>노래 공장</b>(1년 29,000원), 무료로 먼저 써 보세요 <a href="try.html?lang=ko" style="color:#FFF8F2;text-decoration:underline">써 보기</a> · 📚 <b>밸류스 책방</b> 전자책 열세 권, 맛보기는 거저 드립니다 <a href="책방.html" style="color:#FFF8F2;text-decoration:underline">책방 가기</a></div>
+<div class="ribbon">🎁 이제 무료 — <b>한글 모아담기</b> · <b>회의록(번역)</b> · <b>명단대조기</b> · <b>작업 증거 상자</b> · <b>CCTV</b> · <b>문서 견주기</b> · <b>서류 묶음</b> · <b>도장 오리개</b> · <b>쪽 앉히기</b> <a href="free.html" style="color:#FFF8F2;text-decoration:underline">무료로 받기</a> · ✨ 새로 나왔어요 — <b>스캔한 것처럼</b>(1년 29,000원) · <b>노래 공장</b>(1년 29,000원), 무료로 먼저 써 보세요 <a href="try.html?lang=ko" style="color:#FFF8F2;text-decoration:underline">써 보기</a> · 📚 <b>밸류스 책방</b> 전자책 열세 권, 맛보기는 거저 드립니다 <a href="책방.html" style="color:#FFF8F2;text-decoration:underline">책방 가기</a></div>
 
 <nav><div class="shell">
   <a class="brand" href="#top"><span class="stamp">値</span><b>밸류스</b></a>
@@ -1572,15 +1572,15 @@ article.goods.hide{display:none !important}
   <article class="goods flip" id="p-transcribe" data-job="office solo">
     <div class="g-photo">
       <span class="tape" style="background:#C8D8E8"></span>
-      <img src="shots/transcribe-ko.webp" alt="밸류스 받아쓰기와 회의록 실행 화면" loading="lazy" width="1200" height="675">
+      <img src="shots/transcribe-ko.webp" alt="밸류스 회의록(번역) 실행 화면" loading="lazy" width="1200" height="675">
       <span class="caption">실행 화면이에요</span>
     </div>
     <div class="g-info">
       <div class="g-head"><span class="g-emoji">📝</span>
-        <h3>밸류스 받아쓰기와 회의록</h3><span class="newtag" style="background:#8CAA7E">무료 나눔</span><span class="newtag">새로 나왔어요</span></div>
-      <p class="g-tag">영상·녹음을 자막과 글로 — 내 PC 안에서, 어디에도 올리지 않고</p>
+        <h3>밸류스 회의록(번역)</h3><span class="newtag" style="background:#8CAA7E">무료 나눔</span><span class="newtag">새로 나왔어요</span></div>
+      <p class="g-tag">영상·녹음을 넣으면 번역 자막과 회의록이 나옵니다 — 내 PC 안에서, 어디에도 올리지 않고</p>
             <details class="g-more"><summary>자세히 보기</summary>
-<p class="g-story">파일을 넣고 «시작»만 누르세요. SRT·SMI·VTT 자막, «사람1·사람2»로 나눈 한글·워드 회의록, 그냥 글을 만듭니다. 처음 한 번 받은 뒤엔 인터넷이 필요 없어요.</p>
+<p class="g-story">파일을 넣고 «시작»만 누르세요. <b>말한 사람을 나눈 한글·워드 회의록</b>과, 다른 나라 말을 <b>우리말로 옮긴 번역 자막</b>을 만듭니다. SRT·SMI·VTT 자막과 그냥 글도 됩니다. 처음 한 번 받은 뒤엔 인터넷이 필요 없어요. (번역은 번역 두뇌 약 1.3GB를 한 번 받아야 하고, 받아 적기보다 느립니다.)</p>
       <ul class="g-feats"><li><b>11가지 말</b> — 무슨 말인지 저절로 알아봐요</li>
 <li><b>맞수보다 정확</b> — 처음 보는 녹음(6가지 말, 242문장)에서 틀린 글자 4.53% (Vibe 11.68%)</li>
 <li>그래픽카드 없어도 돼요 — 1시간 녹음: 코어 2개 약 46분 · 4개 약 29분 · 8개 넘으면 약 17분</li>
@@ -1868,7 +1868,7 @@ article.goods.hide{display:none !important}
         <div class="g-head"><span class="g-emoji">🧡</span><h3>밸류스 전부 — 윈도우 프로그램 열여섯 가지 + AI 백화점</h3></div>
         <p class="g-tag">낱개로 파는 열세 가지를 다 사면 343,000원, 전부로는 1년 149,000원입니다 (한 달 14,900원으로도 됩니다)</p>
         <p class="g-story">값을 받는 윈도우 프로그램 <b>열여섯 가지가 전부</b> 열립니다 — 정산 대조기 · 밸류스 자료취합기 · 밸류스 서식채우기 · 가려서 보내기 파일판 · 돈 맞추개 · 예약수첩 · 스캔한 것처럼 · 노래 공장 · 빠른입력기 · 공문 검사개 · 밸류스 계산대 · 책상 위 정원 · 마음 서랍, 그리고 <b>한글 모아담기 프로 기능</b>과 <b>고치는 중이라 낱개로는 안 파는 둘</b>(통역책상 · 회의록 만들개 — 지금 판을 쓰실 수 있습니다).
-          <a href="ai/?lang=ko">AI 백화점</a>의 방도 전부 함께 쓰십니다. 무료로 드리는 도구(캡처 색연필 · PDF 반짇고리 · 폴더지킴이 · 명단대조기 · 받아쓰기와 회의록 · 작업 증거 상자 · CCTV · 문서 견주기 · 서류 묶음 · 도장 오리개 · 쪽 앉히기)와 「밸류스 단추」도 물론 같이 옵니다.</p>
+          <a href="ai/?lang=ko">AI 백화점</a>의 방도 전부 함께 쓰십니다. 무료로 드리는 도구(캡처 색연필 · PDF 반짇고리 · 폴더지킴이 · 명단대조기 · 회의록(번역) · 작업 증거 상자 · CCTV · 문서 견주기 · 서류 묶음 · 도장 오리개 · 쪽 앉히기)와 「밸류스 단추」도 물론 같이 옵니다.</p>
         <p class="g-note" style="max-width:none;margin-top:8px">※ <b>자동화 비서 · AI 사무직원</b>은 따로 파는 큰 물건이라 이 묶음에 들어 있지 않습니다. 있는 그대로 알려 드립니다.</p>
       </div>
       <div style="flex:1 1 210px;text-align:center;min-width:0">
@@ -2068,7 +2068,7 @@ article.goods.hide{display:none !important}
 <li>윈도우용입니다 (맥·리눅스판은 아직 없습니다)</li></ul>
       </div>
       <div style="flex:1 1 260px;text-align:center;min-width:0;max-width:100%">
-        <div id="hoeuirok-paused" style="margin:10px 0 0;border:2px solid #C8553D;background:#fff7f1;color:#3b3128;border-radius:14px;padding:16px 15px;line-height:1.65;font-size:14.5px"><b style="font-size:18px;color:#A63E28">받아쓰기와 합쳤습니다</b><br>두 프로그램을 하나로 합쳐 <b>무료</b>로 드립니다. 이제 따로 팔지 않습니다.<br>무료 <a href="free.html" style="color:inherit"><b>밸류스 받아쓰기와 회의록</b></a>에서 말한 사람을 나눈 한글·워드 회의록을 만드실 수 있습니다.</div>
+        <div id="hoeuirok-paused" style="margin:10px 0 0;border:2px solid #C8553D;background:#fff7f1;color:#3b3128;border-radius:14px;padding:16px 15px;line-height:1.65;font-size:14.5px"><b style="font-size:18px;color:#A63E28">받아쓰기와 합쳤습니다</b><br>두 프로그램을 하나로 합쳐 <b>무료</b>로 드립니다. 이제 따로 팔지 않습니다.<br>무료 <a href="free.html" style="color:inherit"><b>밸류스 회의록(번역)</b></a>에서 말한 사람을 나눈 한글·워드 회의록을 만드실 수 있습니다.</div>
         <div class="g-note" style="margin-top:10px;line-height:1.6"><b>이미 사신 분</b>은 그대로 쓰시면 됩니다.<br>설치파일은 위 차림표의 <b>「업데이트 받는 곳」</b>에서 정품 키로 받으실 수 있습니다.</div>
         <div class="g-note" style="margin-top:10px;line-height:1.6;color:#5f5648;border:1px solid #e6dcce;background:#faf6ef;border-radius:10px;padding:9px 11px;text-align:left"><b>내 컴퓨터로 될까요?</b><br>윈도우 10·11 이면 됩니다. 램이 4GB 보다 작으면 「가벼움」만 쓰시는 것이 좋습니다. 10분 녹음에 4~6분쯤 걸리니, 한 시간 회의는 커피 한 잔 드시는 동안 끝납니다.</div>
       </div>
