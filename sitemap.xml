@@ -180,11 +180,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://valuestools.kr/%EA%B3%84%EB%9F%89%EA%B8%B0.html</loc>
-    <lastmod>2026-09-28</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://valuestools.kr/%EB%8F%8C%EB%B4%84.html</loc>
     <lastmod>2026-09-28</lastmod>
     <priority>0.7</priority>
@@ -407,5 +402,35 @@
     <loc>https://valuestools.kr/smallpdf-alternative.html</loc>
     <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://valuestools.kr/%EB%A7%9E%EC%B6%A4%EC%A0%9C%EC%9E%91.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://valuestools.kr/custom.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://valuestools.kr/%EB%A8%B9%EC%96%B4%EB%8F%84%EB%8F%BC%EC%9A%94.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://valuestools.kr/%EB%AC%B4%EC%8A%A8%EC%84%9C%EB%A5%98.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://valuestools.kr/try.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://valuestools.kr/app/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
   </url>
 </urlset>

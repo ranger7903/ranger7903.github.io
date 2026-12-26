@@ -38,3 +38,75 @@ background:var(--terra) !important;transform:none !important}
 .brand b{font-weight:900 !important;letter-spacing:-.03em}
 .tape, .deco{display:none !important}
 .vt상담단추{background:#0B7A6E !important;color:#fff !important;border-radius:14px !important}
+
+/* ── 다크 모드 글씨 보정 (2026-12-26) ─────────────────────────────
+   look.css 와 look-in.css 두 파일의 맨 끝에 이 내용을 그대로 붙여 넣으세요.
+   되돌리려면 이 블록만 지우면 됩니다.
+
+   원인: 다크 모드에서 --ink(글자색)가 밝은색으로 바뀌는데,
+         페이지 안에 밝은 배경색이 고정으로 적혀 있어 밝은 바탕 + 밝은 글씨가 됨.
+   ──────────────────────────────────────────────────────────────── */
+
+/* 0. 홈의 「무료 나눔」 꼬리표: 연두 바탕에 청록 글씨라 라이트·다크 모두 흐림 → 진한 글씨 */
+.newtag[style*="background"]{color:#14171A}
+
+/* 0-2. 영어판(en.html) 책방 칸의 「한국어 책방」 단추: 흰 카드에 흰 글씨라 라이트 모드에서 안 보임 → 글자색을 본문색으로 */
+.howbuy a.go[style*="background:transparent"]{color:var(--ink)}
+
+/* (가) 기기 설정이 다크일 때 */
+@media (prefers-color-scheme: dark){
+
+  /* 1. 홈 맨 위 공지 띠: 배경이 --ink 라서 밝아지던 것을 검정으로 고정 */
+  :root:not([data-theme="light"]) .ribbon{background:#000;color:#fff}
+
+  /* 2. 밝은 배경색이 직접 적힌 상자: 그 상자 안에서만 라이트 색으로 되돌림 */
+  :root:not([data-theme="light"]) [style*="background:#F"],
+  :root:not([data-theme="light"]) [style*="background:#f"],
+  :root:not([data-theme="light"]) [style*="background: #F"],
+  :root:not([data-theme="light"]) [style*="background: #f"]{--ink:#14171A; --ink-2:#5B6470; --ink-3:#7C8590; --ink2:#5B6470; --ink3:#7C8590; --mut:#5B6470;
+    --line:#E4E2DC; --line-soft:#E4E2DC; --terra:#0B7A6E; --accent:#0B7A6E;
+    color:#14171A;}
+
+  /* 3. 무료 내려받기·업데이트 받는 곳·먼저 써 보기의 제품 줄, 안내 상자, 진행 막대 */
+  :root:not([data-theme="light"]) .prod{background:var(--card);border-color:var(--line)}
+  :root:not([data-theme="light"]) .note{background:var(--cream-3)}
+  :root:not([data-theme="light"]) .bar{background:var(--line)}
+
+  /* 4. 색을 따로 정하지 않은 링크(약관·환불·개인정보·사업자정보): 기본 파랑 → 밝은 청록 */
+  :root:not([data-theme="light"]) a:not([class]):not([style]){color:var(--terra)}
+
+  /* 5. 내려받기(download.html): 이 페이지만 배경이 밝게 고정돼 있어 제목이 안 보이던 것 */
+  :root:not([data-theme="light"]) body{background-color:var(--cream) !important}
+  :root:not([data-theme="light"]) .dl:not(.main){background:var(--card)}
+  :root:not([data-theme="light"]) input[type=text]{background:var(--cream-2);color:var(--ink)}
+  :root:not([data-theme="light"]) .btn.ghost{background:transparent;color:var(--ink-2)}
+  :root:not([data-theme="light"]) .langs span{background:var(--cream-3)}
+}
+
+/* (나) 사이트의 테마 단추로 다크를 고른 경우 — (가)와 같은 내용 */
+
+/* 1. 홈 맨 위 공지 띠: 배경이 --ink 라서 밝아지던 것을 검정으로 고정 */
+:root[data-theme="dark"] .ribbon{background:#000;color:#fff}
+
+/* 2. 밝은 배경색이 직접 적힌 상자: 그 상자 안에서만 라이트 색으로 되돌림 */
+:root[data-theme="dark"] [style*="background:#F"],
+:root[data-theme="dark"] [style*="background:#f"],
+:root[data-theme="dark"] [style*="background: #F"],
+:root[data-theme="dark"] [style*="background: #f"]{--ink:#14171A; --ink-2:#5B6470; --ink-3:#7C8590; --ink2:#5B6470; --ink3:#7C8590; --mut:#5B6470;
+    --line:#E4E2DC; --line-soft:#E4E2DC; --terra:#0B7A6E; --accent:#0B7A6E;
+    color:#14171A;}
+
+/* 3. 무료 내려받기·업데이트 받는 곳·먼저 써 보기의 제품 줄, 안내 상자, 진행 막대 */
+:root[data-theme="dark"] .prod{background:var(--card);border-color:var(--line)}
+:root[data-theme="dark"] .note{background:var(--cream-3)}
+:root[data-theme="dark"] .bar{background:var(--line)}
+
+/* 4. 색을 따로 정하지 않은 링크(약관·환불·개인정보·사업자정보): 기본 파랑 → 밝은 청록 */
+:root[data-theme="dark"] a:not([class]):not([style]){color:var(--terra)}
+
+/* 5. 내려받기(download.html): 이 페이지만 배경이 밝게 고정돼 있어 제목이 안 보이던 것 */
+:root[data-theme="dark"] body{background-color:var(--cream) !important}
+:root[data-theme="dark"] .dl:not(.main){background:var(--card)}
+:root[data-theme="dark"] input[type=text]{background:var(--cream-2);color:var(--ink)}
+:root[data-theme="dark"] .btn.ghost{background:transparent;color:var(--ink-2)}
+:root[data-theme="dark"] .langs span{background:var(--cream-3)}
