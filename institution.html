@@ -53,6 +53,7 @@ td.num,th.num{text-align:right;white-space:nowrap}
   th[style*="110px"],td.num,th.num{width:auto !important}
 }
 @media (max-width:380px){ table{font-size:12px} th,td{padding:6px 4px} }
+@media (max-width:340px){ table{font-size:11px;table-layout:fixed} th,td{padding:5px 2px;overflow-wrap:anywhere} }
 .qty{display:flex;align-items:center;gap:6px}
 .qty button{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);
   background:var(--cream);color:var(--ink);font-size:16px;cursor:pointer;line-height:1}
@@ -209,7 +210,7 @@ try { Paddle.Initialize({ token: "live_945afb1a1e3998081592ff13ef5" }); } catch 
 (function(){
 'use strict';
 var skip = { office:1, bisu:1, translator_all:1, translator_basic:1, moahwp:1, hoeuirok:1 };
-var EN = { translator_all:'Interpreter Desk (all fifteen languages)', bundle:'VALUES Everything (all seventeen Windows tools + AI Store)', translator_basic:'Interpreter Desk (all fifteen languages)', settle:'Grant Settlement Checker', pdfgrab:'Table Grabber', hoeuirok:'Minutes Maker', listcompare:'Smart List Compare', moahwp:'Korean Form Gatherer', garifile:'Redact for Files', money:'Receivables Matcher', merger:'Smart Data Merger', formfiller:'Smart Form Filler', booking:'Booking Notebook', quick:'Quick Typer', gongmun:'Official Letter Checker', counter:'VALUES Counter', garden:'Desk Garden', handwrite:'Heart Drawer (PC)' };
+var EN = { translator_all:'VALUES Interpreter Desk (all fifteen languages)', bundle:'VALUES Everything (all seventeen Windows tools + AI Store)', translator_basic:'VALUES Interpreter Desk (all fifteen languages)', settle:'VALUES Grant Settlement Checker', pdfgrab:'VALUES Table Grabber', hoeuirok:'VALUES Minutes Maker', listcompare:'VALUES List Compare', moahwp:'VALUES Korean Form Gatherer', garifile:'VALUES Redact for Files', money:'VALUES Receivables Matcher', merger:'VALUES Data Merger', formfiller:'VALUES Form Filler', booking:'VALUES Booking Notebook', quick:'VALUES Quick Typer', gongmun:'VALUES Official Letter Checker', counter:'VALUES Counter', garden:'VALUES Desk Garden', handwrite:'VALUES Heart Drawer (PC)', idcard:'VALUES ID Card Maker Pro', scanlike:'VALUES Scan Like', proofbox:'VALUES Proof Box', songfactory:'VALUES Song Factory' };
 var items = [], picked = {};
 function won(n){ return '₩' + n.toLocaleString('en-US'); }
 function today(){ return new Date().toISOString().slice(0,10); }
