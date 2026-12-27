@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no" class="notranslate">
 <head>
 <meta charset="utf-8">
+<meta name="google" content="notranslate">
 <meta name="robots" content="noindex,nofollow">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
 <title>VALUES Rent Proof — before & after photos of what you rent · 밸류스 빌리기 전·후 사진</title>
 <meta name="description" content="Photograph a rental car or room before and after from the same spots, compare them, sign, and save a PDF. Free, offline, no sign-up. 빌린 차·방을 앞뒤로 같은 자리에서 찍어 나란히 견주고 PDF 로 남깁니다.">
 <link rel="canonical" href="https://valuestools.kr/rentproof.html">
@@ -13,7 +14,7 @@
 <style>
 :root{--g:#0B7A6E;--gs:#E6F1EF;--bg:#F6F5F1;--c:#fff;--ink:#14171A;--mut:#5B6470;--ln:#E4E2DC;--red:#B3261E}
 @media (prefers-color-scheme:dark){:root{--g:#2FA897;--gs:#17332F;--bg:#14171A;--c:#1D2125;--ink:#F1F0EC;--mut:#A6AEB8;--ln:#333A41;--red:#FF8A80}}
-[hidden]{display:none!important}*{box-sizing:border-box}html,body{margin:0}
+[hidden]{display:none!important}*{box-sizing:border-box}html,body{margin:0;overscroll-behavior-y:contain}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 "Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
 #app{max-width:1080px;margin:0 auto;padding:14px 16px calc(90px + env(safe-area-inset-bottom))}
 header{display:flex;gap:10px;align-items:center;margin-bottom:12px}header b{font-size:19px;flex:1;min-width:0}
@@ -36,7 +37,7 @@ input,textarea{font:inherit;width:100%;padding:11px 13px;border:1.5px solid var(
 .scroll{position:absolute;inset:0;overflow:auto}.stage{position:relative;margin:auto}.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block}.line{position:absolute;top:0;bottom:0;width:3px;background:#fff;box-shadow:0 0 6px #000;pointer-events:none}
 .mk{position:absolute;border:4px solid #FF3B30!important;border-radius:50%!important;width:56px;height:56px;margin:-28px;box-shadow:0 0 0 2px #fff;background:transparent!important;padding:0;min-height:0}.lb{position:absolute;top:8px;background:rgba(0,0,0,.65);padding:4px 9px;border-radius:8px;font-size:13px;font-weight:700;pointer-events:none;z-index:2}
 canvas.sig{width:100%;height:170px;background:#fff;border:1.5px dashed #889;border-radius:12px;touch-action:none;display:block}
-dialog{border:0;border-radius:20px;padding:20px;background:var(--c);color:var(--ink);width:min(92vw,460px)}dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog{border:0;border-radius:20px;padding:20px;background:var(--c);color:var(--ink);width:min(92vw,460px);max-height:calc(100dvh - 12px);overflow:auto;overscroll-behavior:contain}dialog .act{position:sticky;bottom:-20px;background:var(--c);margin:10px -20px -20px;padding:10px 20px 16px;justify-content:flex-end;z-index:3}dialog::backdrop{background:rgba(0,0,0,.5)}
 #toast{position:fixed;left:50%;top:calc(66px + env(safe-area-inset-top));width:max-content;pointer-events:none;transform:translateX(-50%);background:#14171A;color:#fff;border-radius:12px;padding:12px 18px;z-index:40;max-width:92vw;display:none}
 .sign{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}.sign img{width:100%;height:90px;object-fit:contain;background:#fff;border-radius:10px;border:1px solid var(--ln)}
 </style>
@@ -45,12 +46,12 @@ dialog{border:0;border-radius:20px;padding:20px;background:var(--c);color:var(--
 <div id="app"></div><div id="over"></div><dialog id="dlg"></dialog><div id="toast" role="status"></div>
 <script>
 'use strict';
-/* 밸류스 빌리기 전·후 사진 1.0.1 — 모든 사진과 기록은 이 기기(IndexedDB)에만. 사진·기록을 밖으로 보내는 코드가 없다(쪽 열린 횟수만 세는 세기.js 는 따로). */
-const VER='1.0.1';
+/* 밸류스 빌리기 전·후 사진 1.0.2 — 모든 사진과 기록은 이 기기(IndexedDB)에만. 사진·기록을 밖으로 보내는 코드가 없다(쪽 열린 횟수만 세는 세기.js 는 따로). */
+const VER='1.0.2';
 const L={ko:{
-app:'밸류스 빌리기 전·후 사진',tag:'같은 자리에서 앞뒤로 찍어 두면, 나중에 «원래 그랬어요»를 보여 줄 수 있어요.',priv:'사진은 이 기기에만 저장돼요. 가입도 광고도 없어요.',
+app:'밸류스 빌리기 전·후 사진',tag:'같은 자리에서 앞뒤로 찍어 두면, 나중에 <span style="white-space:nowrap">«원래 그랬어요»를</span> 보여 줄 수 있어요.',priv:'사진은 이 기기에만 저장돼요. 가입도 광고도 없어요.',
 new:'새로 시작하기',what:'무엇을 빌리나요?',car:'차',room:'방·집',bike:'자전거·킥보드',gear:'장비·물건',mine:'내가 정하기',list:'내 기록',none:'아직 기록이 없어요.',search:'이름으로 찾기',
-name:'이름 (차 번호·방 이름)',nameEx:'예: 12가 3456 · 바다펜션 201호',owner:'빌려주는 쪽',renter:'빌리는 쪽',opt:'안 적어도 돼요',go:'사진 찍기 시작',cancel:'취소',back:'뒤로',ok:'확인',save:'저장',
+name:{car:'차 번호나 이름',room:'방 이름',bike:'번호나 이름',gear:'물건 이름',mine:'이름'},nameEx:{car:'예: 12가 3456',room:'예: 바다펜션 201호',bike:'예: 7번 자전거',gear:'예: 전동 드릴 2번',mine:'예: 결혼식 정장'},owner:'빌려주는 쪽',renter:'빌리는 쪽',opt:'안 적어도 돼요',go:'사진 찍기 시작',cancel:'취소',back:'뒤로',ok:'확인',save:'저장',
 before:'빌리기 전',after:'돌려줄 때',shootB:'빌리기 전 찍기',shootA:'돌려줄 때 찍기',left:'{n}곳 남음',alldone:'다 찍었어요',saving:'저장 중…',extra:'자리가 다 차서 남은 사진은 넣지 않았어요. 찍을 곳을 더한 뒤 다시 넣어 주세요',tapRe:'바꾸려면 사진을 누르세요',files:'사진 파일 넣기',shoot:'찍기',skip:'건너뛰기',ghost:'앞 사진 비치기',line:'비친 앞 사진에 맞춰서 찍어 주세요',
 nocam:'카메라를 켤 수 없어요. 폰 카메라 앱으로 찍거나 사진 파일을 넣어 주세요.',camapp:'카메라 앱으로 찍기',retake:'다시 찍기',del:'지우기',add:'＋ 찍을 곳 더하기',addq:'어디를 찍나요?',addEx:'예: 앞 범퍼 흠집 가까이',compare:'견주기',slide:'밀어서 보기',side:'나란히',zoom:'크게',mark:'흠 표시하기',markHint:'흠이 있는 곳을 누르세요',markq:'어떤 흠인가요?',markEx:'예: 5cm 긁힘',noAfter:'아직 돌려줄 때 사진이 없어요',
 sign:'확인 서명',signIt:'서명하기',signName:'이름',clear:'지우고 다시',signLock:'서명하면 이때까지의 사진과 표시는 고칠 수 없어요.',locked:'서명해서 잠겼어요',needPhoto:'사진을 먼저 찍어 주세요',draw:'칸 안에 손가락이나 마우스로 서명해 주세요',
@@ -60,7 +61,7 @@ time:'기기 시계',place:'위치',marks:'흠 표시',page:'쪽',code:'사진 �
 },en:{
 app:'VALUES Rent Proof',tag:'Photograph it from the same spots before and after, so you can show what was already there.',priv:'Photos stay on this device. No sign-up, no ads.',
 new:'Start a new record',what:'What are you renting?',car:'Car',room:'Room or home',bike:'Bike or scooter',gear:'Gear or tool',mine:'My own list',list:'My records',none:'No records yet.',search:'Search by name',
-name:'Name (plate or room)',nameEx:'e.g. ABC-1234 · Beach House 201',owner:'Owner / company',renter:'Renter',opt:'optional',go:'Start taking photos',cancel:'Cancel',back:'Back',ok:'OK',save:'Save',
+name:{car:'Plate or name',room:'Room name',bike:'Number or name',gear:'Item name',mine:'Name'},nameEx:{car:'e.g. ABC-1234',room:'e.g. Beach House 201',bike:'e.g. Bike no. 7',gear:'e.g. Power drill no. 2',mine:'e.g. Wedding suit'},owner:'Owner / company',renter:'Renter',opt:'optional',go:'Start taking photos',cancel:'Cancel',back:'Back',ok:'OK',save:'Save',
 before:'Before',after:'After',shootB:'Take before photos',shootA:'Take after photos',left:'{n} spots left',alldone:'All spots done',saving:'Saving…',extra:'All spots are filled, so the remaining photos were not added. Add a spot and try again',tapRe:'tap a photo to change it',files:'Add photo files',shoot:'Shoot',skip:'Skip',ghost:'Show before photo',line:'Line up with the faint before photo',
 nocam:'The camera could not be opened. Use your camera app or add photo files.',camapp:'Use camera app',retake:'Retake',del:'Delete',add:'＋ Add a spot',addq:'What will you photograph?',addEx:'e.g. Front bumper scratch, close-up',compare:'Compare',slide:'Slide',side:'Side by side',zoom:'Zoom',mark:'Mark damage',markHint:'Tap where the damage is',markq:'What is the damage?',markEx:'e.g. 2-inch scratch',noAfter:'No after photo yet',
 sign:'Signatures',signIt:'Sign',signName:'Name',clear:'Clear',signLock:'After signing, the photos and marks up to this point can no longer be changed.',locked:'Signed and locked',needPhoto:'Take photos first',draw:'Sign inside the box with a finger or mouse',
@@ -106,7 +107,7 @@ let nav=history.state?.rp||0,skip=0;
 const deep=n=>{while(nav<n)history.pushState({rp:++nav},'');if(nav>n){const d=nav-n;nav=n;skip++;history.go(-d)}};
 addEventListener('popstate',()=>{if(skip){skip--;return}const was=nav;nav=history.state?.rp||0;if(nav>was)return deep(was);if(dlg.open){dlg.close('');return deep(was)}if(over.innerHTML)$('#cx')?.click();else if(R)home()});
 /* ── 물어보는 창 ── */
-function ask(html,read){return new Promise(ok=>{dlg.innerHTML='<form method="dialog">'+html+'<div class="row" style="margin-top:16px;justify-content:flex-end"><button type="button" class="q" data-n>'+t('cancel')+'</button><button class="p" value="y">'+t('ok')+'</button></div></form>';
+function ask(html,read){return new Promise(ok=>{dlg.innerHTML='<form method="dialog">'+html+'<div class="row act"><button type="button" class="q" data-n>'+t('cancel')+'</button><button class="p" value="y">'+t('ok')+'</button></div></form>';
  $('[data-n]',dlg).onclick=()=>dlg.close('');dlg.returnValue='';dlg.onclose=()=>ok(dlg.returnValue==='y'?read():null);dlg.showModal();const i=$('input',dlg);if(i)i.focus()})}
 const askText=(q,ex,v='')=>ask('<label><b>'+esc(q)+'</b><input id="q1" maxlength="80" value="'+esc(v)+'" placeholder="'+esc(ex)+'" style="margin-top:8px"></label>',()=>$('#q1').value.trim());
 const sure=q=>ask('<p><b>'+esc(q)+'</b></p>',()=>true);
@@ -117,7 +118,7 @@ async function home(){R=null;P=[];freeUrls();deep(0);const recs=(await all('recs
  app.innerHTML=head(t('app'))+'<p>'+t('tag')+'</p><p class="m">'+t('priv')+'</p><h2>'+t('what')+'</h2><div class="kind">'+Object.keys(SP).map(k=>'<button data-k="'+k+'"><span>'+IC[k]+'</span>'+t(k)+'</button>').join('')+'</div><div class="row" style="margin-top:22px"><h2 class="x" style="margin:0">'+t('list')+'</h2><button class="q" id="im">'+t('restore')+'</button></div>'+(recs.length>5?'<input id="se" type="search" placeholder="'+t('search')+'" aria-label="'+t('search')+'">':'')+'<div class="list" id="ls"></div><p class="m">'+t('keep')+'</p><p class="m">'+VER+' · <a href="./" style="color:var(--g)">'+t('more')+'</a></p><input type="file" id="imf" accept=".rentproof,application/json" hidden>';
  const draw=q=>{const f=recs.filter(r=>!q||(r.name+' '+r.owner+' '+r.renter).toLowerCase().includes(q.toLowerCase()));$('#ls').innerHTML=f.length?f.map(r=>'<button class="card" style="text-align:left;margin:0" data-r="'+r.id+'"><b>'+IC[r.kind]+' '+esc(r.name)+'</b><br><span class="m">'+when(r.created)+'</span><br><span class="tag">'+t('before')+' '+(r.nb||0)+'/'+r.spots.length+'</span> <span class="tag">'+t('after')+' '+(r.na||0)+'/'+r.spots.length+'</span></button>').join(''):'<p class="m">'+t('none')+'</p>';document.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>show(b.dataset.r))};draw('');
  if($('#se'))$('#se').oninput=e=>draw(e.target.value);document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>make(b.dataset.k));$('#im').onclick=()=>$('#imf').click();$('#imf').onchange=e=>e.target.files[0]&&restore(e.target.files[0]);wire(home)}
-async function make(kind,from){const v=await ask('<b>'+IC[kind]+' '+t(kind)+'</b><label><span>'+t('name')+'</span><input id="n1" maxlength="60" placeholder="'+t('nameEx')+'" value="'+esc(from?.name)+'"></label><label><span>'+t('owner')+' ('+t('opt')+')</span><input id="n2" maxlength="60" value="'+esc(from?.owner)+'"></label><label><span>'+t('renter')+' ('+t('opt')+')</span><input id="n3" maxlength="60"></label>',()=>['n1','n2','n3'].map(i=>$('#'+i).value.trim()));
+async function make(kind,from){const v=await ask('<b>'+IC[kind]+' '+t(kind)+'</b><label><span>'+L[lang].name[kind]+'</span><input id="n1" maxlength="60" placeholder="'+L[lang].nameEx[kind]+'" value="'+esc(from?.name)+'"></label><label><span>'+t('owner')+' ('+t('opt')+')</span><input id="n2" maxlength="60" value="'+esc(from?.owner)+'"></label><label><span>'+t('renter')+' ('+t('opt')+')</span><input id="n3" maxlength="60"></label>',()=>['n1','n2','n3'].map(i=>$('#'+i).value.trim()));
  if(!v)return;const now=Date.now(),r={v:1,id:uid(),kind,name:v[0]||t(kind),owner:v[1],renter:v[2],created:now,touched:now,gps:from?.gps||false,signs:[],nb:0,na:0,spots:from?from.spots.map(s=>({id:uid(),name:s.name})):SP[kind].map(s=>({id:uid(),name:s[lang==='ko'?0:1]}))};
  try{await put('recs',r);navigator.storage?.persist?.().catch(()=>{});await show(r.id)}catch(e){saveErr(e)}}
 async function saveRec(){R.touched=Date.now();R.nb=R.spots.filter(s=>ph(s.id,'before')).length;R.na=R.spots.filter(s=>ph(s.id,'after')).length;await put('recs',R)}
