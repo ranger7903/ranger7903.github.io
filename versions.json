@@ -10,5 +10,9 @@
  "proofbox": {
   "version": "1.2.0",
   "page": "https://valuestools.kr/free-en.html"
+ },
+ "translate": {
+  "version": "2.0.2",
+  "page": "https://valuestools.kr/translate.html"
  }
 }

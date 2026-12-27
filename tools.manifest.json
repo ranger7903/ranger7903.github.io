@@ -2265,6 +2265,79 @@
      "sha256": "3d70d7db202957b8aa3ac6a90749a6974c514c39d534184842b78d5e32621ebc"
     }
    ]
+  },
+  "translate": {
+   "saveAs": "밸류스 번역기 설치 (2.0.2).exe",
+   "version": "2026-12-27 v2.0.2",
+   "totalSize": 117545523,
+   "sha256": "33934e3506390bd49689f357896c5ade322a2ef0b66aa7d91a37a60a684b821f",
+   "parts": [
+    {
+     "name": "dist/translate_2.0.2.part000",
+     "size": 9437184,
+     "sha256": "3860e7a7ad6ec07fb229dc2314b99ecc3b94a4efdd85546ebf0cf5f8806962b3"
+    },
+    {
+     "name": "dist/translate_2.0.2.part001",
+     "size": 9437184,
+     "sha256": "3afc2fa198d711239761dca772ce719a4578246cf5d6a09e9c0092c654573d71"
+    },
+    {
+     "name": "dist/translate_2.0.2.part002",
+     "size": 9437184,
+     "sha256": "9d85ac2556d512b4fd14aa2fe4d181a6b024a1f09125a3f1f3630ef8cfc5ea30"
+    },
+    {
+     "name": "dist/translate_2.0.2.part003",
+     "size": 9437184,
+     "sha256": "fc5234bf4f44c362c466308f14b03878b6141a13c68b0f4b3f99a7af246b81d2"
+    },
+    {
+     "name": "dist/translate_2.0.2.part004",
+     "size": 9437184,
+     "sha256": "5b4ca61088a5cc8293c3fc141a0fc62f7a0cb5a1981644eb6c314a803008f53f"
+    },
+    {
+     "name": "dist/translate_2.0.2.part005",
+     "size": 9437184,
+     "sha256": "32f2aa3d68c5002f1732b6af12866a44f8578631c2fb95666aa33ebd7857440e"
+    },
+    {
+     "name": "dist/translate_2.0.2.part006",
+     "size": 9437184,
+     "sha256": "7167366db62abf4b2137a60e0ed9f995533e1839f174cc72d3404018dd04ba80"
+    },
+    {
+     "name": "dist/translate_2.0.2.part007",
+     "size": 9437184,
+     "sha256": "03685fb9d13a956cdbf4e785e685b01a4ea92cb272b23f7a60a855d75920e249"
+    },
+    {
+     "name": "dist/translate_2.0.2.part008",
+     "size": 9437184,
+     "sha256": "d08100a5c109d76e8c0ccf3351d63cffb10464017cba0abd1ed31f5d993b132e"
+    },
+    {
+     "name": "dist/translate_2.0.2.part009",
+     "size": 9437184,
+     "sha256": "15e1c7ff3818c9d9ecb43c2f720d973ba19132aed0c81fb2d6d8b7f4c671e3c5"
+    },
+    {
+     "name": "dist/translate_2.0.2.part010",
+     "size": 9437184,
+     "sha256": "69ca313f682fa7447f132df3683a50b07fd4aef228247df61184e4545c036e17"
+    },
+    {
+     "name": "dist/translate_2.0.2.part011",
+     "size": 9437184,
+     "sha256": "f0eee0e26870209b9138a19c3875b161c6f83851b54e52da035a3e29a042c4b7"
+    },
+    {
+     "name": "dist/translate_2.0.2.part012",
+     "size": 4299315,
+     "sha256": "babd58e8b126e4e193192600d39ed20d21c945f07e84fa3d67b8edcb8a5826b8"
+    }
+   ]
   }
  }
 }
