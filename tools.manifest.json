@@ -2147,56 +2147,56 @@
    ]
   },
   "idcard": {
-   "saveAs": "밸류스 사원증 만들기 설치 (1.0.0).exe",
-   "version": "2026-12-27 v1.0.0",
-   "totalSize": 77887205,
-   "sha256": "2b1e7836bf35e406f3217e747ab227c3909d2a739ea41c4310b4a4b2b1cc1b71",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-ID-Card-Maker-Setup-1.0.0.exe",
+   "saveAs": "밸류스 사원증 만들기 설치 (1.0.1).exe",
+   "version": "2026-12-27 v1.0.1",
+   "totalSize": 77899275,
+   "sha256": "c049a948e22292b3631dddd13918bf63ae1b4e646fea2fa188174d38c5723683",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-ID-Card-Maker-Setup-1.0.1.exe",
    "parts": [
     {
-     "name": "dist/idcard_100.part000",
+     "name": "dist/idcard_101.part000",
      "size": 9437184,
-     "sha256": "72912c0ceb86127fc98ec6201197586643f5be544ccc036b3519c4f3dac60775"
+     "sha256": "ea38d36a802bf87f55d09de427d1f47c36b1ad3ec2136ace6af72fd1cfd89749"
     },
     {
-     "name": "dist/idcard_100.part001",
+     "name": "dist/idcard_101.part001",
      "size": 9437184,
-     "sha256": "645f05418d719d9b11bb73d827dbf9365be28be9bf32e2917f87968d17fc6850"
+     "sha256": "bce8c871dab8442126b0a78dcd1e744c47c2d42174fefdc81ebc9250dcabef46"
     },
     {
-     "name": "dist/idcard_100.part002",
+     "name": "dist/idcard_101.part002",
      "size": 9437184,
-     "sha256": "1049d10df852a67c53aef2afbb8f1643627b124f0669d109d913d35b5748fca2"
+     "sha256": "9773fd66bb326c3734675191060786a01d9ad2fe36bb978ea2f8f320386f0214"
     },
     {
-     "name": "dist/idcard_100.part003",
+     "name": "dist/idcard_101.part003",
      "size": 9437184,
-     "sha256": "e07ebbda805a0064ca151dad700c1452c4f72b793a75598ddc27b05f05503e47"
+     "sha256": "5a8655af1dde49740998be5d289771e24a29524a0fc103971071e64fa5d31e78"
     },
     {
-     "name": "dist/idcard_100.part004",
+     "name": "dist/idcard_101.part004",
      "size": 9437184,
-     "sha256": "bf36a7ca53dea21a55fcabd1598b9361ddc5ec0c6baf16d88c8fcfcb8f98adaa"
+     "sha256": "bc22a89425279866b99b177a6ce9eeae05472c7457ea32ffd5492480959a8298"
     },
     {
-     "name": "dist/idcard_100.part005",
+     "name": "dist/idcard_101.part005",
      "size": 9437184,
-     "sha256": "fa384105d386a4be9e68cf9a65532dd8370124a8a0318a0f58ee586a3a35d066"
+     "sha256": "13bbcef0fc47474b1584196c1dd4dd6c0ab85e6212af5de18b7e26650f2226ab"
     },
     {
-     "name": "dist/idcard_100.part006",
+     "name": "dist/idcard_101.part006",
      "size": 9437184,
-     "sha256": "8b9fb955e880b75529fe14d0cfb944714d7c7fee485267d456a70491047829d1"
+     "sha256": "3024e160be94f1fd557f3e71fdd292061e0054ba882e2da1ec5c296c7b23ea3f"
     },
     {
-     "name": "dist/idcard_100.part007",
+     "name": "dist/idcard_101.part007",
      "size": 9437184,
-     "sha256": "56c9f2b17e850f5c0888ede9de372ba1e06d035b4634f5dc7d195cc72cbc8249"
+     "sha256": "ea8de9769dd9cadc83b83053286a907480c8d6001ba6b838d4487bbb3094819a"
     },
     {
-     "name": "dist/idcard_100.part008",
-     "size": 2389733,
-     "sha256": "fb42db5e69a4d96b4e5da189c0a889eaba075372cea744c43ad34932c338cb87"
+     "name": "dist/idcard_101.part008",
+     "size": 2401803,
+     "sha256": "eda1c4b41d0153172a8a955c15461f00c1052231cdc7d2c36d53b898c7ceb0ab"
     }
    ]
   },
