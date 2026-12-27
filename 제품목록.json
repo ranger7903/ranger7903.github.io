@@ -82,6 +82,11 @@
      "영문": "Valuestools Button"
     },
     {
+     "열쇠": "idcard",
+     "이름": "사원증 만들기",
+     "영문": "VALUES ID Card Maker"
+    },
+    {
      "열쇠": "garifile",
      "이름": "가려서 보내기 — 파일판",
      "영문": "Hide-and-Send — Files"
