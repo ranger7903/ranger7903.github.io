@@ -189,6 +189,11 @@
      "영문": "Trip Split"
     },
     {
+     "열쇠": "rentproof",
+     "이름": "빌리기 전·후 사진 (폰)",
+     "영문": "Rent Proof"
+    },
+    {
      "열쇠": "expiry",
      "이름": "Expiry Keeper (기한 알림)",
      "영문": "Expiry Keeper"
