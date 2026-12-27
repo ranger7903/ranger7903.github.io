@@ -200,7 +200,8 @@ function store(k, v){ try{ if(v===undefined) return JSON.parse(localStorage.getI
   localStorage.setItem(k, JSON.stringify(v)); }catch(e){ return null; } }
 
 let items = store('cosme_items') || [];
-let lic = store('cosme_lic') || null;
+// [2026-12-27] 값을 정할 때까지 모두 무료로 연다 (사장님 결정). 다시 닫으려면 아래 한 줄을 지운다.
+let lic = store('cosme_lic') || {n:''};
 
 function b64d(s){ s=s.replace(/-/g,'+').replace(/_/g,'/'); while(s.length%4)s+='=';
   const bin=atob(s); const u=new Uint8Array(bin.length);
@@ -240,7 +241,7 @@ function fmt(d){ return d.getFullYear()+'.'+String(d.getMonth()+1).padStart(2,'0
 
 function refresh(){
   document.getElementById('licbar').style.display = licensed() ? 'none' : 'flex';
-  document.getElementById('owner').textContent = licensed() ? TT().owner(lic.n) : '';
+  document.getElementById('owner').textContent = (licensed() && lic.n) ? TT().owner(lic.n) : '';
   const soon = items.filter(i=>daysLeft(i)<=30 && daysLeft(i)>=0).length;
   const over = items.filter(i=>daysLeft(i)<0).length;
   document.getElementById('stat').innerHTML = TT().stat(items.length, over, soon);

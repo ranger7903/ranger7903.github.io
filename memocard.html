@@ -225,7 +225,8 @@ function store(k, v){ try{ if(v===undefined) return JSON.parse(localStorage.getI
 
 let D = store('memo_data') || { decks: [], hist: [] };
 // deck: {id, name, cards:[{f,b,step,due,learned}]}
-let lic = store('memo_lic') || null;
+// [2026-12-27] 값을 정할 때까지 모두 무료로 연다 (사장님 결정). 다시 닫으려면 아래 한 줄을 지운다.
+let lic = store('memo_lic') || {n:''};
 let queue = [], cur = null, newToday = 0;
 
 function b64d(s){ s=s.replace(/-/g,'+').replace(/_/g,'/'); while(s.length%4)s+='=';
@@ -281,7 +282,7 @@ function streak(){
 
 function refresh(){
   document.getElementById('licbar').style.display = licensed() ? 'none' : 'flex';
-  document.getElementById('owner').textContent = licensed() ? TT().owner(lic.n) : '';
+  document.getElementById('owner').textContent = (licensed() && lic.n) ? TT().owner(lic.n) : '';
   const learned = allCards().filter(x=>x.c.step>=3).length;
   document.getElementById('stat').innerHTML = TT().stat(streak(), learned);
   const full = !licensed() && (D.decks.length >= FREE_DECKS || cardCount() >= FREE_CARDS);

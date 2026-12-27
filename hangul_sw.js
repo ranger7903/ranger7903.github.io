@@ -1,4 +1,4 @@
-const CACHE = 'hangul-v1';
+const CACHE = 'hangul-v2';
 const ASSETS = ['/hangul.html', '/hangul_manifest.json', '/hangul_icon192.png', '/hangul_icon512.png', '/nacl.min.js'];
 const OWN_PATHS = ASSETS.filter(a => a.startsWith('/'));
 

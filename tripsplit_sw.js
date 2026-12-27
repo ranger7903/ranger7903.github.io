@@ -1,4 +1,4 @@
-const CACHE = 'tripsplit-v1';
+const CACHE = 'tripsplit-v2';
 const ASSETS = ['/tripsplit.html', '/tripsplit_manifest.json', '/tripsplit_icon192.png', '/tripsplit_icon512.png', '/nacl.min.js'];
 const OWN_PATHS = ASSETS.filter(a => a.startsWith('/'));
 

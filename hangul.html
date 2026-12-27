@@ -294,6 +294,8 @@ const PUB_B64 = 'z7ZM1qUvab0B9bVoMhT75prsEn3g2rq1EhrE6ZFnogk=';
 const LKEY = 'vt_hangulsteps_lic';
 let LIC = null;
 try { LIC = JSON.parse(localStorage.getItem(LKEY) || 'null'); } catch (e) {}
+// [2026-12-27] 값을 정할 때까지 모두 무료로 연다 (사장님 결정). 다시 닫으려면 아래 한 줄을 지운다.
+if (!LIC) LIC = {ok:true, n:'', free:true};
 function licensed(){ return !!(LIC && LIC.ok); }
 function locked(l){ return !!l && FREE.indexOf(l.id) < 0 && !licensed(); }
 function b64d(s){ s = s.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '=';

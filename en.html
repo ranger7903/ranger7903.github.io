@@ -97,6 +97,36 @@ footer a{color:var(--terra);text-decoration:none}
 <meta name="twitter:description" content="Everything runs on your own computer.">
 <meta name="twitter:image" content="https://valuestools.kr/og-en.png">
 <link rel="stylesheet" href="look.css?v=1">
+<style>
+/* [2026-12-27] 첫 쪽 짧게 — 한 번에 한 칸만 보여 준다. 스크립트가 없으면 예전처럼 다 보인다. */
+html.js [data-v]:not(.on):not(.h0){display:none !important}
+.find{display:flex;gap:10px;margin:26px 0 0;max-width:560px}
+.find input{flex:1 1 auto;min-width:0;border:2px solid var(--terra);border-radius:14px;padding:14px 18px;font-size:17px;font-family:inherit;color:var(--ink);background:#fff}
+.find button{flex:0 0 auto;border:0;border-radius:14px;background:var(--terra);color:#fff;font-size:16px;font-weight:700;font-family:inherit;padding:0 22px;cursor:pointer}
+.picks,.tiles{display:grid;gap:16px;margin-top:20px}
+.picks{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.tiles{grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.pick{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;color:var(--ink);padding-bottom:18px}
+.pick img{width:100%;height:160px;object-fit:cover;object-position:top center;border-bottom:1px solid var(--line)}
+.pick b{font-size:19px;padding:8px 18px 0}
+.pick span{font-size:15px;line-height:1.55;padding:0 18px;color:#5d666d;flex:1}
+.pick em{font-style:normal;font-weight:700;font-size:15px;padding:4px 18px 0;color:var(--terra)}
+.pick:hover,.tile:hover{border-color:var(--terra)}
+.tile{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+.tile b{display:block;font-size:17px}
+.tile small{display:block;font-size:14px;color:#5d666d;margin-top:3px}
+.backbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:26px 0 4px}
+.backbar a{border:1.5px solid var(--line);border-radius:99px;padding:8px 15px;font-size:14.5px;text-decoration:none;color:var(--ink);background:#fff}
+.backbar a.home{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:700}
+.backbar a.now{border-color:var(--terra);color:var(--terra);font-weight:700}
+#v-note{font-size:16px;margin:14px 0 0}
+.off{display:none !important}
+@media (max-width:640px){ .picks{grid-template-columns:1fr;gap:12px} .pick{display:grid;grid-template-columns:104px 1fr;gap:0;padding:0} .pick img{grid-row:1 / span 3;height:100%;min-height:112px;border-bottom:0;border-right:1px solid var(--line)} .pick b{font-size:17px;padding:12px 14px 2px} .pick span{font-size:14px;padding:0 14px} .pick em{padding:4px 14px 12px;font-size:14px} .tiles{grid-template-columns:1fr 1fr} .tile{padding:14px} .tile b{font-size:15.5px} .tile small{font-size:13px} }
+#top.hero .shell::after{content:"" !important;outline:0 !important;min-height:0 !important;aspect-ratio:8/5;border-radius:18px !important;background:#fff url(shots/idcard-en.webp) center/cover no-repeat !important;border:1px solid var(--line)}
+.grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+</style>
+<script>document.documentElement.classList.add('js');</script>
+
 </head>
 <body>
 <nav><div class="shell">
@@ -120,43 +150,67 @@ footer a{color:var(--terra);text-decoration:none}
 </div></nav>
 <script>(function(){var m=document.querySelector('.menu');if(!m)return;document.addEventListener('click',function(e){if(m.open&&(!m.contains(e.target)||e.target.closest('div a')))m.open=false;});})();</script>
 
-<a href="ai/en.html" style="display:block;text-decoration:none;color:inherit;background:var(--terra-soft,#FBE4D3);border-bottom:1px solid var(--line,#EAD9BE)"><div class="shell" style="padding:12px 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:15px"><b>✨ New · VALUES AI Store</b><span style="opacity:.8">Is this text a scam? · School notices on one page · Forgotten subscriptions — free, no sign-up, stays in your browser</span><span style="margin-left:auto;font-weight:700">Go in →</span></div></a>
 
-<header class="hero"><div class="shell">
+
+<header class="hero h0" id="top" data-v="home"><div class="shell">
 <h1>Small tools that make work <span class="warm">lighter</span>.</h1>
-<p>VALUES is a small tool shop from Korea.
-Your files never leave your computer. Every desk tool runs in <b>English and Korean</b> — it follows your computer's language, and you can switch it yourself.</p>
-<p style="font-size:14px;opacity:.85;margin-top:10px">One thing to know: <b>Interpreter Desk</b> is off sale while we make its translations better. <b>Counter Talk</b> is published and runs fully in English.</p>
+<p>Windows programs and phone apps from a small shop in Korea. Your files stay on your computer, and there are no ads.</p>
+<form class="find" id="find" role="search"><input id="find-in" type="search" placeholder="Try: ID card, PDF, subtitles" aria-label="Find a tool" autocomplete="off"><button type="submit">Find</button></form>
 <div class="promise">
-<span>🔁 Yearly plans from $14.90 (about $1.24 a month) · 14-day refund</span><span>🏠 Your files stay on your computer</span>
-<span>🚫 Zero ads</span><span>🌏 English / 한국어 built in</span>
+<span>🎁 <a href="free-en.html" style="color:inherit">Free downloads, no sign-up</a></span><span>🔁 Paid tools from $14.90 a year · 14-day refund</span><span>🌏 English and Korean in every tool</span>
 </div>
 </div></header>
 
-<div class="shell">
-<h2 id="apps">📱 Phone apps — install-free web apps</h2>
-<p class="lede">Open the link on your phone and tap “Add to Home Screen”. They work offline and keep everything on your phone. Free to try, right now.</p>
+<div class="shell h0" data-v="home">
+<h2 id="windows">Good places to start</h2>
+<div class="picks">
+<a class="pick" href="#p-transcribe"><img src="shots/transcribe-en.webp" alt="VALUES Scribe screen" loading="lazy"><b>VALUES Scribe</b><span>Subtitles, translation and meeting minutes from any recording</span><em>Free</em></a>
+<a class="pick" href="#p-idcard"><img src="shots/idcard-en.webp" alt="VALUES ID Card Maker screen" loading="lazy"><b>VALUES ID Card Maker</b><span>A list and a folder of photos become everyone’s ID cards</span><em>Free up to 30 people · above that $27 a year</em></a>
+<a class="pick" href="#p-doccompare"><img src="shots/doccompare-en.webp" alt="VALUES Doc Compare screen" loading="lazy"><b>VALUES Doc Compare</b><span>See exactly what changed between two versions of a document</span><em>Free</em></a>
+<a class="pick" href="#p-docbundle"><img src="shots/docbundle-en.webp" alt="VALUES Doc Bundle screen" loading="lazy"><b>VALUES Doc Bundle</b><span>A pile of documents becomes one linked, numbered PDF</span><em>Free</em></a>
+<a class="pick" href="#p-imposer"><img src="shots/imposer-en.webp" alt="VALUES Imposer screen" loading="lazy"><b>VALUES Imposer</b><span>Booklets and business-card sheets with crop marks</span><em>Free</em></a>
+<a class="pick" href="#p-cctv"><img src="shots/cctv-en.webp" alt="VALUES CCTV screen" loading="lazy"><b>VALUES CCTV</b><span>Watch and record your own cameras on your own PC</span><em>Free · early version, tell us if your camera will not connect</em></a>
+</div>
+<h2 style="margin-top:44px">Browse by kind</h2>
+<div class="tiles">
+<a class="tile" href="#c-doc"><b>📄 Documents &amp; paperwork</b><small data-count="c-doc">See them</small></a>
+<a class="tile" href="#c-shop"><b>🏪 Shop &amp; business</b><small data-count="c-shop">See them</small></a>
+<a class="tile" href="#c-day"><b>🌿 A lighter day</b><small data-count="c-day">See them</small></a>
+<a class="tile" href="#c-free"><b>🎁 Free, no strings</b><small data-count="c-free">See them</small></a>
+<a class="tile" href="#c-music"><b>🎵 For music makers</b><small data-count="c-music">See them</small></a>
+<a class="tile" href="#c-big"><b>⭐ The bigger tools</b><small data-count="c-big">See them</small></a>
+<a class="tile" href="#apps"><b>📱 Phone apps</b><small data-count="apps">See them</small></a>
+<a class="tile" href="ai/en.html"><b>✨ AI Store</b><small>Right in your browser</small></a>
+<a class="tile" href="#books"><b>📚 Books</b><small>Free samples</small></a>
+<a class="tile" href="#guides"><b>📖 Guides</b><small>Do it by hand</small></a>
+<a class="tile" href="#all"><b>🧰 All Windows tools</b><small>The whole shelf</small></a>
+</div>
+</div>
+<div class="shell" data-v="bar"><div class="backbar" id="v-bar"><a class="home" href="#top">← Front page</a><a href="#c-doc">📄 Documents &amp; paperwork</a><a href="#c-shop">🏪 Shop &amp; business</a><a href="#c-day">🌿 A lighter day</a><a href="#c-free">🎁 Free, no strings</a><a href="#c-music">🎵 For music makers</a><a href="#c-big">⭐ The bigger tools</a><a href="#apps">📱 Phone apps</a><a href="#all">All</a></div><p id="v-note" style="display:none"></p></div>
+<div class="shell" id="apps" data-v="apps">
+<h2>📱 Phone apps — install-free web apps</h2>
+<p class="lede">Open the link on your phone and tap “Add to Home Screen”. They work offline and keep everything on your phone.</p>
 <div class="grid">
 <div class="tool"><span class="em">🔤</span><h3>Hangul Steps</h3><p>Korean from zero, in English. Read Hangul in an afternoon — you start by reading words you already know (바나나, 버스, 커피) — then everyday Korean with sound: cafés, taxis, shopping, restaurants, asking for help, K-drama words, both Korean number systems (prices, counting, time) and real signs. Review brings words back just before you forget them. No account, no ads.</p>
-<span class="price">First 9 lessons free <small>· full course with a license key</small></span>
+<span class="price">Free <small>· everything unlocked</small></span>
 <a class="go" href="hangul.html">Start learning Korean</a></div>
 <div class="tool"><span class="em">🇯🇵</span><h3>Kana Steps</h3><p>Read Japanese from zero, in English. Hiragana and katakana in small steps, with look-alikes (さ/ち, シ/ツ) taught side by side, words you already know (すし, コーヒー, アニメ), travel phrases and prices in yen — all with sound. Review brings kana back just before you forget them. No account, no ads.</p>
-<span class="price">All of hiragana free <small>· katakana, phrases and numbers with a license key</small></span>
+<span class="price">Free <small>· everything unlocked</small></span>
 <a class="go" href="kana.html">Start reading Japanese</a></div>
 <div class="tool"><span class="em">🧾</span><h3>Trip Split</h3><p>Who paid what, and who owes whom — for trips with friends or family. Works offline abroad, no sign-up for anyone. Split equally, by exact amounts or by shares; several currencies at the rate you type in; then the fewest transfers to settle up, exact to the last cent.</p>
-<span class="price">One trip free, every core feature <small>· unlimited trips, currency conversion and CSV with a license key</small></span>
+<span class="price">Free <small>· everything unlocked</small></span>
 <a class="go" href="tripsplit.html">Split a trip</a></div>
 <div class="tool"><span class="em">⏳</span><h3>Expiry Keeper</h3><p>The dates that cost money when you forget them: passport (many countries need 6 months left), visa, licence, insurance, warranty, return windows and free trials. Most urgent first, plain “in 23 days”, and reminders you add to your phone’s calendar so they work even offline.</p>
-<span class="price">Up to 5 dates free <small>· unlimited dates, photos and backup with a license key</small></span>
+<span class="price">Free <small>· everything unlocked</small></span>
 <a class="go" href="expiry.html">Keep my dates</a></div>
 <div class="tool"><span class="em">🩺</span><h3>Doctor Visit Prep</h3><p>Appointments are short. Write down your symptoms, when they started, your medicines, allergies and questions — then show the doctor one clear page, with headings in 15 languages. Your own words stay exactly as you wrote them. Not medical advice; private and offline.</p>
-<span class="price">One person free, English + one language <small>· family profiles, all 15 languages and past visits with a license key</small></span>
+<span class="price">Free <small>· everything unlocked</small></span>
 <a class="go" href="doctorprep.html">Prepare my visit</a></div>
 <div class="tool"><span class="em">📄</span><h3>Quiet Scan</h3><p>A document scanner that never uploads anything. Take a photo of a contract, form, ID or receipt: it finds the page, flattens it, cleans it up or makes it black & white, and saves a PDF — all on your device. No account, no ads, no watermark.</p>
-<span class="price">PDFs up to 3 pages free <small>· unlimited pages and saved scans with a license key</small></span>
+<span class="price">Free <small>· everything unlocked</small></span>
 <a class="go" href="quietscan.html">Scan a document</a></div>
 <div class="tool"><span class="em">🃏</span><h3>Memo Cards</h3><p>Flash cards without the setup maze. Paste “front : back” lines, and it shows you only what's due today — spaced repetition hidden inside three friendly buttons.</p>
-<span class="price">Free trial (20 cards) <small>· unlock with a license key</small></span>
+<span class="price">Free <small>· everything unlocked</small></span>
 <a class="go" href="memocard.html">Open Memo Cards</a></div>
 <div class="tool"><span class="em">🤝</span><h3>Parent Care Log</h3><p>Brothers and sisters write down hospital trips, visits and what they paid for a parent's care — and it
  tells you who should send whom how much to make it even. No account, no server. Korean and English.</p>
@@ -166,68 +220,25 @@ Your files never leave your computer. Every desk tool runs in <b>English and Kor
 <span class="price">100% free <small>· no ads, ever</small></span>
 <a class="go sage" href="sokdam.html">Play today's proverb</a></div>
 <div class="tool"><span class="em">✒️</span><h3>Mind Drawer</h3><p>Copy one good sentence a day, slowly, by hand. Keeps your streak and your own one-line thoughts. In English, the thirty sentences come from the English edition of <i>Lessons in Love</i>.</p>
-<span class="price">Free trial (7 sentences)</span>
+<span class="price">First 7 sentences free <small>· the rest opens with the VALUES Heart Drawer key, $14.90 a year</small></span>
 <a class="go" href="drawer.html">Open Mind Drawer</a></div>
 <div class="tool"><span class="em">🪞</span><h3>Vanity Notebook</h3><p>Write down when you open a cosmetic; it warns you in color as the use-by period runs out. Sorted by soonest-to-expire, stored only on your phone.</p>
-<span class="price">Free trial (5 items)</span>
+<span class="price">Free <small>· everything unlocked</small></span>
 <a class="go" href="cosme.html">Open Vanity Notebook</a></div>
 <div class="tool"><span class="em">🎲</span><h3>Tile Survive</h3><p>One round, five minutes. Flip tiles for food, timber, power and scrap, and see how many days you last. Nothing to install, nothing to sign up for.</p>
 <span class="price">100% free <small>· no ads, ever</small></span>
 <a class="go sage" href="tile.html">Play Tile Survive</a></div>
 </div>
-
-<h2 id="windows">🧰 Windows tools</h2>
-<p class="lede">Installable Windows programs (the Automation Assistant also runs on macOS and Linux). English/Korean switch in every window, and results flow into one shared “Workbox” folder so the tools work together. Card checkout below works with international cards, powered by Paddle.</p>
-<!-- ── Blue SmartScreen warning, explained BEFORE download (2026-09-15) ──
-     Self-contained styling: does not rely on this page's css classes. -->
-<div style="border:1px solid #C9D6E8;background:#F7FAFF;border-radius:14px;padding:22px 24px;margin:0 0 20px">
-<p style="margin:0 0 12px;font-size:17px;font-weight:700;color:#3B63A0;line-height:1.5">🔵 If a blue window appears during install — nothing is broken</p>
-
-<p style="margin:0 0 14px;font-size:14.5px;line-height:1.75;color:#6E6355">
-When you double-click the file you downloaded, Windows may stop you once with a blue window saying
-<b>“Windows protected your PC”</b> (some versions say “Windows has protected your PC”).
-<b>It does not mean there is anything wrong with the program.</b>
-</p>
-
-<div style="display:flex;gap:10px;align-items:flex-start;margin:0 0 10px">
-<span style="flex:0 0 24px;width:24px;height:24px;border-radius:50%;background:#3B63A0;color:#fff;font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;line-height:1">1</span>
-<span style="font-size:14.5px;line-height:1.7;color:#6E6355">Click <b>“More info”</b> in that blue window.<br>
-<span style="font-size:13px;color:#9A8F7F">The text is small — it sits in the middle of the window.</span></span>
 </div>
-
-<div style="display:flex;gap:10px;align-items:flex-start;margin:0 0 4px">
-<span style="flex:0 0 24px;width:24px;height:24px;border-radius:50%;background:#3B63A0;color:#fff;font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;line-height:1">2</span>
-<span style="font-size:14.5px;line-height:1.7;color:#6E6355">A <b>“Run anyway”</b> button then appears below. Click it and the install starts.</span>
-</div>
-
-<p style="margin:16px 0 0;font-size:14px;line-height:1.75;color:#6E6355">
-<b>Why does it happen?</b><br>
-Think of a shop that just opened on your street. Not a bad shop — simply one
-<b>not many people have walked into yet</b>, so Windows says “I don't know this place yet”.
-Big companies pay every year for a signing certificate that tells Windows “this shop is fine”.
-We put that money into making the tools instead. As more people download, the warning fades away on its own.
-</p>
-
-<p style="margin:12px 0 0;font-size:14px;line-height:1.75;color:#6E6355">
-<b>If you want to be sure the file really came from VALUES</b><br>
-Write to <a href="mailto:ranger7903@nate.com?subject=Installer%20check" style="color:#C0684A">ranger7903@nate.com</a>
-and I will tell you the exact file size. Right-click the file you downloaded → <b>Properties</b> shows its size,
-so you can compare the two numbers. I answer personally.
-</p>
-
-<p style="margin:14px 0 0;font-size:13px;line-height:1.7;color:#9A8F7F">
-※ Your antivirus may scan the file first, so the install can feel slow. Just let it finish.<br>
-※ Your files stay on your computer; nothing is sent to us. (Two tools need the internet to do their job: Shorts Factory for its AI voice, Automation Assistant for your mail.)
-</p>
-</div>
-
+<div class="shell" id="shelves">
+<div class="catwrap" data-v="c-doc" id="c-doc">
 <h3 class="cat"><span>📄 Documents &amp; paperwork</span><small>Hangul, Word, PDF and Excel, all day long</small></h3>
 <div class="grid">
-<div class="tool" id="p-stampcut"><span class="em">🔴</span><h3>Stamp Cutter <small style="font-size:12px;color:#C0684A">new</small></h3><p><b>Cuts a red seal or a signature off a scan or a phone photo as a clean see-through picture, and stamps it onto your PDF.</b></p>
+<div class="tool" id="p-stampcut" data-k="signature seal"><span class="em">🔴</span><h3>VALUES Stamp Cutter</h3><p><b>Cuts a red seal or a signature off a scan or a phone photo as a clean see-through picture, and stamps it onto your PDF.</b></p>
 <details class="more"><summary>More details</summary><p>Word's and Hangul's &ldquo;set transparent colour&rdquo; keeps the black print that runs under the seal, plus some of the paper. We measured it on a real seal register: their way kept the seal and <b>all of the black print under it</b>; Stamp Cutter kept <b>100% of the seal ink and 0% of the print and paper</b>. It finds red seals by itself, straightens a tilted one, and lets you set the width in millimetres. A phone photo with a shadow across the paper works too (simple cut-by-brightness left 77% of the shadowed paper; ours 0%). Then pick a PDF or picture and it stamps the seal where you say, as a new file. Your originals are never changed and nothing leaves your computer. English and Korean screens. <b>Completely free: no save limit, no sign-up.</b></p></details>
 <span class="price" style="color:#7E9B77">Free</span>
 <a class="go sage" href="free-en.html#stampcut">Download free</a></div>
-<div class="tool" id="p-scanlike"><span class="em">📄</span><h3>Scan Like <small style="font-size:12px;color:#C0684A">new</small></h3><p><b>Turns phone photos of documents into straight, clean pages that look scanned, and binds them into one PDF.</b></p>
+<div class="tool" id="p-scanlike"><span class="em">📄</span><h3>VALUES Scan Like</h3><p><b>Turns phone photos of documents into straight, clean pages that look scanned, and binds them into one PDF.</b></p>
 <details class="more"><summary>More details</summary><p>Phone scanner apps work one page at a time on the phone. This one is for the photos you already have on your computer, the twelve pictures someone sent you in a chat. It finds the page, straightens it, removes the shadow and greys, and makes one PDF. Measured on test photos: background made clean <b>95.7%</b> (untouched photo 0%, simple cut-by-brightness 73.4%), ink bleed 3.5%, corners placed within 0.2% of the page, about <b>0.7 seconds a page</b>. Black-and-white, grey (keeps pencil) or colour (keeps seals and highlighter). Your photos are never changed and nothing leaves your computer. <b>Free trial: 3 saves, same quality.</b></p></details>
 <span class="price">$19.90 / year <small>about $1.66 a month · ₩29,000 · full refund within 14 days, no questions · cancel anytime</small></span>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('scanlike','y')">Buy yearly</a>
@@ -241,108 +252,110 @@ so you can compare the two numbers. I answer personally.
 <div class="tool" id="p-compare"><span class="em">🔍</span><h3>VALUES List Compare</h3><p>Feed it two lists and it reports who's missing, who's new, and whose details changed — as one clear Excel file. Ignores spacing, case and format noise.</p>
 <span class="price" style="color:#7E9B77">Free</span>
 <a class="go sage" href="free-en.html#compare">Download free</a></div>
-<div class="tool" id="p-transcribe"><span class="em">📝</span><h3>VALUES Scribe</h3><p>Translate and take meeting minutes from any video or recording — transcribe, translate the subtitles, and get minutes with the speakers separated. All on your own PC, nothing uploaded. SRT/SMI/VTT subtitles, Word meeting minutes with Speaker 1, 2…, plain text. 11 languages, auto-detect. Translation needs a one-time 1.3 GB download and is slower than transcribing. On unseen test recordings (6 languages, 242 sentences) our error rate was 4.38% vs 11.68% for Vibe.</p>
+<div class="tool" id="p-transcribe" data-k="subtitles captions transcribe transcript translate whisper audio video"><span class="em">📝</span><h3>VALUES Scribe</h3><p>Translate and take meeting minutes from any video or recording — transcribe, translate the subtitles, and get minutes with the speakers separated. All on your own PC, nothing uploaded. SRT/SMI/VTT subtitles, Word meeting minutes with Speaker 1, 2…, plain text. 11 languages, auto-detect. Translation needs a one-time 1.3 GB download and is slower than transcribing. On unseen test recordings (6 languages, 242 sentences) our error rate was 4.38% vs 11.68% for Vibe.</p>
 <span class="price" style="color:#7E9B77">Free</span>
 <a class="go sage" href="free-en.html#transcribe">Download free</a></div>
-<div class="tool" id="p-cctv"><span class="em">📹</span><h3>VALUES CCTV</h3><p><b>Watch and record your own cameras on your PC — with people &amp; vehicle alerts, no cloud, no sign-up.</b></p>
+<div class="tool" id="p-cctv" data-k="camera security ip rtsp nvr"><span class="em">📹</span><h3>VALUES CCTV</h3><p><b>Watch and record your own cameras on your PC — with people &amp; vehicle alerts, no cloud, no sign-up.</b></p>
 <details class="more"><summary>More details</summary><p>Add an RTSP camera address and press Save. VALUES CCTV shows all your cameras on one screen, records around the clock, and alerts you when a person or vehicle appears. Video never leaves your PC. No camera limit, no recording limit, no subscription. <b>Real camera connections are still being checked PC by PC — if yours does not connect, please tell us.</b> So far it has been tested with recorded footage and simulated cameras only, not yet with real cameras.</p></details>
 <span class="price" style="color:#7E9B77">Free</span>
 <a class="go sage" href="free-en.html#cctv">Download free</a></div>
-<div class="tool" id="p-doccompare"><span class="em">📑</span><h3>VALUES Doc Compare</h3><p><b>See exactly what changed between two versions of a document — Word, PDF, Hangul or scans, even mixed. Offline.</b></p>
+<div class="tool" id="p-doccompare" data-k="diff redline"><span class="em">📑</span><h3>VALUES Doc Compare</h3><p><b>See exactly what changed between two versions of a document — Word, PDF, Hangul or scans, even mixed. Offline.</b></p>
 <details class="more"><summary>More details</summary><p>Drop the old and new version. Changes are listed and colored side by side; moved paragraphs are found. Headers, page numbers and line numbers are left out so only real changes show. Save a redline PDF, a Word file with tracked changes, an Excel list or a highlighted PDF. Compare whole folders at once. On 20 unseen document pairs vs Word 2016 Compare: PDF vs PDF 97.5% of changes found vs 95.0%, with 593 vs 4,958 false marks; Word vs PDF 99.3% vs 98.0% (174 vs 2,143 false marks); scans 95.9% vs 91.5% and about twice as fast (79.7 s vs 172.5 s for 181 scanned pages, measured back to back).</p></details>
 <span class="price" style="color:#7E9B77">Free</span>
 <a class="go sage" href="free-en.html#doccompare">Download free</a></div>
-<div class="tool" id="p-docbundle"><span class="em">📚</span><h3>VALUES Doc Bundle</h3><p><b>Turn a pile of documents into one court-ready PDF bundle — linked index, page numbers, bookmarks. Offline.</b></p>
+<div class="tool" id="p-docbundle" data-k="merge combine court exhibits"><span class="em">📚</span><h3>VALUES Doc Bundle</h3><p><b>Turn a pile of documents into one court-ready PDF bundle — linked index, page numbers, bookmarks. Offline.</b></p>
 <details class="more"><summary>More details</summary><p>Drop PDFs, Word files, emails (with attachments), photos and scans. Put them in order and sections, press Build. Late document? Lock page numbers and insert it — existing pages keep their numbers, new ones become 23A, 23B. Redact words, personal details or any area for real, make scans searchable (OCR), split into volumes for upload limits, export the index to Excel or Word. On 116 unseen documents (1,640 pages) vs PDFsam Basic's engine: inserting a late document changed 0 existing page numbers (vs 782); built in 0.5–1.1 s (vs 2.9–3.6 s); a 1,000-page bundle on a 2-core PC in 7 s (vs 22 s).</p></details>
 <span class="price" style="color:#7E9B77">Free</span>
 <a class="go sage" href="free-en.html#docbundle">Download free</a></div>
-<div class="tool" id="p-idcard"><span class="em">🪪</span><h3>VALUES ID Card Maker</h3><p><b>A list and a folder of photos become everyone's ID cards in one print-ready PDF. Free for up to 30 people at a time. Offline.</b></p>
+<div class="tool" id="p-idcard" data-k="badge student employee membership card photo"><span class="em">🪪</span><h3>VALUES ID Card Maker</h3><p><b>A list and a folder of photos become everyone's ID cards in one print-ready PDF. Free for up to 30 people at a time. Offline.</b></p>
 <details class="more"><summary>More details</summary><p>Employee, student and visitor cards from an Excel, CSV or Access list. Photos are matched to the right person and cropped to the face; barcodes and QR codes are read back to make sure they scan. A4/Letter sheets with crop marks or one card per page. It does not write chips or magnetic stripes. On two never-seen lists of 200 people, every photo went to the right person (191 of 191 and 185 of 185) and every barcode scanned (200 of 200) — about 14–18 seconds for 200 cards. LibreOffice mail merge, the free way we compared with, cannot place photos or barcodes from a list.</p><p>The free version has every feature. More than 30 people at a time needs Pro; after the year you keep the versions released during it. <a href="idcard.html">Full page</a></p></details>
 <span class="price">$27<small> / year</small></span>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('idcard','y')">Get Pro</a> <a class="go line" href="free-en.html#idcard">Download free</a></div>
-<div class="tool" id="p-imposer"><span class="em">📖</span><h3>VALUES Imposer</h3><p><b>Booklets, n-up and business-card sheets with crop marks — print-shop ready, no Acrobat, offline.</b></p>
+<div class="tool" id="p-imposer" data-k="booklet business cards print"><span class="em">📖</span><h3>VALUES Imposer</h3><p><b>Booklets, n-up and business-card sheets with crop marks — print-shop ready, no Acrobat, offline.</b></p>
 <details class="more"><summary>More details</summary><p>Drop a PDF and pick a layout: saddle-stitch booklet, perfect-bound signatures, n-up, cut &amp; stack, step &amp; repeat, work-and-turn or your own template. The preview checks the folding order for you. Add crop, bleed, fold and registration marks, colour bar, page numbers, Bates numbers, text and PDF stamps, and variable data from a CSV or Excel list. Print just 8 pages as a test first; if the back side comes out upside down, tick «Flip backs (long-edge duplex)». On a 722-page public document: booklet with crop marks in 0.96 s vs 2.26 s for pdfimpose (same PC, from program start). No page limit (BookletCreator's free edition stops at 16 pages). Folding order and crop-mark position were perfect in both — a tie.</p></details>
 <span class="price" style="color:#7E9B77">Free</span>
 <a class="go sage" href="free-en.html#imposer">Download free</a></div>
-<div class="tool"><span class="em">🧵</span><h3>PDF Mending Kit</h3><p>Merge, split, rotate, stamp, page numbers, images→PDF. The six little fixes your PDFs actually need — offline, originals never touched.</p>
+<div class="tool"><span class="em">🧵</span><h3>VALUES PDF Mending Kit</h3><p>Merge, split, rotate, stamp, page numbers, images→PDF. The six little fixes your PDFs actually need — offline, originals never touched.</p>
 <span class="price" style="color:#7E9B77">Free</span>
 <a class="go sage" href="free-en.html#pdfkit">Download free</a></div>
 </div>
-
+</div>
+<div class="catwrap" data-v="c-shop" id="c-shop">
 <h3 class="cat"><span>🏪 Shop &amp; business</span><small>Take bookings, make the paperwork, type faster</small></h3>
 <div class="grid">
 <div class="tool"><span class="em">🧮</span><h3>VALUES Counter</h3><p>Quotes, statements and receipts as tidy PDFs in three steps, with an automatic ledger and a daily sales book (card/cash/transfer). Made for one-person businesses.</p>
 <span class="price">$14.90 / year <small>about $1.24 a month · ₩19,000 · full refund within 14 days, no questions · cancel anytime</small></span>
-<a class="go" href="javascript:void(0)" onclick="payWithPaddle('counter','y')">Buy yearly</a></div>
-<div class="tool"><span class="em">📅</span><h3>Booking Notebook</h3><p>Take bookings and get warned the moment two overlap.</p>
+<a class="go" href="javascript:void(0)" onclick="payWithPaddle('counter','y')">Buy yearly</a>
+<a class="go sage" href="try.html#register">Try it free first</a></div>
+<div class="tool"><span class="em">📅</span><h3>VALUES Booking Notebook</h3><p>Take bookings and get warned the moment two overlap.</p>
 <details class="more"><summary>More details</summary><p>Split chairs, rooms or staff so several people can be booked at once; find free times instantly; repeat a weekly class in one go; and prepare tomorrow's reminder texts in a single copy. Customer cards show visits, no-shows and who hasn't been in for a while. Everything stays on your computer — you send the texts yourself.</p></details>
 <span class="price">$19.90 / year <small>about $1.66 a month · ₩29,000 · full refund within 14 days, no questions · cancel anytime</small></span>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('booking','y')">Buy yearly</a></div>
-<div class="tool"><span class="em">🖋️</span><h3>Quick Typer</h3><p>Type a short abbreviation, get your whole sentence — greetings, addresses, sign-offs. Works in any app, with date and cursor variables.</p>
+<div class="tool"><span class="em">🖋️</span><h3>VALUES Quick Typer</h3><p>Type a short abbreviation, get your whole sentence — greetings, addresses, sign-offs. Works in any app, with date and cursor variables.</p>
 <span class="price">$14.90 / year <small>about $1.24 a month · ₩19,000 · full refund within 14 days, no questions · cancel anytime</small></span>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('quick','y')">Buy yearly</a></div>
 </div>
-
+</div>
+<div class="catwrap" data-v="c-day" id="c-day">
 <h3 class="cat"><span>🌿 A lighter day</span><small>Small things between the work</small></h3>
 <div class="grid">
-<div class="tool"><span class="em">🌻</span><h3>Desk Garden</h3><p>A focus timer that never punishes. Work with the timer on and your garden grows — one flower per 25 minutes, plus an automatic work diary.</p>
+<div class="tool"><span class="em">🌻</span><h3>VALUES Desk Garden</h3><p>A focus timer that never punishes. Work with the timer on and your garden grows — one flower per 25 minutes, plus an automatic work diary.</p>
 <span class="price">$14.90 / year <small>about $1.24 a month · ₩19,000 · full refund within 14 days, no questions · cancel anytime</small></span>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('garden','y')">Buy yearly</a></div>
-<div class="tool"><span class="em">✒️</span><h3>Heart Drawer (PC)</h3><p>The desktop twin of Mind Drawer — one sentence a day, typed slowly, kept forever. One license opens both PC and phone. (For now the PC version types the Korean sentences; the English set is in the phone version.)</p>
+<div class="tool"><span class="em">✒️</span><h3>VALUES Heart Drawer (PC)</h3><p>The desktop twin of Mind Drawer — one sentence a day, typed slowly, kept forever. One license opens both PC and phone. (For now the PC version types the Korean sentences; the English set is in the phone version.)</p>
 <span class="price">$14.90 / year <small>about $1.24 a month · ₩19,000 · full refund within 14 days, no questions · cancel anytime</small></span>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('handwrite','y')">Buy yearly</a></div>
 </div>
-
+</div>
+<div class="catwrap" data-v="c-free" id="c-free">
 <h3 class="cat"><span>🎁 Free, no strings</span><small>Try them; come back if you like how they feel</small></h3>
 <div class="grid">
-<div class="tool"><span class="em">🖍</span><h3>Capture Crayons</h3><p>Snap the screen, mosaic private bits in 3 seconds, add arrows, boxes, step numbers ①②③ — and record short GIFs. Explanations become one picture.</p>
+<div class="tool"><span class="em">🖍</span><h3>VALUES Capture Crayons</h3><p>Snap the screen, mosaic private bits in 3 seconds, add arrows, boxes, step numbers ①②③ — and record short GIFs. Explanations become one picture.</p>
 <span class="price" style="color:#7E9B77">Free</span>
 <a class="go sage" href="free-en.html#crayon">Download free</a></div>
-<div class="tool"><span class="em">🧺</span><h3>Folder Keeper</h3><p>Tidies your messy Downloads folder by your rules — documents here, photos by month. Never overwrites, never deletes, one-click undo.</p>
+<div class="tool"><span class="em">🧺</span><h3>VALUES Folder Keeper</h3><p>Tidies your messy Downloads folder by your rules — documents here, photos by month. Never overwrites, never deletes, one-click undo.</p>
 <span class="price" style="color:#7E9B77">Free</span>
 <a class="go sage" href="free-en.html#keeper">Download free</a></div>
-<div class="tool"><span class="em">🎬</span><h3>Shorts Factory</h3><p>Type a product name and three selling points — it writes the script, reads it with a free AI voice and builds a vertical 9:16 video ready for YouTube Shorts or Reels. <b>Makes English and Korean versions.</b> Subtitles follow the voice word by word; add real screenshots or your own photos; royalty-free (CC0) background music that dips under the voice; a hook that pops and an end screen with a Subscribe button. The program shows English or Korean screens (it follows your Windows language, and one button switches), and the AI voice needs an internet connection.</p>
+<div class="tool"><span class="em">🎬</span><h3>VALUES Shorts Factory</h3><p>Type a product name and three selling points — it writes the script, reads it with a free AI voice and builds a vertical 9:16 video ready for YouTube Shorts or Reels. <b>Makes English and Korean versions.</b> Subtitles follow the voice word by word; add real screenshots or your own photos; royalty-free (CC0) background music that dips under the voice; a hook that pops and an end screen with a Subscribe button. The program shows English or Korean screens (it follows your Windows language, and one button switches), and the AI voice needs an internet connection.</p>
 <span class="price" style="color:#7E9B77">Free</span>
 <a class="go sage" href="free-en.html#shorts">Download free</a></div>
-<div class="tool"><span class="em">🎁</span><h3>Name Tagger — free</h3><p>Batch-rename files in three steps. Our free gift so you can see how VALUES tools feel.</p>
+<div class="tool"><span class="em">🎁</span><h3>VALUES Name Tagger — free</h3><p>Batch-rename files in three steps. Our free gift so you can see how VALUES tools feel.</p>
 <span class="price">Free</span>
 <a class="go sage" href="nametag_free.exe" download>Download free</a></div>
 </div>
-
+</div>
+<div class="catwrap" data-v="c-music" id="c-music">
 <h3 class="cat" id="music"><span>🎵 For music makers</span><small>New. Everything runs on your own computer</small></h3>
 <div class="grid">
-<div class="tool" id="p-proofbox"><span class="em">🗃</span><h3>Proof Box</h3><p><b>Keeps a dated record of your song files while you work, so you can show the song is yours if a platform ever flags it as AI.</b></p>
+<div class="tool" id="p-proofbox"><span class="em">🗃</span><h3>VALUES Proof Box</h3><p><b>Keeps a dated record of your song files while you work, so you can show the song is yours if a platform ever flags it as AI.</b></p>
 <details class="more"><summary>More details</summary><p>AI detectors make mistakes, and when a distributor takes a song down you are asked for proof. Proof Box watches your project folder. Every time a file changes it writes down the file's fingerprint, and once a day it gets a time stamp from independent time-stamp servers (the RFC 3161 standard, the same kind used to sign documents), so nobody, us included, can change the dates afterwards. When you need it, one button makes an evidence pack: a timeline PDF, the file list, the stamps, and a small checker anyone can run. It also fills in the AI disclosure answers for DistroKid and Apple Music. <b>Honest limits:</b> it does not detect AI and it cannot prove who wrote a song; it proves which files existed and when. <b>Free: one song. Key: unlimited songs.</b></p></details>
 <span class="price" style="color:#7E9B77">Free</span>
 <a class="go sage" href="free-en.html#proofbox">Download free</a></div>
-<div class="tool" id="p-songfactory"><span class="em">🎵</span><h3>Song Factory</h3><p><b>Makes songs with singing on your own computer. No download limit, nothing sent out.</b></p>
+<div class="tool" id="p-songfactory"><span class="em">🎵</span><h3>VALUES Song Factory</h3><p><b>Makes songs with singing on your own computer. No download limit, nothing sent out.</b></p>
 <details class="more"><summary>More details</summary><p>Online song makers now cap how many songs you may download each month. This one runs on your PC with the open ACE-Step 1.5 music model (MIT licence), so there is no cap. Describe the sound (genre, mood, instruments, voice), write lyrics or tick &ldquo;music only&rdquo;, press Make. Ten singing languages. We measured on a plain 2-core computer with no graphics card: <b>a 30-second song in about 4 minutes</b>; a 60-second instrumental in about 10. The music brain (3.3 GB) downloads once, then no internet is needed. Every song is saved with a small note saying it was made by AI, for your distributor. Real singers' names are refused, and the model's makers warn it may by chance sound like an existing song, so listen before you publish. <b>Free: 30-second songs. Key: up to 4 minutes.</b> Needs Windows 10/11, 64-bit, 8 GB RAM.</p></details>
 <span class="price">$19.90 / year <small>about $1.66 a month · ₩29,000 · full refund within 14 days, no questions · cancel anytime</small></span>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('songfactory','y')">Buy yearly</a>
 <a class="go sage" href="try.html#songfactory">Try it free first</a></div>
 </div>
-
+</div>
+<div class="catwrap" data-v="c-big" id="c-big">
 <h3 class="cat"><span>⭐ The bigger tools</span><small>For those who will lean on them daily</small></h3>
 <div class="grid">
-<div class="tool"><span class="em">🔔</span><h3>Automation Assistant</h3><p>Every morning: the mail that needs an answer, and what is coming up — on one page. Your mail never leaves your computer.</p>
+<div class="tool"><span class="em">🔔</span><h3>VALUES Automation Assistant</h3><p>Every morning: the mail that needs an answer, and what is coming up — on one page. Your mail never leaves your computer.</p>
 <details class="more"><summary>More details</summary><p>At the hour you choose, it reads overnight mail, <b>strips the ads out and picks the ones asking for an answer</b>, and shortens each to a few lines. It pulls out the <b>deadline, time, place, amount and phone number</b> written in the text, and merges those with your Google Calendar into one <b>Coming up</b> list. It writes <b>draft replies</b> and stops there — <b>nothing is ever sent until you press send</b>.<br><br>
 The summarising happens <b>on your own computer</b> — no AI service, no server, nothing uploaded. Your mail password goes into the computer's own credential lock (Windows credential lock, macOS Keychain), not into a settings file.<br><br>
 <b>Please read before buying.</b> (1) To read your mail you must create an <b>app password</b> yourself in Gmail, Naver Mail or Daum Mail — for <b>Nate Mail you simply use your ordinary login password</b>. There is no "sign in with Google" button. It takes about ten minutes; if that sounds like too much, please do not buy it. (2) It connects to <b>Nate Mail, Naver Mail, Gmail, Daum Mail, Google Calendar and Paddle</b>. It <b>cannot yet connect to a company or school intranet</b>.<br><br>
 <b>Windows, macOS and Linux builds are all included</b>, and the whole program runs in English or Korean.</p>
 <p style="margin:10px 0 0"><img src="bisu-en.jpg" alt="Automation Assistant — today's report" width="760" height="589" loading="lazy" style="display:block;width:100%;height:auto;border-radius:12px"></p></details>
-<span class="price">₩59,000 / month <small>$44 / month · monthly subscription</small></span>
+<span class="price">$44 / month <small>₩59,000 · monthly subscription · full refund within 7 days if you have not really started using it</small></span>
 <!-- 2026-11-05 price lowered; card button returns once Paddle shows the same amount -->
 <a class="go" data-pay="bisu" data-won="59000" data-usd="4400" data-cycle="month" href="javascript:void(0)" onclick="payWithPaddle('bisu')">Buy now</a>
 <a class="go line" href="mailto:ranger7903@nate.com?subject=Automation%20Assistant%20question">💌 Ask first</a></div>
-<div class="tool"><span class="em">🗣️</span><h3>Interpreter Desk</h3><p>Sit across one laptop and each speak your own language.</p>
-<details class="more"><summary>More details</summary><p>No internet, nothing sent to any server. It hears when someone starts talking, works out which of the two spoke, and writes both sides down — no button to press. It also turns video files into .srt subtitles. <b>Ten languages you can hold a conversation in</b> (Korean, English, Japanese, Chinese, Russian, Indonesian, Vietnamese, Hindi, Thai, Tagalog) and <b>five more it only transcribes</b> (Uzbek, Nepali, Mongolian, Kazakh, Urdu) — we measured all twenty against human translations before drawing that line. Of those five, Kazakh and Urdu are transcribed <b>very accurately</b> (3% and 9% character error against human transcripts); Uzbek, Nepali and Mongolian sit at 46%, 31% and 38%. Uzbek is now written in the <b>Latin alphabet Uzbekistan actually uses</b>, not Cyrillic — that change alone halved the error.</p></details>
-<div id="translator-paused" style="margin-top:12px;border:2px solid #C8553D;background:#fff7f1;color:#3b3128;border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.6"><b style="color:#A63E28">We’re making it better</b><br>It still gets some translations wrong, so <b>it is not for sale right now</b>. Already bought it? It keeps working, and your key still opens the <a href="updates-en.html" style="color:inherit">download page</a>.</div></div>
-<div class="tool" id="p-minutes"><span class="em">🎙</span><h3>VALUES Meeting Minutes</h3><p>Choose a recording, press one button, and get finished meeting minutes as a Hangul (.hwpx) document — for Korean offices. Fully offline.</p>
-<details class="more"><summary>More details</summary><p>The document has a header, attendees, agenda, a record of who said what, and a decisions section, laid out in tables. It separates the speakers by itself: in a test with four people taking turns for 10 minutes it got all 40 turns right. Sentences that record a decision are gathered into their own section, with a note asking a person to review them. Measured on cleanly recorded audio: <b>88.8%</b> in Light mode (10 minutes of audio in 3 min 50 s) and <b>94.6%</b> in Accurate mode (10 minutes in 5 min 28 s). After a one-time download (464 MB or 809 MB) it needs no internet. Windows 10 or 11. English and Korean screens. <a href="otter-alternative-en.html#minutes">Read more</a></p></details>
-<div id="hoeuirok-paused" style="margin-top:12px;border:2px solid #C8553D;background:#fff7f1;color:#3b3128;border-radius:12px;padding:12px 14px;font-size:14.5px;line-height:1.6"><b style="color:#A63E28">Now part of VALUES Scribe</b><br>We joined the two into one free program, so <b>this one is no longer sold separately</b>. The free <a href="free-en.html" style="color:inherit">VALUES Scribe</a> makes meeting minutes with the speakers separated. Already bought it? It keeps working, and your key still opens the <a href="updates-en.html" style="color:inherit">download page</a>.</div></div>
 </div>
-
-
+<div style="border:1px solid var(--line);border-radius:14px;background:#fff;padding:14px 18px;margin:16px 0;font-size:15px;line-height:1.7"><b>Already bought Interpreter Desk or Meeting Minutes?</b><br>We don't sell them right now, but yours keeps working. To download again, paste your key on <a href="updates-en.html">this page</a>. The free <a href="free-en.html#transcribe">VALUES Scribe</a> also makes meeting minutes.</div>
+</div>
+</div>
+<div class="shell h0" data-v="home">
 <div class="howbuy" id="everything">
 <b>🧡 VALUES Everything:</b> all sixteen paid Windows tools (including the Pro extras of Korean Form Gatherer, and the current builds of Interpreter Desk and Meeting Minutes, which we are improving and do not sell separately right now) plus every room in the <a href="ai/en.html">AI Store</a>, for <b>$10.99 a month (₩14,900)</b> or <b>$109.90 a year</b>. The thirteen sold one by one would cost about $248. <span style="opacity:.75">(Capture Crayons, PDF Mending Kit, Folder Keeper, Name Tagger, VALUES List Compare, Proof Box, VALUES Scribe, VALUES CCTV, Doc Compare, Doc Bundle, Stamp Cutter and Imposer are free for everyone. Automation Assistant and AI Office Worker are sold separately.)</span><br>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('bundle')">Subscribe monthly</a> <a class="go line" href="javascript:void(0)" onclick="payWithPaddle('bundle','y')">Yearly $109.90</a>
@@ -357,7 +370,7 @@ If the key has not arrived after a few minutes, email us the tool name and we wi
 </div>
 </div>
 
-<div class="shell" id="alternatives">
+<div class="shell" id="alternatives" data-v="guides">
 <h2>🔁 Looking for an alternative that stays on your PC?</h2>
 <p class="lede">Three short pages for people comparing tools. Each one lists what ours does and what it costs.</p>
 <div class="grid">
@@ -373,7 +386,7 @@ If the key has not arrived after a few minutes, email us the tool name and we wi
 </div>
 </div>
 
-<div class="shell" id="guides">
+<div class="shell" id="guides" data-v="guides">
 <h2>📖 Guides — you can do these by hand, without buying anything</h2>
 <p class="lede">Whatever our tools do for you, we also write down <b>how to do it by hand</b>.
 Read one and do it yourself if you prefer — no purchase needed.</p>
@@ -417,7 +430,7 @@ Read one and do it yourself if you prefer — no purchase needed.</p>
 </div>
 </div>
 
-<div class="shell" id="books">
+<div class="shell" id="books" data-v="books">
 <h2>📚 The VALUES Bookshop — thirteen ebooks in English</h2>
 <p class="lede">Thirteen books by <b>Minhae</b>, published by VALUES — <b>every one in its English edition</b>.
 Story and practice alternate chapter by chapter, so you can do the thing while you read about it.
@@ -436,7 +449,7 @@ Read every book’s description, download its free sample, and pay by <b>card</b
 </div>
 </div>
 
-<div id="news" style="max-width:640px;margin:28px auto;padding:22px 24px;border:1px solid currentColor;border-radius:16px">
+<div id="news" class="h0" data-v="home" style="max-width:640px;margin:28px auto;padding:22px 24px;border:1px solid currentColor;border-radius:16px">
 <b>📮 Get news by email</b>
 <p style="margin:8px 0 12px">We'll email you when a new tool comes out or a price drops — never more than twice a month.</p>
 <label style="display:flex;gap:8px;align-items:flex-start;font-size:14px;cursor:pointer"><input type="checkbox" id="newsOk" style="margin-top:4px">
@@ -451,8 +464,61 @@ document.getElementById('newsBtn').onclick=function(){var m=document.getElementB
  m.textContent='If your mail app opened, just press Send. News will go to the address you send from.';};
 </script>
 
-<footer>
-VALUES — a little tool shop · Korea · <a href="./">한국어</a> · <a href="%EC%82%AC%EC%97%85%EC%9E%90%EC%A0%95%EB%B3%B4.html#english">Seller information</a> · <a href="terms.html#english">Terms</a> · <a href="privacy.html#english">Privacy</a> · <a href="refund.html#english">Refund</a> · <a href="institution.html">For schools &amp; offices</a> · <a href="custom.html">Custom tools</a> · <a href="mailto:ranger7903@nate.com">Contact</a>
+<script>
+/* [2026-12-27] 첫 쪽 짧게 — 주소 뒤 #이름 으로 칸을 고른다(뒤로 가기도 된다). 옛 #p-물건 주소도 그대로 열린다. */
+(function(){
+  var EN=true, CARD='.catwrap .tool, #apps .tool';
+  var 칸=[].slice.call(document.querySelectorAll('[data-v]')), 카드=[].slice.call(document.querySelectorAll(CARD));
+  var 막대=document.getElementById('v-bar'), 글=document.getElementById('v-note'), 찾=document.getElementById('find-in');
+  function 켜기(되나){ 칸.forEach(function(e){ e.classList.remove('h0'); e.classList.toggle('on', !!되나(e.getAttribute('data-v'), e)); }); }
+  function 첫쪽(){ 켜기(function(v){ return v==='home'; }); }
+  function 막대표(v){ [].forEach.call(막대.querySelectorAll('a'),function(a){ a.classList.toggle('now', a.getAttribute('href')==='#'+v); }); }
+  function 도구칸(v){ return v.indexOf('c-')===0 || v==='apps'; }
+  function 거르기(맞나){
+    var n=0; 카드.forEach(function(c){ var y=맞나(c); c.classList.toggle('off',!y); if(y) n++; });
+    켜기(function(v,e){ return v==='bar' || (도구칸(v) && [].some.call(e.querySelectorAll(CARD),function(c){ return !c.classList.contains('off'); })); });
+    막대표(''); return n;
+  }
+  function 말하기(h){ 글.innerHTML=h||''; 글.style.display=h?'block':'none'; }
+  function 뼈(s){ return String(s).toLowerCase().replace(/[\s·.,!?'"“”«»「」()\-]+/g,''); }
+  function 찾기(q){
+    var 낱=q.trim().split(/\s+/).map(뼈).filter(Boolean), 통=뼈(q);
+    if(!통){ 첫쪽(); return; }
+    var n=거르기(function(c){ var t=뼈(c.textContent+' '+(c.getAttribute('data-k')||'')); return t.indexOf(통)>=0 || 낱.every(function(w){ return t.indexOf(w)>=0; }); });
+    var 안전=q.replace(/[<>&"]/g,'');
+    말하기(n ? (EN ? '<b>“'+안전+'”</b> — '+n+' found' : '<b>「'+안전+'」</b> — '+n+'가지를 찾았어요')
+             : (EN ? '<b>Nothing matches “'+안전+'”.</b> Try one shorter word, or <a href="#contact">ask us</a>.' : '<b>「'+안전+'」에 맞는 도구를 못 찾았어요.</b> 더 짧은 낱말로 찾아 보시거나, <a href="#contact">편지로 물어봐 주세요.</a>'));
+    window.scrollTo(0,0);
+  }
+  var 일={school:'학교·학원',shop:'가게·공방',office:'사무소·회계',solo:'혼자 일하시는 분'};
+  function 가기(h){
+    카드.forEach(function(c){ c.classList.remove('off'); }); 말하기('');
+    if(!h){ 첫쪽(); return; }
+    if(h==='top'){ 첫쪽(); window.scrollTo(0,0); return; }
+    if(h.indexOf('find=')===0){ var q=h.slice(5); if(찾) 찾.value=q; 찾기(q); return; }
+    if(h.indexOf('job-')===0 && 일[h.slice(4)]){
+      var k=h.slice(4), n=거르기(function(c){ return (c.getAttribute('data-job')||'').split(' ').indexOf(k)>=0; });
+      말하기('<b>'+일[k]+'</b>에 맞는 도구 '+n+'가지예요.'); window.scrollTo(0,0); return; }
+    if(h==='all'){ 켜기(function(v){ return v==='bar' || v.indexOf('c-')===0; }); 막대표('all'); window.scrollTo(0,0); return; }
+    var el=document.getElementById(h);
+    if(!el){ 첫쪽(); return; }
+    var 집=el.closest('[data-v]'), v=집?집.getAttribute('data-v'):'home';
+    if(v==='home') 첫쪽(); else { 켜기(function(x){ return x==='bar'||x===v; }); 막대표(v); }
+    if(v!=='home' && (집===el || h===v)){ window.scrollTo(0,0); setTimeout(function(){ window.scrollTo(0,0); },80); }
+    else setTimeout(function(){ window.scrollTo(0, el.getBoundingClientRect().top+window.pageYOffset-84); if(/^p-/.test(h)){ el.style.outline='3px solid var(--terra)'; setTimeout(function(){ el.style.outline=''; },2500); } },80);
+  }
+  function 지금(){ var h=''; try{ h=decodeURIComponent(location.hash.slice(1)); }catch(e){} 가기(h); }
+  window.addEventListener('hashchange', 지금);
+  document.addEventListener('click',function(e){ var a=e.target.closest&&e.target.closest('a[href^="#"]'); if(a && a.getAttribute('href')===location.hash) 지금(); });
+  var 꼴=document.getElementById('find'); if(꼴) 꼴.addEventListener('submit',function(e){ e.preventDefault(); var q=찾.value.trim(); if(q) location.hash='find='+encodeURIComponent(q); });
+  [].forEach.call(document.querySelectorAll('[data-count]'),function(t){ var n=0; 칸.forEach(function(e){ if(e.getAttribute('data-v')===t.getAttribute('data-count')) n+=e.querySelectorAll(CARD).length; }); if(n) t.textContent=n+(EN?(n>1?' tools':' tool'):'가지'); });
+  document.documentElement.style.scrollBehavior='auto';
+  지금();
+  if(location.hash) window.addEventListener('load',function(){ setTimeout(지금,60); });
+})();
+</script>
+<footer id="contact">
+VALUES — a little tool shop · Korea · <a href="./?lang=ko">한국어</a> · <a href="%EC%82%AC%EC%97%85%EC%9E%90%EC%A0%95%EB%B3%B4.html#english">Seller information</a> · <a href="terms.html#english">Terms</a> · <a href="privacy.html#english">Privacy</a> · <a href="refund.html#english">Refund</a> · <a href="institution.html">For schools &amp; offices</a> · <a href="custom.html">Custom tools</a> · <a href="mailto:ranger7903@nate.com">Contact</a>
 </footer>
 
 <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>

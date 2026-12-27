@@ -1,4 +1,4 @@
-const CACHE = 'doctorprep-v1';
+const CACHE = 'doctorprep-v2';
 const ASSETS = ['/doctorprep.html', '/doctorprep_manifest.json', '/doctorprep_icon192.png', '/doctorprep_icon512.png', '/nacl.min.js'];
 const OWN_PATHS = ASSETS.filter(a => a.startsWith('/'));
 

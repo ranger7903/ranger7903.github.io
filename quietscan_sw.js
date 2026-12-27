@@ -1,4 +1,4 @@
-const CACHE = 'quietscan-v1';
+const CACHE = 'quietscan-v2';
 const ASSETS = ['/quietscan.html', '/quietscan_manifest.json', '/quietscan_icon192.png', '/quietscan_icon512.png', '/nacl.min.js'];
 const OWN_PATHS = ASSETS.filter(a => a.startsWith('/'));
 

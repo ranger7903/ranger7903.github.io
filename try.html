@@ -79,13 +79,18 @@ var T = {
 var L = KO ? T.ko : T.en;
 var 무료들 = [
  {slug:"stampcut", en:["Stamp Cutter","Cuts a red seal or a signature off a scan or phone photo as a clean see-through PNG, and stamps it onto your PDF. Now completely free.","Free"],
-   ko:["도장 오리개","종이나 폰 사진에 찍힌 빨간 도장·서명을 투명한 그림으로 깨끗하게 오려 PDF에 찍어 줍니다. 이제 완전 무료.","무료"], buy:"en.html#p-stampcut", kobuy:"./#p-stampcut"},
+   ko:["밸류스 도장 오리개","종이나 폰 사진에 찍힌 빨간 도장·서명을 투명한 그림으로 깨끗하게 오려 PDF에 찍어 줍니다. 이제 완전 무료.","무료"], buy:"en.html#p-stampcut", kobuy:"./#p-stampcut"},
  {slug:"scanlike", en:["Scan Like","Turns phone photos of documents into straight, clean pages that look scanned, and binds them into one PDF. 3 free saves.","$19.90 a year"],
-   ko:["스캔한 것처럼","폰으로 찍은 서류 사진을 스캔한 것처럼 반듯하고 깨끗하게 펴서 PDF 하나로 묶습니다. 3번 무료 저장.","1년 29,000원"], buy:"en.html#p-scanlike", kobuy:"./#p-scanlike"},
+   ko:["밸류스 스캔한 것처럼","폰으로 찍은 서류 사진을 스캔한 것처럼 반듯하고 깨끗하게 펴서 PDF 하나로 묶습니다. 3번 무료 저장.","1년 29,000원"], buy:"en.html#p-scanlike", kobuy:"./#p-scanlike"},
  {slug:"proofbox", en:["Proof Box (for music makers)","Keeps a dated, tamper-evident record of your song files while you work, so you can show the song is yours if it is ever flagged as AI. Now completely free.","Free"],
-   ko:["작업 증거 상자 (음악 만드는 분)","노래를 만드는 동안 파일마다 날짜 도장 찍힌 기록을 쌓아, AI로 의심받을 때 내 작업이라는 증거 꾸러미를 냅니다. 이제 완전 무료.","무료"], buy:"en.html#p-proofbox", kobuy:"./#p-proofbox"},
+   ko:["밸류스 작업 증거 상자 (음악 만드는 분)","노래를 만드는 동안 파일마다 날짜 도장 찍힌 기록을 쌓아, AI로 의심받을 때 내 작업이라는 증거 꾸러미를 냅니다. 이제 완전 무료.","무료"], buy:"en.html#p-proofbox", kobuy:"./#p-proofbox"},
+ {slug:"register", en:["VALUES Counter","Quotes, statements and receipts as tidy PDFs in three steps. Everything is unlocked in the trial; documents carry a small trial footer.","$14.90 a year"],
+   ko:["밸류스 계산대","견적서·거래명세서·영수증을 세 걸음에 PDF로. 기능은 모두 열려 있고, 서류 아래에 작은 「체험판」 글이 찍힙니다.","1년 19,000원"], buy:"en.html#c-shop", kobuy:"./#p-register"},
+ {slug:"gongmun", koOnly:1, ko:["밸류스 공문 검사개","공문의 붙임 번호·날짜·끝 표시 같은 규칙을 점검합니다. 한 번에 3장까지 무료로 봅니다.","1년 19,000원"], kobuy:"./#p-gongmun"},
+ {slug:"settle", koOnly:1, ko:["밸류스 정산 대조기","통장과 장부를 맞대어 안 맞는 것만 골라 줍니다. 정품과 똑같이 3번까지 무료입니다.","1년 49,000원"], kobuy:"./#p-settle"},
+ {slug:"money", koOnly:1, ko:["밸류스 돈 맞추개","받을 돈과 들어온 돈을 맞춰 줍니다. 정품과 똑같이 3번까지 무료입니다. 받은 파일(zip)은 압축을 푼 뒤 여세요.","1년 29,000원"], kobuy:"./#p-money"},
  {slug:"songfactory", en:["Song Factory","Makes songs with singing on your own computer. No download limit, nothing sent out. 30-second songs free; a key opens up to 4 minutes.","$19.90 a year"],
-   ko:["노래 공장","내 컴퓨터에서 가사가 있는 노래를 만듭니다. 내려받기 수 제한 없음, 밖으로 보내지 않음. 30초 노래는 무료, 정품 키를 넣으면 4분까지.","1년 29,000원"], buy:"en.html#p-songfactory", kobuy:"./#p-songfactory"}
+   ko:["밸류스 노래 공장","내 컴퓨터에서 가사가 있는 노래를 만듭니다. 내려받기 수 제한 없음, 밖으로 보내지 않음. 30초 노래는 무료, 정품 키를 넣으면 4분까지.","1년 29,000원"], buy:"en.html#p-songfactory", kobuy:"./#p-songfactory"}
 ];
 var 무료다 = {stampcut:1, proofbox:1};
 var MANIFEST = null;
@@ -135,6 +140,7 @@ function 받기(slug, btn, bar){
 function 그리기(){
   var box = document.getElementById('prods'); box.innerHTML = '';
   무료들.forEach(function(x){
+    if(x.koOnly && !KO) return;
     var f = MANIFEST ? MANIFEST.files[x.slug] : null, w = KO ? x.ko : x.en;
     var row = document.createElement('div'); row.className='prod'; row.id = x.slug;
     var nm = document.createElement('span'); nm.className='nm';
@@ -155,7 +161,7 @@ document.getElementById('back').href = KO ? './' : './en.html';
 var lg = document.getElementById('lang'); lg.textContent = L.lang; lg.href = KO ? '?lang=en' : '?lang=ko';
 if (KO) document.title = '사기 전에 먼저 써 보세요 · 밸류스';
 fetch('tools.manifest.json', {cache:'no-store'}).then(function(r){ return r.json(); })
-  .then(function(m){ MANIFEST = m; 그리기(); if(location.hash){ var el=document.getElementById(location.hash.slice(1)); if(el) el.scrollIntoView(); } })
+  .then(function(m){ MANIFEST = m; 그리기(); if(location.hash){ var el=document.getElementById(location.hash.slice(1)); if(el){ el.scrollIntoView({block:'center'}); el.style.outline='3px solid var(--terra)'; } } })
   .catch(function(){ 그리기(); 탈(L.fail); });
 </script>
 <script src="세기.js" defer></script>

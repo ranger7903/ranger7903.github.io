@@ -1,4 +1,4 @@
-const CACHE = 'expiry-v1';
+const CACHE = 'expiry-v2';
 const ASSETS = ['/expiry.html', '/expiry_manifest.json', '/expiry_icon192.png', '/expiry_icon512.png', '/nacl.min.js'];
 const OWN_PATHS = ASSETS.filter(a => a.startsWith('/'));
 

@@ -1,4 +1,4 @@
-const CACHE = 'kana-v1';
+const CACHE = 'kana-v2';
 const ASSETS = ['/kana.html', '/kana_manifest.json', '/kana_icon192.png', '/kana_icon512.png', '/nacl.min.js'];
 const OWN_PATHS = ASSETS.filter(a => a.startsWith('/'));
 

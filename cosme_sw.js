@@ -1,4 +1,4 @@
-const CACHE = 'cosme-v2';
+const CACHE = 'cosme-v3';
 const ASSETS = ['/cosme.html', '/cosme_manifest.json', '/cosme_icon192.png', '/cosme_icon512.png', '/nacl.min.js'];
 const OWN_PATHS = ASSETS.filter(a => a.startsWith('/'));
 

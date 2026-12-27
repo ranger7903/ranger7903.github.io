@@ -1,4 +1,4 @@
-const CACHE = 'memocard-v2';
+const CACHE = 'memocard-v3';
 const ASSETS = ['/memocard.html', '/memocard_manifest.json', '/memocard_icon192.png', '/memocard_icon512.png', '/nacl.min.js'];
 const OWN_PATHS = ASSETS.filter(a => a.startsWith('/'));
 
