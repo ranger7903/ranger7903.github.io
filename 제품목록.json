@@ -82,6 +82,11 @@
      "영문": "Valuestools Button"
     },
     {
+     "열쇠": "proofbox",
+     "이름": "밸류스 작업 증거 상자",
+     "영문": "VALUES Proof Box"
+    },
+    {
      "열쇠": "idcard",
      "이름": "사원증 만들기",
      "영문": "VALUES ID Card Maker"

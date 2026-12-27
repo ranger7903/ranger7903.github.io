@@ -239,7 +239,7 @@ const PADDLE_PRICES = {
   hoeuirok:  "pri_01m7rtd3fhy6e8ngwknxjkx2dj",
   stampcut: "pri_01m7rtcq03pqeem2qggdtr0zg0",
   scanlike: "pri_01m7rtd2tv6grqdew30084cbn3",
-  proofbox: "pri_01m7rtcq03pqeem2qggdtr0zg0",
+  proofbox: "pri_01m7rtd2tv6grqdew30084cbn3",
   songfactory: "pri_01m7rtd2tv6grqdew30084cbn3",
   translator_basic: "pri_01m7rtd3fhy6e8ngwknxjkx2dj",
   translator_all:   "pri_01m7rtd3fhy6e8ngwknxjkx2dj",
@@ -249,7 +249,7 @@ const PADDLE_PRICES = {
 // 위 표의 값 열쇠는 그 도구가 들어 있는 칸의 «달마다» 값이다. 1년 값은 아래 표에 있다.
 // 어느 도구를 샀는지는 결제창의 customData.tool 로 열쇠 발급소에 알려 준다.
 const PLAN_YEAR = {small:"pri_01m7rtd2ghjhas1egcr0pej0qg",normal:"pri_01m7rtd35cc7xam5tzcbhbcnhj",large:"pri_01m7rtd3sy4ayk26fxgrw2ash6",all:"pri_01m7rtd4ejjm1b7ttq9wea7cgc"};
-const TOOL_PLAN = {garden:["small","garden"],handwrite:["small","handwrite"],counter:["small","register"],proofbox:["small","proofbox"],quick:["small","quick"],gongmun:["small","gongmun"],stampcut:["small","stampcut"],merger:["normal","merge"],formfiller:["normal","formfill"],booking:["normal","reservation"],scanlike:["normal","scanlike"],listcompare:["normal","compare"],moahwp:["normal","moahwp"],money:["normal","money"],songfactory:["normal","songfactory"],hoeuirok:["large","hoeuirok"],settle:["large","settle"],translator_basic:["large","translator"],translator_all:["large","translator"],bundle:["all","all"]};
+const TOOL_PLAN = {garden:["small","garden"],handwrite:["small","handwrite"],counter:["small","register"],proofbox:["normal","proofbox"],quick:["small","quick"],gongmun:["small","gongmun"],stampcut:["small","stampcut"],merger:["normal","merge"],formfiller:["normal","formfill"],booking:["normal","reservation"],scanlike:["normal","scanlike"],listcompare:["normal","compare"],moahwp:["normal","moahwp"],money:["normal","money"],songfactory:["normal","songfactory"],hoeuirok:["large","hoeuirok"],settle:["large","settle"],translator_basic:["large","translator"],translator_all:["large","translator"],bundle:["all","all"]};
 const PADDLE_SUCCESS = { office: "https://valuestools.kr/download.html?paid=1" };
 Paddle.Initialize({ token: PADDLE_CLIENT_TOKEN });
 function payWithPaddle(key, cycle) {
@@ -762,11 +762,11 @@ article.goods.hide{display:none !important}
      "position": 12,
      "item": {
       "@type": "SoftwareApplication",
-      "name": "밸류스 전부 (윈도우 프로그램 열여섯 가지 + AI 백화점)",
+      "name": "밸류스 전부 (윈도우 프로그램 열일곱 가지 + AI 백화점)",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Windows",
       "url": "https://valuestools.kr/",
-      "description": "값 받는 윈도우 프로그램 열여섯 가지와 AI 백화점 방 전부를 한 번에 씁니다.",
+      "description": "값 받는 윈도우 프로그램 열일곱 가지와 AI 백화점 방 전부를 한 번에 씁니다.",
       "offers": {
        "@type": "Offer",
        "priceCurrency": "KRW",
@@ -1904,29 +1904,31 @@ a.job{text-decoration:none;color:var(--ink)}
   </div>
 
   <div class="catwrap" data-cat="음악 만드는 분께" data-v="c-music" id="c-music">
-    <h3 class="cat"><span>🎵 음악 만드는 분께</span><small>새로 나왔어요. 전부 이 컴퓨터 안에서만</small></h3>
+    <h3 class="cat"><span>🎵 음악·그림·글 만드는 분께</span><small>새로 나왔어요. 전부 이 컴퓨터 안에서만</small></h3>
     <div class="shelfgrid">
-  <article class="goods" id="p-proofbox" data-job="solo">
+  <article class="goods" id="p-proofbox" data-k="증거 AI 의심 저작권 그림 사진 영상 노래 글 소설 날짜 도장 원본" data-job="solo">
     <div class="g-photo">
       <span class="tape" style="background:#E7DDF0"></span>
-      <img src="shots/home-17.webp" alt="밸류스 작업 증거 상자 실행 화면" loading="lazy">
+      <img src="shots/proofbox-ko.webp" alt="밸류스 작업 증거 상자 실행 화면" loading="lazy" width="1200" height="750">
       <span class="caption">실행 화면이에요</span>
     </div>
     <div class="g-info">
       <div class="g-head"><span class="g-emoji">🗃</span>
-        <h3>밸류스 작업 증거 상자</h3><span class="newtag" style="background:#8CAA7E">무료 나눔</span></div>
-      <p class="g-tag">노래 만드는 동안 날짜 도장 찍힌 기록을 쌓아, AI로 의심받을 때 내 작업이라는 증거를 냅니다</p>
+        <h3>밸류스 작업 증거 상자</h3><span class="newtag">그림·사진·영상·글도 돼요</span></div>
+      <p class="g-tag">노래·그림·사진·영상·글을 만드는 동안 날짜 도장 찍힌 기록을 쌓아, AI로 의심받을 때 보여 줄 증거를 만듭니다</p>
             <details class="g-more"><summary>자세히 보기</summary>
-<p class="g-story">AI 탐지기는 틀릴 때가 있습니다. 배급사가 노래를 내리면 증거를 내라고 합니다. 이 프로그램은 노래 작업 폴더를 지켜보다가 <b>파일이 바뀔 때마다 지문을 적고</b>, 하루 한 번 <b>바깥 시간 도장 서버</b>(문서 서명에 쓰는 RFC 3161 방식)에서 날짜 도장을 받아 둡니다. 그래서 나중에 저희를 포함해 누구도 날짜를 고칠 수 없습니다.</p>
-      <ul class="g-feats"><li>단추 하나로 <b>증거 꾸러미</b>: 날짜순 기록 PDF, 파일 목록, 날짜 도장, 누구나 돌려 볼 수 있는 확인 프로그램</li>
-<li>디스트로키드·애플 뮤직의 「AI 사용 여부」 답을 알맞게 채워 줍니다</li>
-<li><b>정직하게 말씀드립니다</b>: AI 여부를 가리지도, 누가 썼는지 증명하지도 못합니다. 「어느 파일이 언제 있었나」를 증명합니다</li>
-<li>무료판은 노래 한 곡, 정품은 곡 수 제한 없음</li></ul>
+<p class="g-story">AI 탐지기는 틀릴 때가 있습니다. 그때 내가 만들었다고 말하려면 만들던 동안의 기록이 필요합니다. 이 프로그램은 작품 폴더를 지켜보다가 <b>저장할 때마다 파일의 지문과 작은 그림</b>을 남기고(글은 길이만), 하루 한 번쯤 <b>바깥 시간 도장 서버</b>(문서 서명에 쓰는 RFC 3161 방식)에서 날짜 도장을 받습니다. 도장을 받은 뒤에는 저희를 포함해 누구도 날짜를 몰래 고칠 수 없습니다.</p>
+      <ul class="g-feats"><li>단추 하나로 <b>증거 꾸러미</b>: 작품이 자란 모습이 담긴 PDF, 파일 목록, 날짜 도장</li>
+<li>받는 사람은 아무것도 깔지 않고 <a href="proofcheck.html">확인하는 쪽</a>에 꾸러미를 놓기만 하면 됩니다. 파일은 올라가지 않습니다</li>
+<li>작품은 컴퓨터 밖으로 나가지 않아요. 도장을 받을 때 32바이트 지문만 나갑니다</li>
+<li><b>정직하게 말씀드립니다</b>: AI 여부를 가리지도, 누가 만들었는지 혼자 증명하지도 못합니다. 「어느 파일이 언제 있었나」를 보여 줍니다. 그래서 의심받기 전에, 만드는 동안 켜 두셔야 합니다</li>
+<li><b>무료</b>: 무엇이든 기록·확인, 노래와 글의 꾸러미 · <b>프로</b>: 그림·사진·영상 꾸러미(3번까지는 무료)</li></ul>
       </details>
 <div class="g-buy">
-        <span class="g-price" style="color:var(--sage)">무료</span>
-        <span class="g-note">회원가입 없음 · 조건 없음 · 노래 몇 곡이든</span>
-        <a class="btn fill" style="background:var(--sage)" href="free.html#proofbox">🎁 무료로 받기</a>
+        <span class="g-price">29,000<small>원</small></span><small style="font-size:14px;color:var(--ink-2)"> / 1년</small>
+        <span class="g-note">노래·글은 무료 · 그림·사진·영상 꾸러미는 3번까지 무료, 그 뒤 프로<br>1년이 지나도 쌓인 기록과 만든 꾸러미는 그대로 열리고 확인돼요 · 산 뒤 14일 안에는 묻지 않고 돌려드려요</span>
+        <a class="btn fill" href="javascript:void(0)" onclick="payWithPaddle('proofbox','y')">프로 1년 결제하기</a>
+        <a class="btn line" href="free.html#proofbox">🎁 무료로 받기</a>
       </div>
 
       <details class="g-reviews">
@@ -1975,10 +1977,10 @@ a.job{text-decoration:none;color:var(--ink)}
   <article class="goods" id="p-bundle" data-job="school shop office solo" style="display:block;background:linear-gradient(135deg,#FFF3EA,#FDF8EE);border:2px dashed var(--terra);border-radius:22px;padding:26px 28px">
     <div style="display:flex;flex-wrap:wrap;align-items:center;gap:22px">
       <div style="flex:1 1 320px">
-        <div class="g-head"><span class="g-emoji">🧡</span><h3>밸류스 전부 — 윈도우 프로그램 열여섯 가지 + AI 백화점</h3></div>
-        <p class="g-tag">낱개로 파는 열세 가지를 다 사면 343,000원, 전부로는 1년 149,000원입니다 (한 달 14,900원으로도 됩니다)</p>
-        <p class="g-story">값을 받는 윈도우 프로그램 <b>열여섯 가지가 전부</b> 열립니다 — 정산 대조기 · 밸류스 자료취합기 · 밸류스 서식채우기 · 가려서 보내기 파일판 · 돈 맞추개 · 예약수첩 · 스캔한 것처럼 · 노래 공장 · 빠른입력기 · 공문 검사개 · 밸류스 계산대 · 책상 위 정원 · 마음 서랍, 그리고 <b>한글 모아담기 프로 기능</b>과 <b>고치는 중이라 낱개로는 안 파는 둘</b>(통역책상 · 회의록 만들개 — 지금 판을 쓰실 수 있습니다).
-          <a href="ai/?lang=ko">AI 백화점</a>의 방도 전부 함께 쓰십니다. 무료로 드리는 도구(캡처 색연필 · PDF 반짇고리 · 폴더지킴이 · 명단대조기 · 회의록(번역) · 작업 증거 상자 · CCTV · 문서 견주기 · 서류 묶음 · 도장 오리개 · 쪽 앉히기)와 「밸류스 단추」도 물론 같이 옵니다.</p>
+        <div class="g-head"><span class="g-emoji">🧡</span><h3>밸류스 전부 — 윈도우 프로그램 열일곱 가지 + AI 백화점</h3></div>
+        <p class="g-tag">낱개로 파는 열네 가지를 다 사면 372,000원, 전부로는 1년 149,000원입니다 (한 달 14,900원으로도 됩니다)</p>
+        <p class="g-story">값을 받는 윈도우 프로그램 <b>열일곱 가지가 전부</b> 열립니다 — 정산 대조기 · 밸류스 자료취합기 · 밸류스 서식채우기 · 가려서 보내기 파일판 · 돈 맞추개 · 예약수첩 · 스캔한 것처럼 · 노래 공장 · 작업 증거 상자 프로 · 빠른입력기 · 공문 검사개 · 밸류스 계산대 · 책상 위 정원 · 마음 서랍, 그리고 <b>한글 모아담기 프로 기능</b>과 <b>고치는 중이라 낱개로는 안 파는 둘</b>(통역책상 · 회의록 만들개 — 지금 판을 쓰실 수 있습니다).
+          <a href="ai/?lang=ko">AI 백화점</a>의 방도 전부 함께 쓰십니다. 무료로 드리는 도구(캡처 색연필 · PDF 반짇고리 · 폴더지킴이 · 명단대조기 · 회의록(번역) · CCTV · 문서 견주기 · 서류 묶음 · 도장 오리개 · 쪽 앉히기)와 「밸류스 단추」도 물론 같이 옵니다.</p>
         <p class="g-note" style="max-width:none;margin-top:8px">※ <b>자동화 비서 · AI 사무직원</b>은 따로 파는 큰 물건이라 이 묶음에 들어 있지 않습니다. 있는 그대로 알려 드립니다.</p>
       </div>
       <div style="flex:1 1 210px;text-align:center;min-width:0">
