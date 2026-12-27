@@ -46,8 +46,8 @@ dialog{border:0;border-radius:20px;padding:20px;background:var(--c);color:var(--
 <div id="app"></div><div id="over"></div><dialog id="dlg"></dialog><div id="toast" role="status"></div>
 <script>
 'use strict';
-/* 밸류스 빌리기 전·후 사진 1.0.3 — 모든 사진과 기록은 이 기기(IndexedDB)에만. 사진·기록을 밖으로 보내는 코드가 없다(쪽 열린 횟수만 세는 세기.js 는 따로). */
-const VER='1.0.3';
+/* 밸류스 빌리기 전·후 사진 1.0.4 — 모든 사진과 기록은 이 기기(IndexedDB)에만. 사진·기록을 밖으로 보내는 코드가 없다(쪽 열린 횟수만 세는 세기.js 는 따로). */
+const VER='1.0.4';
 const L={ko:{
 app:'밸류스 빌리기 전·후 사진',tag:'같은 자리에서 앞뒤로 찍어 두면, 나중에 <span style="white-space:nowrap">«원래 그랬어요»를</span> 보여 줄 수 있어요.',priv:'사진은 이 기기에만 저장돼요. 가입도 광고도 없어요.',
 new:'새로 시작하기',what:'무엇을 빌리나요?',car:'차',room:'방·집',bike:'자전거·킥보드',gear:'장비·물건',mine:'내가 정하기',list:'내 기록',none:'아직 기록이 없어요.',search:'이름으로 찾기',
@@ -142,6 +142,16 @@ async function addPhoto(spot,phase,bytes,type,src,taken,m){m=m||await thumb(byte
  await run(['photos'],x=>{if(old)x.objectStore('photos').delete(old.id);x.objectStore('photos').put(p)});P=P.filter(x=>x!==old);P.push(p);if(phase==='before'&&!R.bAt)R.bAt=p.at;await saveRec();return p}
 async function fromFile(f,spot,phase){const bytes=await f.arrayBuffer(),type=f.type||'image/jpeg';let m;try{m=await thumb(bytes,type)}catch{throw new Error(t('photoBad')+f.name)}
  return addPhoto(spot,phase,bytes,type,'file',f.lastModified,m)}
+/* 뒤 카메라가 여럿인 안드로이드 폰에서 크롬이 어두운 보조(넓은) 카메라를 고르는 일이 있어, 으뜸(번호가 가장 작은) 카메라로 바꿔 연다 (2026-12-27 갤럭시 A23 에서 찾음) */
+async function openCam(gone){const md=navigator.mediaDevices,big={width:{ideal:2560},height:{ideal:1920}},hd={width:{ideal:1920},height:{ideal:1080}},open=v=>md.getUserMedia({audio:false,video:v}),stop=x=>x.getTracks().forEach(k=>k.stop());
+ let s=await open({facingMode:{ideal:'environment'},...big});if(gone())return s;
+ try{const no=l=>{const m=/camera2? (\d+), facing back/i.exec(l||'');return m?+m[1]:-1},k=s.getVideoTracks()[0],me=no(k.label);if(me<0)return s;
+  const m=(await md.enumerateDevices()).filter(d=>d.kind==='videoinput'&&no(d.label)>=0).sort((a,b)=>no(a.label)-no(b.label))[0],id=m&&no(m.label)<me?m.deviceId:k.getSettings().deviceId;
+  const sq=x=>{const q=x.getVideoTracks()[0].getSettings();return q.width===q.height},at=v=>open({deviceId:{exact:id},...v});
+  if(id!==k.getSettings().deviceId){stop(s);s=await at(big)}
+  if(!gone()&&sq(s)){stop(s);s=await at(hd)}
+ }catch{stop(s);s=await open({facingMode:{ideal:'environment'},...big})}
+ return s}
 async function shoot(phase,start){if(lockd(phase))return toast(t('locked'));deep(2);let i=start?R.spots.findIndex(s=>s.id===start):R.spots.findIndex(s=>!ph(s.id,phase));if(i<0)i=0;let st=null,dead=false,busy=false,gh=+(localStorage.rp_gh||45);place();
  over.innerHTML='<div class="full"><div class="top"><button id="cx">✕</button><b id="cn" aria-live="polite"></b><span id="cc" class="m" style="color:#ddd"></span></div><div class="view" id="vw"><video playsinline muted autoplay></video><img class="g" alt="" hidden><div id="nc" hidden style="position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:24px"><p>'+t('nocam')+'</p></div></div><div class="bot"><label class="gl" id="gl" style="margin:0"><span style="color:#ddd;margin:0;white-space:nowrap">'+t('ghost')+'</span><input type="range" id="gr" min="0" max="90" value="'+gh+'"></label><button id="cf">'+t('files')+'</button><button class="shot" id="sh" aria-label="'+t('shoot')+'"></button><button id="sk">'+t('skip')+'</button></div><input type="file" id="fi" accept="image/*" multiple hidden></div>';
  const v=$('video',over),g=$('img.g',over);const end=async()=>{if(dead)return;dead=true;st?.getTracks().forEach(x=>x.stop());over.innerHTML='';removeEventListener('keydown',key);for(let k=0;busy&&k<200;k++)await new Promise(r=>setTimeout(r,30));if(R)record()};
@@ -151,7 +161,7 @@ async function shoot(phase,start){if(lockd(phase))return toast(t('locked'));deep
  const key=e=>{if(dlg.open)return;if(e.key==='Escape')end();else if(e.key===' '||e.key==='Enter'){if(e.target.tagName!=='BUTTON'){e.preventDefault();cap()}}};addEventListener('keydown',key);
  $('#cx').onclick=end;$('#sh').onclick=cap;$('#sk').onclick=()=>{const m=R.spots.length;for(let k=1;k<=m;k++){const j=(i+k)%m;if(!ph(R.spots[j].id,phase)){i=j;break}}draw()};$('#gr').oninput=e=>{gh=+e.target.value;localStorage.rp_gh=gh;g.style.opacity=gh/100};$('#cf').onclick=()=>$('#fi').click();
  let line=Promise.resolve(),q=0;$('#fi').onchange=e=>{const fs=[...e.target.files];e.target.value='';q+=fs.length;for(const f of fs)line=line.then(async()=>{if(dead){q--;if(!q)toast(t('extra'),5000);return}while(busy)await new Promise(r=>setTimeout(r,30));busy=true;$('#cc').textContent=t('saving')+(q>1?' '+q:'');try{await fromFile(f,R.spots[i].id,phase);if(!dead)next()}catch(x){saveErr(x);if(!dead)draw()}finally{busy=false;q--}})};draw();
- try{const s=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:'environment'},width:{ideal:2560},height:{ideal:1920}}});if(dead)return s.getTracks().forEach(x=>x.stop());st=s;v.srcObject=s;await v.play().catch(()=>{});if(phase==='after'&&ph(R.spots[i].id,'before'))toast(t('line'))}catch{if(!dead){$('#nc').hidden=false;$('#cf').textContent=t('files');$('#fi').setAttribute('capture','environment');$('#cf').onclick=()=>{$('#fi').removeAttribute('capture');$('#fi').click();setTimeout(()=>$('#fi')?.setAttribute('capture','environment'),500)}}}}
+ try{const s=await openCam(()=>dead);if(dead)return s.getTracks().forEach(x=>x.stop());st=s;v.srcObject=s;await v.play().catch(()=>{});if(phase==='after'&&ph(R.spots[i].id,'before'))toast(t('line'))}catch{if(!dead){$('#nc').hidden=false;$('#cf').textContent=t('files');$('#fi').setAttribute('capture','environment');$('#cf').onclick=()=>{$('#fi').removeAttribute('capture');$('#fi').click();setTimeout(()=>$('#fi')?.setAttribute('capture','environment'),500)}}}}
 /* ── 견주기 ── */
 function compare(spot,only){deep(2);$('#toast').style.display='none';const b=ph(spot,'before'),a=ph(spot,'after'),s=R.spots.find(x=>x.id===spot);let mode=a&&b?'slide':'one',cur=only&&ph(spot,only)?only:(a?'after':'before'),pos=50,z=1,marking=false;
  const draw=()=>{const p=ph(spot,cur);if(!p){over.innerHTML='';return record()}

@@ -1,4 +1,4 @@
-const CACHE = 'rentproof-v4';
+const CACHE = 'rentproof-v5';
 const ASSETS = ['/rentproof.html', '/rentproof_manifest.json', '/rentproof_icon192.png', '/rentproof_icon512.png'];
 const OWN_PATHS = ASSETS.filter(a => a.startsWith('/'));
 
