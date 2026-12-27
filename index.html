@@ -101,6 +101,8 @@ nav details.menu{display:none;position:relative;align-self:center;overflow:visib
 .menu div a:active,.menu div a:hover{background:var(--terra-soft)}
 .menu summary::before{content:none !important}
 @media (max-width:1150px){ nav details.menu{display:block} }
+@media (max-width:1150px){ .navlinks > a:not(.navbuy):not([href="#products"]):not([href="#buy"]):not([href^="ai/"]):not([href="en.html?lang=en"]){display:none} }
+@media (max-width:640px){ .navlinks > a:not(.navbuy){display:none !important} }
 .navbuy{background:var(--terra);color:#FFF8F2 !important;padding:9px 18px !important;border-radius:999px;font-weight:700}
 
 /* hero */
@@ -1080,7 +1082,7 @@ a.job{text-decoration:none;color:var(--ink)}
     <a href="download.html">⬇ 내려받기</a>
     <a href="#howto">📖 읽을거리</a>
     <a href="기관구매.html">🏫 학교·기관 구매</a>
-    <a href="en.html">🌐 English</a>
+    <a href="en.html?lang=en">🌐 English</a>
     <a href="#faq">궁금한 것들</a>
     <a class="navbuy" href="#contact">편지하기</a>
     <details class="menu"><summary>☰ 메뉴</summary><div>
