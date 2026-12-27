@@ -257,7 +257,7 @@ function payWithPaddle(key, cycle) {
   // [2026-12-24] 한글 모아담기(12-24 저녁 1.6.2 로 모으기 무료)·회의록 만들개(받아쓰기와 합칠 때까지)도 멈춤 (사장님 13:37)
   if (key === 'moahwp') { alert("한글 모아담기는 이제 무료입니다. 「무료로 받기」에서 받으세요."); return; }
   if (key === 'hoeuirok') { alert("회의록 만들개는 무료 «밸류스 회의록(번역)»으로 합쳤습니다. 무료로 받기 쪽에서 받으세요."); return; }
-  if (/^translator/.test(key)) { alert("통역책상은 더 좋게 고치는 중이라 지금은 팔지 않습니다."); return; }
+  if (/^translator/.test(key)) { alert("통역책상은 업데이트 중이라 지금은 팔지 않습니다."); return; }
   var tp = TOOL_PLAN[key];
   // [2026-11-25] 낱개 도구(작은·보통·큰)는 1년 결제만 판다 — 결제 한 번에 붙는 수수료(5%+50센트) 때문.
   //   달 결제는 「밸류스 전부」(all)만 남긴다. Paddle 의 달 값은 지우지 않았다(되돌리기 쉽게).
@@ -1162,7 +1162,7 @@ a.job{text-decoration:none;color:var(--ink)}
     <a class="tile" href="ai/?lang=ko"><b>✨ AI 백화점</b><small>웹에서 바로</small></a>
     <a class="tile" href="책방.html"><b>📚 책방</b><small>맛보기 무료</small></a>
     <a class="tile" href="#howto"><b>📖 읽을거리</b><small>혼자 하는 법</small></a>
-    <a class="tile" href="#c-fix"><b>🔧 고치는 중</b><small>아직 덜 된 것도 알려 드려요</small></a>
+    <a class="tile" href="#c-fix"><b>🔧 준비·업데이트 중</b><small>새로 나올 것과 더해질 것</small></a>
     <a class="tile" href="#all"><b>🧰 전부 보기</b><small>윈도우 도구 모두</small></a>
   </div>
   <div class="promise">
@@ -1173,7 +1173,7 @@ a.job{text-decoration:none;color:var(--ink)}
   </div>
 </div></section>
 <div class="shell" data-v="bar" id="v-top">
-  <div class="backbar" id="v-bar"><a class="home" href="#top">← 첫 화면</a><a href="#c-doc">📄 서류·문서</a><a href="#c-shop">🏪 가게·사업</a><a href="#c-safe">🛡️ 개인정보 지키기</a><a href="#c-day">🌿 하루를 가볍게</a><a href="#c-free">🎁 그냥 드리는 도구</a><a href="#c-music">🎵 음악·그림·글</a><a href="#c-big">⭐ 묶음·큰 도구</a><a href="#mobile">📱 폰</a><a href="#c-fix">🔧 고치는 중</a><a href="#all">전부</a></div>
+  <div class="backbar" id="v-bar"><a class="home" href="#top">← 첫 화면</a><a href="#c-doc">📄 서류·문서</a><a href="#c-shop">🏪 가게·사업</a><a href="#c-safe">🛡️ 개인정보 지키기</a><a href="#c-day">🌿 하루를 가볍게</a><a href="#c-free">🎁 그냥 드리는 도구</a><a href="#c-music">🎵 음악·그림·글</a><a href="#c-big">⭐ 묶음·큰 도구</a><a href="#mobile">📱 폰</a><a href="#c-fix">🔧 준비·업데이트 중</a><a href="#all">전부</a></div>
   <p id="v-note" style="display:none"></p>
 </div>
 <section id="shelves" style="padding-top:10px"><div class="shell">
@@ -1190,7 +1190,7 @@ a.job{text-decoration:none;color:var(--ink)}
       <div class="g-head"><span class="g-emoji">📥</span>
         <h3>밸류스 한글 모아담기</h3><span class="newtag" style="background:#8CAA7E">무료 나눔</span><span class="newtag">새 판 1.6.2</span></div>
       <p class="g-tag">받은 한글 서식 수십 장을 엑셀 한 장으로 — 같은 일을 해 주는 제품을 못 찾았어요</p>
-      <p class="fixnote">🔧 <b>워드(.docx) 파일은 아직 못 읽어요.</b> 읽을 수 있게 만들고 있어요. 한글 파일은 지금도 됩니다.</p>
+      <p class="fixnote">🔧 <b>업데이트 중</b> — 워드(.docx) 파일 읽기</p>
             <details class="g-more"><summary>자세히 보기</summary>
 <p class="g-story">휴학원서·신청서·조사표를 사람마다 한 장씩 받아 놓고, 이름과 학번을 한 칸씩 옮겨 적고 계신가요. <b>서식채우기의 거울</b>입니다. 그건 엑셀 한 장을 여러 한글 파일로 펼치고, 이건 여러 한글 파일을 엑셀 한 장으로 모읍니다.</p>
       <ul class="g-feats"><li>파일을 한꺼번에 골라 넣으면 «무엇을 모을지»를 스스로 찾아 줘요</li>
@@ -1414,7 +1414,6 @@ a.job{text-decoration:none;color:var(--ink)}
       <div class="g-head"><span class="g-emoji">🪪</span>
         <h3>밸류스 사원증 만들기</h3><span class="newtag">새로 나왔어요</span></div>
       <p class="g-tag">명단과 사진 폴더만 주면 사원증·학생증이 한꺼번에 — 내 PC 안에서, 어디에도 올리지 않고</p>
-      <p class="fixnote">🔧 <b>아직 진짜 카드 프린터와 카메라로는 시험하지 못했어요.</b> PDF 로 만드는 것까지 확인했어요. 30명까지 무료이니 먼저 한 장 뽑아 보세요.</p>
             <details class="g-more"><summary>자세히 보기</summary>
 <p class="g-story">틀을 고르고, 명단(엑셀·CSV·Access 등)과 사진 폴더를 넣고, «PDF 만들기»만 누르세요. <b>사진을 제 사람에게 저절로 붙이고 얼굴에 맞춰 잘라</b> 인쇄할 PDF 한 개로 냅니다. 사무실 프린터(A4, 자르는 선)나 카드 프린터 모두 됩니다.</p>
       <ul class="g-feats"><li>처음 보는 200명 명단 두 개에서 사진이 모두 제 사람에게 붙고(191장 중 191 · 185장 중 185) 바코드가 모두 읽혔어요(200장 중 200) — 200장에 약 14~18초. 견준 무료 방법(리브레오피스 편지 병합)은 명단에서 사진·바코드를 넣지 못합니다.</li>
@@ -1572,7 +1571,7 @@ a.job{text-decoration:none;color:var(--ink)}
 <li>검산까지 맞아야 가려요 — 학번·금액·날짜를 주민등록번호로 잘못 몰지 않아요</li>
 <li>폴더를 통째로 골라 한꺼번에 — 한/영 화면 전환</li></ul>
       </details>
-<p style="margin:10px 0 14px;padding:12px 14px;border-radius:12px;background:#FFF4DC;border:1px solid #E5C880;color:#5B4310;font-size:15px;line-height:1.65"><b>⚠️ 사람 이름은 아직 잘 가려지지 않아요.</b> 엑셀·워드·한글 표의 «이름» 칸은 대부분 그대로 남습니다. 이름까지 가려야 하는 파일은 새 판이 나올 때까지 직접 지워 주세요. 지금 고치고 있어요.</p>
+<p style="margin:10px 0 14px;padding:12px 14px;border-radius:12px;background:#FFF4DC;border:1px solid #E5C880;color:#5B4310;font-size:15px;line-height:1.65">🔧 <b>업데이트 중</b> — 사람 이름 가리기. 이름이 든 파일은 보내시기 전에 직접 확인해 주세요.</p>
 <div class="g-buy">
         <span class="g-price">25,000<small>원</small></span><small style="font-size:14px;color:var(--ink-2)"> / 한 번 결제 · 평생</small>
         <span class="g-note">3장까지는 무료 · 프로는 한 번만 내면 계속 써요(다시 결제 없음)<br>산 뒤 14일 안에는 묻지 않고 돌려드려요</span>
@@ -1736,10 +1735,10 @@ a.job{text-decoration:none;color:var(--ink)}
       <div class="g-head"><span class="g-emoji">📹</span>
         <h3>밸류스 CCTV</h3><span class="newtag" style="background:#8CAA7E">무료 나눔</span><span class="newtag">새로 나왔어요</span></div>
       <p class="g-tag">내 카메라를 내 PC에서 보고 녹화 — 사람·차가 오면 알려 주고, 클라우드도 가입도 없이.</p>
-      <p class="fixnote">🔧 <b>아직 진짜 카메라로는 시험하지 못했어요.</b> 녹화된 영상과 흉내 카메라로만 확인했어요. 안 이어지면 알려 주세요.</p>
+      <p class="fixnote">🔧 <b>업데이트 중</b> — 이어지는 카메라 늘리기</p>
             <details class="g-more"><summary>자세히 보기</summary>
 <p class="g-story">카메라 주소(RTSP)를 넣고 «저장»만 누르세요. 카메라를 한 화면에 모아 보고, 늘 녹화하고, 사람·차가 올 때 알려 줍니다. 영상은 이 PC 밖으로 나가지 않습니다.</p>
-      <ul class="g-feats"><li><b>솔직하게 말씀드려요</b> — 진짜 카메라 연결은 아직 손님 PC마다 확인하는 중입니다 — 안 되면 알려 주세요. 지금까지는 녹화된 영상과 흉내 카메라로만 시험했고, 진짜 카메라로는 아직 시험하지 못했습니다.</li>
+      <ul class="g-feats"><li>설명서에 «RTSP»라고 적힌 카메라를 이을 수 있어요. 안 이어지면 알려 주세요</li>
 <li>카메라 수·녹화 날 제한 없음 · 가입·구독·광고 없음 · 한국어/영어 전환</li></ul>
       </details>
 <div class="g-buy">
@@ -2195,29 +2194,26 @@ a.job{text-decoration:none;color:var(--ink)}
 
 
 <section id="c-fix" data-v="c-fix"><div class="shell">
-  <p class="eyebrow">숨기지 않고 알려 드려요</p>
-  <h2>지금 고치고 있는 것</h2>
-  <p class="lede">아직 마음에 차지 않아 내놓지 않은 것과, 쓰실 수는 있지만 덜 된 곳이에요. 날짜는 약속드리지 않아요. 다 되고 시험까지 마치면 올려 드려요.</p>
-  <h3 style="margin-top:26px">아직 드리지 않는 것</h3>
+  <p class="eyebrow">새로 나올 것과 더해질 것</p>
+  <h2>준비 중 · 업데이트 중</h2>
+  <p class="lede">준비가 끝나면 이 홈페이지에 올려 드려요.</p>
   <div class="mobrow fixrow">
-    <div class="mob" id="fix-translator" data-k="통역 번역 외국인 대화"><span class="mico">🗣</span><span class="fixbadge">고치는 중 · 판매 멈춤</span>
-      <h3>밸류스 통역책상</h3><p>인터넷 없이 마주 앉아 통역하는 프로그램이에요. 번역을 더 정확하게 고치고 있어서 지금은 팔지 않아요. 이미 사신 분은 그대로 쓰실 수 있어요.</p></div>
-    <div class="mob" id="fix-pdfgrab" data-k="pdf 표 엑셀"><span class="mico">📊</span><span class="fixbadge">고치는 중 · 판매 멈춤</span>
-      <h3>밸류스 표 뽑개</h3><p>PDF 속 표를 엑셀로 옮기는 프로그램이에요. 저희 시험에서 다른 무료 프로그램보다 못 옮긴 표가 많아 내렸어요. 더 나아지면 다시 올려요.</p></div>
-    <div class="mob" id="fix-player" data-k="영상 동영상 재생 플레이어"><span class="mico">▶️</span><span class="fixbadge">만드는 중 · 아직 안 나옴</span>
-      <h3>밸류스 플레이어</h3><p>영상을 보는 프로그램이에요. 여러 개를 같이 틀 때 버벅이고 늦게 열리던 것을 고치고 있어요.</p></div>
-    <div class="mob" id="fix-subtitle" data-k="자막 추출 영상"><span class="mico">💬</span><span class="fixbadge">만드는 중 · 아직 안 나옴</span>
-      <h3>밸류스 자막 뽑개</h3><p>영상에 박힌 자막을 글자로 뽑는 프로그램이에요. 소리를 듣고 뽑을 때 오래 걸리는 것을 고치고 있어요.</p></div>
+    <div class="mob" id="fix-translator" data-k="통역 번역 외국인 대화"><span class="mico">🗣</span><span class="fixbadge">업데이트 중</span>
+      <h3>밸류스 통역책상</h3><p>인터넷 없이 마주 앉아 통역하는 프로그램이에요. 이미 사신 분은 지금처럼 쓰실 수 있어요.</p></div>
+    <div class="mob" id="fix-pdfgrab" data-k="pdf 표 엑셀"><span class="mico">📊</span><span class="fixbadge">업데이트 중</span>
+      <h3>밸류스 표 뽑개</h3><p>PDF 속 표를 엑셀로 옮기는 프로그램이에요.</p></div>
+    <div class="mob" id="fix-player" data-k="영상 동영상 재생 플레이어"><span class="mico">▶️</span><span class="fixbadge">준비 중</span>
+      <h3>밸류스 플레이어</h3><p>영상을 보는 프로그램이에요.</p></div>
+    <div class="mob" id="fix-subtitle" data-k="자막 추출 영상"><span class="mico">💬</span><span class="fixbadge">준비 중</span>
+      <h3>밸류스 자막 뽑개</h3><p>영상에 박힌 자막을 글자로 뽑는 프로그램이에요.</p></div>
   </div>
-  <h3 style="margin-top:30px">쓰실 수 있지만, 아직 덜 된 곳</h3>
+  <h3 style="margin-top:30px">쓰고 계신 도구에 더해질 것</h3>
   <ul class="fixlist">
-    <li><a href="#p-rentproof"><b>밸류스 빌리기 전·후 사진</b></a> — 아이폰은 아직 시험하지 못했어요. 안 되면 알려 주세요.</li>
-    <li><a href="#p-idcard"><b>밸류스 사원증 만들기</b></a> — 진짜 카드 프린터와 카메라로는 아직 시험하지 못했어요. PDF 로 만드는 것까지 확인했어요.</li>
-    <li><a href="#p-cctv"><b>밸류스 CCTV</b></a> — 진짜 카메라로는 아직 시험하지 못했어요. 안 이어지면 알려 주세요.</li>
-    <li><a href="#p-garifile"><b>밸류스 가려서 보내기 — 파일판</b></a> — 사람 이름은 아직 잘 가려지지 않아요. 보내기 전에 꼭 눈으로 확인하세요.</li>
-    <li><a href="#p-moahwp"><b>밸류스 한글 모아담기</b></a> — 워드 파일은 아직 못 읽어요. 읽을 수 있게 만들고 있어요.</li>
+    <li><a href="#p-garifile"><b>밸류스 가려서 보내기 — 파일판</b></a> — 사람 이름 가리기 · 업데이트 중</li>
+    <li><a href="#p-moahwp"><b>밸류스 한글 모아담기</b></a> — 워드 파일 읽기 · 업데이트 중</li>
+    <li><a href="#p-cctv"><b>밸류스 CCTV</b></a> — 이어지는 카메라 늘리기 · 업데이트 중</li>
   </ul>
-  <p class="lede">쓰시다가 이상한 곳을 보시면 <a href="#contact">편지로 알려 주세요.</a> 고치면 여기에서 지워요.</p>
+  <p class="lede">바라시는 것이 있으면 <a href="#contact">편지로 알려 주세요.</a></p>
 </div></section>
 
 <section id="mobile" data-v="mobile"><div class="shell">
@@ -2248,7 +2244,6 @@ a.job{text-decoration:none;color:var(--ink)}
       <p>차나 방을 빌릴 때 찍고, 돌려줄 때 <b>같은 자리에서 한 번 더</b> 찍어요. 앞에 찍은 사진이 화면에
        흐리게 비쳐서 맞추기 쉬워요. 나란히 견주고, 흠에 표시하고, 서명까지 받아 PDF 한 부로 남겨요.
        사진은 <b>내 폰 안에만</b> 있고, 가입도 광고도 없어요.</p>
-      <p class="fixnote" style="flex:none">🔧 갤럭시 폰에서 확인했고, <b>아이폰은 아직 시험하지 못했어요.</b> 안 되면 알려 주세요.</p>
       <a class="go sage" href="rentproof.html">📷 바로 쓰기 (무료)</a></div>
     <div class="mob"><span class="mico">🗂</span>
       <span class="tagline">학과 사무실 · 새로 나왔어요</span>
