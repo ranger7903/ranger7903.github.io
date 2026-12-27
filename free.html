@@ -55,6 +55,7 @@ h1{font-family:"Gowun Batang",serif;font-size:26px;margin:34px 0 6px;text-align:
      손님이 경고를 «만나고 나서» 놀라지 않도록, 내려받기 전에 먼저 보여 준다.
      ★ 이 조각은 «스스로 꾸민다». 페이지마다 있는 모양표(css)에 기대지 않는다.
         free.html 에는 table.steps 가 없어서 번호가 흩어져 보였다. -->
+<div class="card" id="picked" style="display:none;border:2px solid var(--terra);margin:0 0 18px"></div>
 <div class="card" style="border:1px solid #C9D6E8;background:#F7FAFF;border-radius:14px;padding:22px 24px;margin:0 0 18px">
 <p style="margin:0 0 12px;font-size:17px;font-weight:700;color:#3B63A0;line-height:1.5">🔵 설치할 때 파란 창이 뜨면 — 고장이 아니에요</p>
 
@@ -93,7 +94,7 @@ h1{font-family:"Gowun Batang",serif;font-size:26px;margin:34px 0 6px;text-align:
 
 <p style="margin:14px 0 0;font-size:13px;line-height:1.7;color:#9A8F7F">
 ※ 백신 프로그램이 검사하느라 설치가 조금 느릴 수 있어요. 그대로 두시면 됩니다.<br>
-※ 밸류스 프로그램은 인터넷으로 자료를 보내지 않습니다. 당신의 파일은 당신 컴퓨터 안에만 있어요.
+※ 당신의 파일을 저희 쪽으로 보내지 않습니다. (쇼츠공장만 AI 목소리를 만들 때 읽을 글이 인터넷으로 나갑니다.)
 </p>
 </div>
 
@@ -153,20 +154,20 @@ h1{font-family:"Gowun Batang",serif;font-size:26px;margin:34px 0 6px;text-align:
 /* 무료 도구 내려받기 — 정품 키가 필요 없습니다.
    조각을 하나씩 받아 합치고, 합친 것이 원본과 같은지(지문) 확인한 뒤에만 저장합니다. */
 var 무료들 = [
-  {slug:"crayon", 이름:"🖍 캡처 색연필",  설명:"찍고 · 가리고 · 그리고 — 설명은 그림 한 장이면 됩니다"},
-  {slug:"pdfkit", 이름:"🧵 PDF 반짇고리", 설명:"PDF에 필요한 여섯 가지 손질, 여기 다 있습니다"},
-  {slug:"keeper", 이름:"🧺 폴더지킴이",   설명:"어질러진 폴더를 규칙대로 알아서 정리합니다"},
-  {slug:"shorts", 이름:"🎬 쇼츠공장",     설명:"글 몇 줄이면 30초 세로 영상 — 한국어판·영어판 목소리와 자막까지"},
-  {slug:"transcribe", 이름:"📝 회의록(번역)", 설명:"영상·녹음을 넣으면 번역 자막과 회의록이 나옵니다 — 내 PC 안에서, 어디에도 올리지 않고"},
-  {slug:"compare", 이름:"🔍 명단대조기", 설명:"명단 두 개를 맞대어 빠진 사람·새로 온 사람·바뀐 정보를 엑셀 한 파일로"},
-  {slug:"proofbox", 이름:"🗃 작업 증거 상자", 설명:"노래를 만드는 동안 날짜 도장이 찍힌 기록을 저절로 쌓아요"},
-  {slug:"cctv", 이름:"📹 CCTV", 설명:"내 카메라를 내 PC에서 보고 녹화 — 사람·차가 오면 알림. 진짜 카메라 연결은 아직 손님 PC마다 확인하는 중입니다 — 안 되면 알려 주세요."},
-  {slug:"doccompare", 이름:"📑 문서 견주기", 설명:"같은 문서 두 판에서 바뀐 곳만 찾아 드립니다"},
-  {slug:"docbundle", 이름:"📚 서류 묶음", 설명:"서류 여러 개를 법원에 낼 PDF 한 권으로"},
-  {slug:"moahwp", 이름:"📥 한글 모아담기", 설명:"같은 서식으로 쓴 한글 파일(.hwp·.hwpx) 여러 장을 엑셀 한 장으로 — 장수 제한 없음"},
-  {slug:"stampcut", 이름:"🔴 도장 오리개", 설명:"스캔·폰 사진에서 빨간 도장이나 서명만 투명하게 오려 PDF에 찍어요"},
-  {slug:"idcard", 이름:"🪪 사원증 만들기", 설명:"명단과 사진 폴더만 주면 사원증·학생증을 한꺼번에 — 한 번에 30명까지 무료(31명부터 프로)"},
-  {slug:"imposer", 이름:"📖 쪽 앉히기", 설명:"소책자·여러 쪽·명함 채우기를 재단선까지 — 처음엔 8쪽만 시험으로 찍어 보세요. 뒷면이 거꾸로면 «뒷면 거꾸로(긴 변 넘김)»에 표시"}
+  {slug:"crayon", 이름:"🖍 밸류스 캡처 색연필",  설명:"찍고 · 가리고 · 그리고 — 설명은 그림 한 장이면 됩니다"},
+  {slug:"pdfkit", 이름:"🧵 밸류스 PDF 반짇고리", 설명:"PDF에 필요한 여섯 가지 손질, 여기 다 있습니다"},
+  {slug:"keeper", 이름:"🧺 밸류스 폴더지킴이",   설명:"어질러진 폴더를 규칙대로 알아서 정리합니다"},
+  {slug:"shorts", 이름:"🎬 밸류스 쇼츠공장",     설명:"글 몇 줄이면 30초 세로 영상 — 한국어판·영어판 목소리와 자막까지"},
+  {slug:"transcribe", 이름:"📝 밸류스 회의록(번역)", 설명:"영상·녹음을 넣으면 번역 자막과 회의록이 나옵니다 — 내 PC 안에서, 어디에도 올리지 않고"},
+  {slug:"compare", 이름:"🔍 밸류스 명단대조기", 설명:"명단 두 개를 맞대어 빠진 사람·새로 온 사람·바뀐 정보를 엑셀 한 파일로"},
+  {slug:"proofbox", 이름:"🗃 밸류스 작업 증거 상자", 설명:"노래를 만드는 동안 날짜 도장이 찍힌 기록을 저절로 쌓아요"},
+  {slug:"cctv", 이름:"📹 밸류스 CCTV", 설명:"내 카메라를 내 PC에서 보고 녹화 — 사람·차가 오면 알림. 진짜 카메라 연결은 아직 손님 PC마다 확인하는 중입니다 — 안 되면 알려 주세요."},
+  {slug:"doccompare", 이름:"📑 밸류스 문서 견주기", 설명:"같은 문서 두 판에서 바뀐 곳만 찾아 드립니다"},
+  {slug:"docbundle", 이름:"📚 밸류스 서류 묶음", 설명:"서류 여러 개를 법원에 낼 PDF 한 권으로"},
+  {slug:"moahwp", 이름:"📥 밸류스 한글 모아담기", 설명:"같은 서식으로 쓴 한글 파일(.hwp·.hwpx) 여러 장을 엑셀 한 장으로 — 장수 제한 없음"},
+  {slug:"stampcut", 이름:"🔴 밸류스 도장 오리개", 설명:"스캔·폰 사진에서 빨간 도장이나 서명만 투명하게 오려 PDF에 찍어요"},
+  {slug:"idcard", 이름:"🪪 밸류스 사원증 만들기", 설명:"명단과 사진 폴더만 주면 사원증·학생증을 한꺼번에 — 한 번에 30명까지 무료(31명부터 프로)"},
+  {slug:"imposer", 이름:"📖 밸류스 쪽 앉히기", 설명:"소책자·여러 쪽·명함 채우기를 재단선까지 — 처음엔 8쪽만 시험으로 찍어 보세요. 뒷면이 거꾸로면 «뒷면 거꾸로(긴 변 넘김)»에 표시"}
 ];
 var 곧바로 = [
   {파일:"nametag_free.exe", 저장이름:"밸류스 이름표 붙이기.exe",
@@ -218,6 +219,19 @@ function 받기(slug, btn, bar){
   });
 }
 
+
+/* [2026-12-27] 가게 칸에서 «무료로 받기»를 누르고 오면(#제품) 그 제품을 맨 위에 꺼내 놓는다 */
+function 고른것(){
+  var k = decodeURIComponent((location.hash||'').slice(1)); if(!k) return;
+  var row = document.getElementById(k); if(!row || !row.classList.contains('prod')) return;
+  var box = document.getElementById('picked'); if(!box) return;
+  var 앞 = box.querySelector('.prod'); if(앞 && 앞!==row) document.getElementById('prods').appendChild(앞);
+  box.innerHTML = '<b style="font-size:18px">'+'고르신 것은 여기 있어요'+'</b>';
+  box.appendChild(row);
+  var p = document.createElement('p'); p.style.cssText='margin:10px 0 0;font-size:13.5px'; p.textContent = '다른 무료 도구는 아래에 있어요. 받기 전에 바로 밑의 파란 칸을 한 번 읽어 주세요.'; box.appendChild(p);
+  box.style.display='block'; window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', 고른것);
 function 그리기(){
   var box = document.getElementById('prods');
   box.innerHTML = '';
@@ -229,9 +243,9 @@ function 그리기(){
     a.href = x.파일; a.setAttribute('download', x.저장이름); a.textContent='🎁 바로 받기';
     row.appendChild(nm); row.appendChild(a); box.appendChild(row);
   });
-  무료들.forEach(function(x){
+  무료들.forEach(function(x){ /*칸*/
     var f = MANIFEST ? MANIFEST.files[x.slug] : null;
-    var row = document.createElement('div'); row.className='prod';
+    var row = document.createElement('div'); row.className='prod'; row.id = x.slug;
     var nm = document.createElement('span'); nm.className='nm';
     nm.innerHTML = '<b>'+x.이름+'</b><em>'+x.설명 +
       (f ? '<br>'+f.version+' · '+보임(f.totalSize) : '') + '</em>';
@@ -255,7 +269,7 @@ function 그리기(){
 
 fetch('tools.manifest.json', {cache:'no-store'})
   .then(function(r){ return r.json(); })
-  .then(function(m){ MANIFEST = m; 그리기(); })
+  .then(function(m){ MANIFEST = m; 그리기(); 고른것(); })
   .catch(function(){ 그리기(); 탈('목록을 불러오지 못했어요. 새로고침을 한 번 해 주세요.'); });
 </script>
 <script src="세기.js" defer></script>

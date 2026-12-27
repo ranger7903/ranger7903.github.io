@@ -80,10 +80,13 @@
       말('<b>아직 후기가 없습니다.</b> 그래서 이렇게 해 두었습니다.',
          '<b>Nobody has written one yet.</b> So here is what we do instead.') +
       '<ul>' +
-      말('<li>사기 전에 <a href="free.html">공짜 도구</a>로 저희 솜씨를 먼저 보실 수 있습니다.</li>',
-         '<li>Before you buy, try one of our <a href="free.html">free tools</a> and see the work for yourself.</li>') +
-      말('<li>사신 뒤 <b>7일 안</b>에, 정품 키를 아직 넣지 않으셨다면 <b>그냥 물러 드립니다.</b></li>',
-         '<li><b>Within 7 days</b> of buying, if you have not yet entered the licence key, <b>we refund it, no questions.</b></li>') +
+      말('<li>사기 전에 <a href="free.html">무료 도구</a>로 저희 솜씨를 먼저 보실 수 있습니다.</li>',
+         '<li>Before you buy, try one of our <a href="free-en.html">free tools</a> and see the work for yourself.</li>') +
+      ((제품 === 'bisu' || 제품 === 'office')
+        ? 말('<li>처음 결제하고 <b>7일 안</b>에, 아직 본격적으로 쓰지 않으셨다면 <b>전액 돌려드립니다.</b></li>',
+             '<li><b>Within 7 days</b> of the first charge, if you have not really started using it, <b>we refund it in full.</b></li>')
+        : 말('<li>처음 결제하고 <b>14일 안</b>에는 정품 키를 넣으셨어도 <b>묻지 않고 전액 돌려드립니다.</b></li>',
+             '<li><b>Within 14 days</b> of the first charge, even if you have entered the licence key, <b>we refund it in full, no questions.</b></li>')) +
       말('<li>설치가 안 되거나 설명과 다르면 <b>기간과 상관없이</b> 돌려드립니다.</li>',
          '<li>If it will not install, or it is not what the page said, we refund it <b>however long it has been.</b></li>') +
       '</ul>' +

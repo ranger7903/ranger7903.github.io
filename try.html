@@ -68,12 +68,12 @@ var T = {
  en:{h1:"Try before you buy", sub:"Download the full program. It works with full quality right away; a few saves are free. If you like it, subscribe and paste the key. Cancel anytime, no account.",
    n1:"<b>It takes a moment.</b> The file comes in several pieces, is joined, and is checked against the original before it is saved. Please keep this page open until it says Done.",
    n2:"<b>Windows may warn you once.</b> We have not bought a Microsoft signature yet. When downloading: Chrome menu then Keep. When opening: More info then Run anyway.",
-   back:"Back to the shop", get:"Download free trial", busy:"Downloading...", check:"Checking...", done:"Done", again:"Try again", soon:"Coming soon", buy:"Subscribe", lang:"한국어",
+   back:"Back to the shop", get:"Download free trial", free:"Download free", busy:"Downloading...", check:"Checking...", done:"Done", again:"Try again", soon:"Coming soon", buy:"Subscribe", lang:"한국어",
    fail:"The download stopped. Check your internet and press Try again. If it keeps failing, email ranger7903@nate.com and we will send it."},
  ko:{h1:"사기 전에 먼저 써 보세요", sub:"프로그램 전체를 받습니다. 품질은 처음부터 그대로이고, 몇 번은 무료로 저장해 볼 수 있습니다. 마음에 드시면 구독하고 정품 키를 넣으시면 됩니다. 언제든 그만두실 수 있고, 회원가입은 없습니다.",
    n1:"<b>받는 데 조금 걸립니다.</b> 파일을 여러 조각으로 받아 하나로 합치고, 원본과 같은지 확인한 다음 저장합니다. 「받았어요」가 뜰 때까지 이 창을 닫지 말아 주세요.",
    n2:"<b>윈도우가 한 번 막을 수 있습니다. 고장이 아닙니다.</b> 받을 때는 크롬 아래쪽 메뉴에서 「계속」, 열 때는 파란 창에서 「추가 정보」 다음 「실행」을 누르세요.",
-   back:"가게로 돌아가기", get:"무료로 써 보기", busy:"받는 중...", check:"확인하는 중...", done:"받았어요", again:"다시 받기", soon:"준비 중", buy:"구독하기", lang:"English",
+   back:"가게로 돌아가기", get:"무료로 써 보기", free:"무료로 받기", busy:"받는 중...", check:"확인하는 중...", done:"받았어요", again:"다시 받기", soon:"준비 중", buy:"구독하기", lang:"English",
    fail:"받다가 끊겼어요. 인터넷을 확인하고 「다시 받기」를 눌러 주세요. 계속 안 되면 ranger7903@nate.com 으로 알려 주시면 메일로 보내 드립니다."}
 };
 var L = KO ? T.ko : T.en;
@@ -87,6 +87,7 @@ var 무료들 = [
  {slug:"songfactory", en:["Song Factory","Makes songs with singing on your own computer. No download limit, nothing sent out. 30-second songs free; a key opens up to 4 minutes.","$19.90 a year"],
    ko:["노래 공장","내 컴퓨터에서 가사가 있는 노래를 만듭니다. 내려받기 수 제한 없음, 밖으로 보내지 않음. 30초 노래는 무료, 정품 키를 넣으면 4분까지.","1년 29,000원"], buy:"en.html#p-songfactory", kobuy:"./#p-songfactory"}
 ];
+var 무료다 = {stampcut:1, proofbox:1};
 var MANIFEST = null;
 function 보임(n){ return (n/1048576).toFixed(1)+"MB"; }
 function hex(buf){ return Array.prototype.map.call(new Uint8Array(buf), function(b){ return ('0'+b.toString(16)).slice(-2); }).join(''); }
@@ -142,10 +143,10 @@ function 그리기(){
     var bar = document.createElement('span'); bar.className='bar'; bar.appendChild(document.createElement('i'));
     var btn = document.createElement('button'); btn.className='get';
     var ok = !!(f && f.parts && f.parts.length);
-    btn.textContent = ok ? L.get : L.soon; if(!ok) btn.disabled = true;
+    btn.textContent = ok ? (무료다[x.slug] ? L.free : L.get) : L.soon; if(!ok) btn.disabled = true;
     (function(slug,b,bb){ b.onclick=function(){ 받기(slug,b,bb); }; })(x.slug, btn, bar);
     var buy = document.createElement('a'); buy.className='get buy'; buy.href = KO ? x.kobuy : x.buy; buy.textContent = L.buy;
-    row.appendChild(btn); row.appendChild(buy); row.appendChild(bar); box.appendChild(row);
+    row.appendChild(btn); if(!무료다[x.slug]) row.appendChild(buy); row.appendChild(bar); box.appendChild(row);
   });
 }
 document.documentElement.lang = KO ? 'ko' : 'en';
