@@ -128,6 +128,12 @@ html.js [data-v]:not(.on):not(.h0){display:none !important}
 <script>document.documentElement.classList.add('js');</script>
 
 <style>@media(max-width:350px){.hero .shell>*{min-width:0;max-width:100%}.promise span{white-space:normal!important}}</style>
+<style>.fixnote{margin:8px 0 12px;padding:10px 13px;border-radius:12px;background:#FFF4DC;border:1px solid #E5C880;color:#5B4310;font-size:14px;line-height:1.6}
+.fixrow.fixrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px;margin:18px 0}
+.fixrow .mob,.fixrow .tool{border-style:dashed}
+.fixbadge{display:inline-block;align-self:flex-start;background:#FFF4DC;border:1px solid #E5C880;color:#5B4310;border-radius:20px;font-size:12.5px;font-weight:700;padding:3px 11px}
+.fixlist{background:var(--card,#fff);border:1px solid var(--line);border-radius:16px;padding:8px 20px;margin:14px 0;list-style:none}
+.fixlist li{padding:12px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.65}.fixlist li:first-child{border-top:0}#c-fix a{color:var(--terra)}</style>
 </head>
 <body>
 <nav><div class="shell">
@@ -184,15 +190,36 @@ html.js [data-v]:not(.on):not(.h0){display:none !important}
 <a class="tile" href="ai/en.html"><b>✨ AI Store</b><small>Right in your browser</small></a>
 <a class="tile" href="#books"><b>📚 Books</b><small>Free samples</small></a>
 <a class="tile" href="#guides"><b>📖 Guides</b><small>Do it by hand</small></a>
+<a class="tile" href="#c-fix"><b>🔧 Being fixed</b><small>What is not finished yet</small></a>
 <a class="tile" href="#all"><b>🧰 All Windows tools</b><small>The whole shelf</small></a>
 </div>
 </div>
-<div class="shell" data-v="bar"><div class="backbar" id="v-bar"><a class="home" href="#top">← Front page</a><a href="#c-doc">📄 Documents &amp; paperwork</a><a href="#c-shop">🏪 Shop &amp; business</a><a href="#c-day">🌿 A lighter day</a><a href="#c-free">🎁 Free, no strings</a><a href="#c-music">🎵 Music, art &amp; writing</a><a href="#c-big">⭐ The bigger tools</a><a href="#apps">📱 Phone apps</a><a href="#all">All</a></div><p id="v-note" style="display:none"></p></div>
+<div class="shell" data-v="bar"><div class="backbar" id="v-bar"><a class="home" href="#top">← Front page</a><a href="#c-doc">📄 Documents &amp; paperwork</a><a href="#c-shop">🏪 Shop &amp; business</a><a href="#c-day">🌿 A lighter day</a><a href="#c-free">🎁 Free, no strings</a><a href="#c-music">🎵 Music, art &amp; writing</a><a href="#c-big">⭐ The bigger tools</a><a href="#apps">📱 Phone apps</a><a href="#c-fix">🔧 Being fixed</a><a href="#all">All</a></div><p id="v-note" style="display:none"></p></div>
+<div class="shell" data-v="c-fix" id="c-fix"><div class="catwrap">
+<h2>🔧 What we are still fixing</h2>
+<p class="lede">Some tools are not good enough to release yet, and some work but have gaps. We would rather tell you. We don't promise dates; things go up once they are finished and tested.</p>
+<h3 class="cat"><span>Not available yet</span></h3>
+<div class="fixrow">
+<div class="tool" id="fix-translator" data-k="translate interpreter"><span class="em">🗣</span><span class="fixbadge">Being fixed · off sale</span><h3>VALUES Interpreter Desk</h3><p>Face-to-face interpreting without the internet. We are making the translation more accurate, so it is off sale. If you already bought it, yours keeps working.</p></div>
+<div class="tool" id="fix-pdfgrab" data-k="pdf table excel"><span class="em">📊</span><span class="fixbadge">Being fixed · off sale</span><h3>VALUES Table Grabber</h3><p>Moves tables from PDFs into Excel. In our tests other free programs got more tables right, so we took it down. It comes back when it is better.</p></div>
+<div class="tool" id="fix-player" data-k="video player"><span class="em">▶️</span><span class="fixbadge">In the making · not released</span><h3>VALUES Player</h3><p>A video player. We are fixing stutter and slow opening when several videos play at once.</p></div>
+<div class="tool" id="fix-subtitle" data-k="subtitles extract"><span class="em">💬</span><span class="fixbadge">In the making · not released</span><h3>VALUES Subtitle Extractor</h3><p>Reads subtitles burned into a video and turns them into text. Working from the sound still takes too long, and we are fixing that.</p></div>
+</div>
+<h3 class="cat"><span>Works, with gaps</span></h3>
+<ul class="fixlist">
+<li><a href="#p-rentproof"><b>VALUES Rent Proof</b></a> — a light button for dark places is on the way. Not yet tested on iPhone.</li>
+<li><a href="#p-idcard"><b>VALUES ID Card Maker</b></a> — not yet tested with a real card printer or webcam. Checked up to the finished PDF.</li>
+<li><a href="#p-cctv"><b>VALUES CCTV</b></a> — not yet tested with a real camera. If yours will not connect, tell us.</li>
+<li><b>Form Filler, Data Merger, Quick Typer, Booking Notebook, Desk Garden, Heart Drawer</b> — a free trial before you buy is on the way.</li>
+</ul>
+<p class="lede">Found something odd? <a href="mailto:ranger7903@nate.com">Tell us.</a> When it is fixed, it leaves this list.</p>
+</div></div>
 <div class="shell" id="apps" data-v="apps">
 <h2>📱 Phone apps — install-free web apps</h2>
 <p class="lede">Open the link on your phone and tap “Add to Home Screen”. They work offline and keep everything on your phone.</p>
 <div class="grid">
 <div class="tool" id="p-rentproof" data-k="rental car deposit damage apartment move in move out before after photos bike equipment"><span class="em">📷</span><h3>VALUES Rent Proof</h3><p><b>Before-and-after photos of a rental car, room, bike or tool, taken from the same spots.</b> Your first photo shows faintly on the screen so the second one lines up. Compare them side by side, mark damage, sign, and save a PDF. Photos stay on your phone. No sign-up, no ads.</p>
+<p class="fixnote">🔧 <b>A light button for dark places is on the way.</b> Checked on a Galaxy phone; not yet tested on iPhone.</p>
 <span class="price">Free</span>
 <a class="go" href="rentproof.html">Take photos</a></div>
 <div class="tool"><span class="em">🔤</span><h3>Hangul Steps</h3><p>Korean from zero, in English. Read Hangul in an afternoon — you start by reading words you already know (바나나, 버스, 커피) — then everyday Korean with sound: cafés, taxis, shopping, restaurants, asking for help, K-drama words, both Korean number systems (prices, counting, time) and real signs. Review brings words back just before you forget them. No account, no ads.</p>
@@ -248,9 +275,11 @@ html.js [data-v]:not(.on):not(.h0){display:none !important}
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('scanlike','y')">Buy yearly</a>
 <a class="go sage" href="try.html#scanlike">Try it free first</a></div>
 <div class="tool"><span class="em">🗂️</span><h3>VALUES Data Merger</h3><p>Point it at a folder and every table inside — Excel, CSV, Word, PDF, Hangul — is merged into one tidy spreadsheet. Column names are matched automatically.</p>
+<p class="fixnote">🔧 <b>A free trial is on the way.</b> Until then you still have 14 days for a full refund, no questions.</p>
 <span class="price">$19.90 / year <small>about $1.66 a month · ₩29,000 · full refund within 14 days, no questions · cancel anytime</small></span>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('merger','y')">Buy yearly</a></div>
 <div class="tool" id="p-formfill"><span class="em">📄</span><h3>VALUES Form Filler</h3><p>One list + one template = a filled document for every person. 120 certificates in one click, with {{name}}-style blanks in Word, Excel or Hangul.</p>
+<p class="fixnote">🔧 <b>A free trial is on the way.</b> Until then you still have 14 days for a full refund, no questions.</p>
 <span class="price">$19.90 / year <small>about $1.66 a month · ₩29,000 · full refund within 14 days, no questions · cancel anytime</small></span>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('formfiller','y')">Buy yearly</a></div>
 <div class="tool" id="p-compare"><span class="em">🔍</span><h3>VALUES List Compare</h3><p>Feed it two lists and it reports who's missing, who's new, and whose details changed — as one clear Excel file. Ignores spacing, case and format noise.</p>
@@ -260,6 +289,7 @@ html.js [data-v]:not(.on):not(.h0){display:none !important}
 <span class="price" style="color:#7E9B77">Free</span>
 <a class="go sage" href="free-en.html#transcribe">Download free</a></div>
 <div class="tool" id="p-cctv" data-k="camera security ip rtsp nvr"><span class="em">📹</span><h3>VALUES CCTV</h3><p><b>Watch and record your own cameras on your PC — with people &amp; vehicle alerts, no cloud, no sign-up.</b></p>
+<p class="fixnote">🔧 <b>Not yet tested with a real camera.</b> So far only with recorded footage and simulated cameras. If yours will not connect, tell us.</p>
 <details class="more"><summary>More details</summary><p>Add an RTSP camera address and press Save. VALUES CCTV shows all your cameras on one screen, records around the clock, and alerts you when a person or vehicle appears. Video never leaves your PC. No camera limit, no recording limit, no subscription. <b>Real camera connections are still being checked PC by PC — if yours does not connect, please tell us.</b> So far it has been tested with recorded footage and simulated cameras only, not yet with real cameras.</p></details>
 <span class="price" style="color:#7E9B77">Free</span>
 <a class="go sage" href="free-en.html#cctv">Download free</a></div>
@@ -272,6 +302,7 @@ html.js [data-v]:not(.on):not(.h0){display:none !important}
 <span class="price" style="color:#7E9B77">Free</span>
 <a class="go sage" href="free-en.html#docbundle">Download free</a></div>
 <div class="tool" id="p-idcard" data-k="badge student employee membership card photo"><span class="em">🪪</span><h3>VALUES ID Card Maker</h3><p><b>A list and a folder of photos become everyone's ID cards in one print-ready PDF. Free for up to 30 people at a time. Offline.</b></p>
+<p class="fixnote">🔧 <b>Not yet tested with a real card printer or webcam.</b> We have checked it up to the finished PDF. Up to 30 people is free, so print one card first.</p>
 <details class="more"><summary>More details</summary><p>Employee, student and visitor cards from an Excel, CSV or Access list. Photos are matched to the right person and cropped to the face; barcodes and QR codes are read back to make sure they scan. A4/Letter sheets with crop marks or one card per page. It does not write chips or magnetic stripes. On two never-seen lists of 200 people, every photo went to the right person (191 of 191 and 185 of 185) and every barcode scanned (200 of 200) — about 14–18 seconds for 200 cards. LibreOffice mail merge, the free way we compared with, cannot place photos or barcodes from a list.</p><p>The free version has every feature. More than 30 people at a time needs Pro; after the year you keep the versions released during it. <a href="idcard.html">Full page</a></p></details>
 <span class="price">$27<small> / year</small></span>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('idcard','y')">Get Pro</a> <a class="go line" href="free-en.html#idcard">Download free</a></div>
@@ -292,10 +323,12 @@ html.js [data-v]:not(.on):not(.h0){display:none !important}
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('counter','y')">Buy yearly</a>
 <a class="go sage" href="try.html#register">Try it free first</a></div>
 <div class="tool"><span class="em">📅</span><h3>VALUES Booking Notebook</h3><p>Take bookings and get warned the moment two overlap.</p>
+<p class="fixnote">🔧 <b>A free trial is on the way.</b> Until then you still have 14 days for a full refund, no questions.</p>
 <details class="more"><summary>More details</summary><p>Split chairs, rooms or staff so several people can be booked at once; find free times instantly; repeat a weekly class in one go; and prepare tomorrow's reminder texts in a single copy. Customer cards show visits, no-shows and who hasn't been in for a while. Everything stays on your computer — you send the texts yourself.</p></details>
 <span class="price">$19.90 / year <small>about $1.66 a month · ₩29,000 · full refund within 14 days, no questions · cancel anytime</small></span>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('booking','y')">Buy yearly</a></div>
 <div class="tool"><span class="em">🖋️</span><h3>VALUES Quick Typer</h3><p>Type a short abbreviation, get your whole sentence — greetings, addresses, sign-offs. Works in any app, with date and cursor variables.</p>
+<p class="fixnote">🔧 <b>A free trial is on the way.</b> Until then you still have 14 days for a full refund, no questions.</p>
 <span class="price">$14.90 / year <small>about $1.24 a month · ₩19,000 · full refund within 14 days, no questions · cancel anytime</small></span>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('quick','y')">Buy yearly</a></div>
 </div>
@@ -304,9 +337,11 @@ html.js [data-v]:not(.on):not(.h0){display:none !important}
 <h3 class="cat"><span>🌿 A lighter day</span><small>Small things between the work</small></h3>
 <div class="grid">
 <div class="tool"><span class="em">🌻</span><h3>VALUES Desk Garden</h3><p>A focus timer that never punishes. Work with the timer on and your garden grows — one flower per 25 minutes, plus an automatic work diary.</p>
+<p class="fixnote">🔧 <b>A free trial is on the way.</b> Until then you still have 14 days for a full refund, no questions.</p>
 <span class="price">$14.90 / year <small>about $1.24 a month · ₩19,000 · full refund within 14 days, no questions · cancel anytime</small></span>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('garden','y')">Buy yearly</a></div>
 <div class="tool"><span class="em">✒️</span><h3>VALUES Heart Drawer (PC)</h3><p>The desktop twin of Mind Drawer — one sentence a day, typed slowly, kept forever. One license opens both PC and phone. (For now the PC version types the Korean sentences; the English set is in the phone version.)</p>
+<p class="fixnote">🔧 <b>A free trial is on the way.</b> Until then you still have 14 days for a full refund, no questions.</p>
 <span class="price">$14.90 / year <small>about $1.24 a month · ₩19,000 · full refund within 14 days, no questions · cancel anytime</small></span>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('handwrite','y')">Buy yearly</a></div>
 </div>
