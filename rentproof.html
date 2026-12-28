@@ -217,4 +217,5 @@ async function restore(f){let d,ps;toast(t('making',{n:0}),60000);try{d=JSON.par
 (async()=>{try{db=await open()}catch(e){app.innerHTML='<p>'+esc(e&&e.message)+'</p>';return}await home();if('serviceWorker'in navigator&&isSecureContext)navigator.serviceWorker.register('rentproof_sw.js',{scope:'/rentproof'}).catch(()=>{})})();
 </script>
 <script src="세기.js" defer></script>
+<script src="ioshome.js" defer></script>
 </body></html>
