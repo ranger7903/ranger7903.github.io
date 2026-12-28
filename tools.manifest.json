@@ -2198,72 +2198,11 @@
    ]
   },
   "player": {
-   "saveAs": "밸류스 플레이어 설치 (1.6.0).exe",
-   "version": "2026-12-28 v1.6.0",
-   "totalSize": 41421422,
-   "sha256": "275fc9071f8b5f069241fb70f95dfb1c234ee2983905e39ea4340d53f559f78c",
-   "parts": [
-    {
-     "name": "dist/player_160.part000",
-     "size": 3600000,
-     "sha256": "8d85193673db49a436eb1df7a6c9a4142babf590c80e9a497ffe2588b366ff49"
-    },
-    {
-     "name": "dist/player_160.part001",
-     "size": 3600000,
-     "sha256": "2bd0c1a5ac2c8054296ee66a823c925a66389493d37c576ae8fc88569c825c68"
-    },
-    {
-     "name": "dist/player_160.part002",
-     "size": 3600000,
-     "sha256": "d91f7ad93bc98a0d11b625afe5a17009eebaa3082eb2ea421505304cd618b3a6"
-    },
-    {
-     "name": "dist/player_160.part003",
-     "size": 3600000,
-     "sha256": "39f6530b13f746cfec88e2b960bd05e7c0324f9c4ce699a21d93b3c0075109cb"
-    },
-    {
-     "name": "dist/player_160.part004",
-     "size": 3600000,
-     "sha256": "7e895fe236d55b263bfc557955871836ef9aca0eaa0d9547d59792bc944efdfb"
-    },
-    {
-     "name": "dist/player_160.part005",
-     "size": 3600000,
-     "sha256": "0d9563aa7568e5ec2463f899b28e94c6ba38d55f05c11c68e7dfd5280587caa2"
-    },
-    {
-     "name": "dist/player_160.part006",
-     "size": 3600000,
-     "sha256": "01385a8cc0dad66cf97c790df750e9c693257a07143c8e4d90eb969775d29d66"
-    },
-    {
-     "name": "dist/player_160.part007",
-     "size": 3600000,
-     "sha256": "87afc80f10fd7cbab1e6e5a815a67a52855e7b21899cadc4bbde12926e0d1558"
-    },
-    {
-     "name": "dist/player_160.part008",
-     "size": 3600000,
-     "sha256": "90aef22feed0671f46f6fa119a039fb3281349587e48f2c6f675514c8d402575"
-    },
-    {
-     "name": "dist/player_160.part009",
-     "size": 3600000,
-     "sha256": "e235882273bbd1bf88428c5b79e18345fc4281c134598415659b62645dcdca7e"
-    },
-    {
-     "name": "dist/player_160.part010",
-     "size": 3600000,
-     "sha256": "d56b3d2363b2c76a5332858c4691c22803d9c7b7f90b4815d40f227ebeedde09"
-    },
-    {
-     "name": "dist/player_160.part011",
-     "size": 1821422,
-     "sha256": "921c10ed816a5ba5eda302e24757edbb76fe58e298ba3fa95df077a3eac0659e"
-    }
-   ]
+   "saveAs": "밸류스 플레이어 설치 (1.6.1).exe",
+   "version": "2026-12-28 v1.6.1",
+   "totalSize": 41423113,
+   "sha256": "d355e71bfabe879e2447b53aca04f080951d3ed0f4c6a4510138aa25011a6903",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Player-Setup-1.6.1.exe"
   },
   "subtitle": {
    "saveAs": "밸류스 자막 뽑개 설치 (1.3.1).exe",
