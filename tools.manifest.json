@@ -2211,6 +2211,13 @@
    "sha256": "5c806d68c2514d41aff706e5f65ba306eed0c07e02cfe1cccb9199885939dddd",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Subtitle-Grabber-Setup-1.3.1.exe",
    "parts": []
+  },
+  "encoder": {
+   "saveAs": "밸류스 인코더 설치 (1.0.0).exe",
+   "version": "2026-12-28 v1.0.0",
+   "totalSize": 150226962,
+   "sha256": "7cf9e1ff880ef3e0545bbfa46cb337762a15d66b26740901e32ffb8759a0f8db",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Encoder-Setup-1.0.0.exe"
   }
  }
 }
