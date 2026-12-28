@@ -26,7 +26,7 @@ nav a.kr + .menu{margin-left:auto}
 .menu summary::-webkit-details-marker{display:none}
 .menu summary::after{content:none !important}
 .menu div a{display:block !important}
-.menu div{position:absolute;right:0;top:calc(100% + 8px);z-index:60;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px -18px rgba(40,30,20,.45);padding:8px;width:min(270px,82vw)}
+.menu div{position:absolute;right:0;top:calc(100% + 8px);z-index:60;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px -18px rgba(40,30,20,.45);padding:8px;width:min(270px,82vw);max-height:calc(100vh - 90px);overflow-y:auto}
 .menu div a{display:block;padding:12px 14px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:16px}
 .menu div a:hover{background:var(--terra-soft)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
@@ -173,9 +173,9 @@ html.js [data-v]:not(.on):not(.h0){display:none !important}
 <div class="picks">
 <a class="pick" href="#p-transcribe"><img src="shots/transcribe-en.webp" alt="VALUES Scribe screen" loading="lazy"><b>VALUES Scribe</b><span>Subtitles, translation and meeting minutes from any recording</span><em>Free</em></a>
 <a class="pick" href="#p-idcard"><img src="shots/idcard-en.webp" alt="VALUES ID Card Maker screen" loading="lazy"><b>VALUES ID Card Maker</b><span>A list and a folder of photos become everyone’s ID cards</span><em>Free up to 30 people · above that $27 a year</em></a>
-<a class="pick" href="#p-doccompare"><img src="shots/doccompare-en.webp" alt="VALUES Doc Compare screen" loading="lazy"><b>VALUES Doc Compare</b><span>See exactly what changed between two versions of a document</span><em>Free</em></a>
+<a class="pick" href="#p-player"><img src="shots/player-play-en.webp" alt="Watching a film in VALUES Player (Big Buck Bunny © Blender Foundation, CC BY 3.0)" title="Big Buck Bunny © Blender Foundation, CC BY 3.0" loading="lazy"><b>VALUES Player</b><span>A fast, clean, ad-free video player</span><em>Free</em></a>
 <a class="pick" href="#p-docbundle"><img src="shots/docbundle-en.webp" alt="VALUES Doc Bundle screen" loading="lazy"><b>VALUES Doc Bundle</b><span>A pile of documents becomes one linked, numbered PDF</span><em>Free</em></a>
-<a class="pick" href="#p-imposer"><img src="shots/imposer-en.webp" alt="VALUES Imposer screen" loading="lazy"><b>VALUES Imposer</b><span>Booklets and business-card sheets with crop marks</span><em>Free</em></a>
+<a class="pick" href="#p-subtitle"><img src="shots/subtitle-en.webp" alt="VALUES Subtitle Grabber screen" loading="lazy"><b>VALUES Subtitle Grabber</b><span>Drop in a video, get a subtitle file — burned-in subtitles too</span><em>Free</em></a>
 <a class="pick" href="#p-cctv"><img src="shots/cctv-en.webp" alt="VALUES CCTV screen" loading="lazy"><b>VALUES CCTV</b><span>Watch and record your own cameras on your own PC</span><em>Free</em></a>
 </div>
 <h2 style="margin-top:44px">Browse by kind</h2>
@@ -400,7 +400,7 @@ The summarising happens <b>on your own computer</b> — no AI service, no server
 </div>
 <div class="shell h0" data-v="home">
 <div class="howbuy" id="everything">
-<b>🧡 VALUES Everything:</b> all seventeen paid Windows tools (including Proof Box Pro, the Pro extras of Korean Form Gatherer, and the current builds of Interpreter Desk and Meeting Minutes, which we are improving and do not sell separately right now) plus every room in the <a href="ai/en.html">AI Store</a>, for <b>$10.99 a month (₩14,900)</b> or <b>$109.90 a year</b>. The fourteen sold one by one would cost about $268. <span style="opacity:.75">(Capture Crayons, PDF Mending Kit, Folder Keeper, Name Tagger, VALUES List Compare, VALUES Scribe, VALUES CCTV, Doc Compare, Doc Bundle, Stamp Cutter and Imposer are free for everyone. Automation Assistant and AI Office Worker are sold separately.)</span><br>
+<b>🧡 VALUES Everything:</b> all seventeen paid Windows tools (including Proof Box Pro, the Pro extras of Korean Form Gatherer, and the current builds of Interpreter Desk and Meeting Minutes, which we are improving and do not sell separately right now) plus every room in the <a href="ai/en.html">AI Store</a>, for <b>$10.99 a month (₩14,900)</b> or <b>$109.90 a year</b>. The fourteen sold one by one would cost about $268. <span style="opacity:.75">(Capture Crayons, PDF Mending Kit, Folder Keeper, Name Tagger, VALUES List Compare, VALUES Player, VALUES Subtitle Grabber, VALUES Translator, VALUES Scribe, VALUES CCTV, Doc Compare, Doc Bundle, Stamp Cutter and Imposer are free for everyone. Automation Assistant and AI Office Worker are sold separately.)</span><br>
 <a class="go" href="javascript:void(0)" onclick="payWithPaddle('bundle')">Subscribe monthly</a> <a class="go line" href="javascript:void(0)" onclick="payWithPaddle('bundle','y')">Yearly $109.90</a>
 <br><br>
 <b>How international orders work:</b> card checkout above is powered by Paddle and works with international cards.

@@ -458,6 +458,8 @@
     '  padding:13px 20px;font:700 15px/1 "Gowun Dodum","Malgun Gothic",sans-serif;',
     '  box-shadow:0 8px 26px -10px rgba(80,60,30,.7);cursor:pointer}',
     '.vt상담단추:hover{filter:brightness(1.06)}',
+    'body:has(.menu[open]) .vt상담단추{display:none}',
+    '@media (max-width:700px){.vt상담단추{right:12px;bottom:12px;width:50px;height:50px;padding:0;font-size:0}.vt상담단추::before{content:"💬";font-size:22px}body{padding-bottom:70px}}',
     '.vt상담창{position:fixed;right:18px;bottom:18px;z-index:9999;width:min(370px,calc(100vw - 28px));',
     '  max-height:min(560px,calc(100vh - 36px));display:none;flex-direction:column;',
     '  background:#FFF8F2;color:#2D251C;border:1px solid #E6DCCB;border-radius:20px;overflow:hidden;',

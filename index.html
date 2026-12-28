@@ -81,28 +81,19 @@ nav .shell{display:flex;align-items:center;justify-content:space-between;height:
    차림표 줄만 조금 넓게 쓰고, 처음부터 촘촘한 간격을 쓴다.
    창이 좁아지면 «간격→글씨→덜 중요한 차림표» 차례로 줄인다. */
 nav .shell{max-width:1240px}
-.navlinks{gap:14px}
-.navlinks a{font-size:13.5px}
-@media (max-width:1150px){ .navlinks a[href="#faq"]{display:none} }
-@media (max-width:1070px){ .navlinks a[href="updates.html"]{display:none} }
-@media (max-width:990px){ .navlinks a[href="리뷰.html"]{display:none} }
-@media (max-width:910px){ .navlinks a[href="download.html"]{display:none} }
-@media (max-width:830px){ .navlinks a[href="소식.html"]{display:none} }
-@media (max-width:760px){ .navlinks a[href="기관구매.html"]{display:none} }
+.navlinks{gap:22px}
+.navlinks a{font-size:15px}
 .navlinks a:hover{color:var(--terra)}
-@media (max-width:640px){ .navlinks a:not(.navbuy){display:none} }
-nav details.menu{display:none;position:relative;align-self:center;overflow:visible !important;margin:0 !important;padding:0 !important;border:0 !important;background:none !important;box-shadow:none !important}
+nav details.menu{display:block;position:relative;align-self:center;overflow:visible !important;margin:0 !important;padding:0 !important;border:0 !important;background:none !important;box-shadow:none !important}
 .menu summary{list-style:none;cursor:pointer;border:1.5px solid var(--line);border-radius:11px;padding:8px 14px;font-size:15px;font-weight:700;background:var(--card);white-space:nowrap}
 .menu summary::-webkit-details-marker{display:none}
 .menu summary::after{content:none !important}
 .menu div a{display:block !important}
-.menu div{position:absolute;right:0;top:calc(100% + 8px);z-index:60;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px -18px rgba(40,30,20,.45);padding:8px;width:min(260px,80vw)}
+.menu div{position:absolute;right:0;top:calc(100% + 8px);z-index:60;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px -18px rgba(40,30,20,.45);padding:8px;width:min(260px,80vw);max-height:calc(100vh - 90px);overflow-y:auto}
 .menu div a{display:block;padding:12px 14px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:16px}
 .menu div a:active,.menu div a:hover{background:var(--terra-soft)}
 .menu summary::before{content:none !important}
-@media (max-width:1150px){ nav details.menu{display:block} }
-@media (max-width:1150px){ .navlinks > a:not(.navbuy):not([href="#products"]):not([href="#buy"]):not([href^="ai/"]):not([href="en.html?lang=en"]){display:none} }
-@media (max-width:640px){ .navlinks > a:not(.navbuy){display:none !important} }
+@media (max-width:760px){ .navlinks > a{display:none !important} }
 .navbuy{background:var(--terra);color:#FFF8F2 !important;padding:9px 18px !important;border-radius:999px;font-weight:700}
 
 /* hero */
@@ -1079,19 +1070,10 @@ a.job{text-decoration:none;color:var(--ink)}
 <nav><div class="shell">
   <a class="brand" href="#top"><span class="stamp">値</span><b>밸류스</b></a>
   <div class="navlinks">
-    <a href="ai/?lang=ko" style="font-weight:700;color:var(--terra)">✨ AI 백화점</a>
-    <a href="#products">도구 선반</a>
-    <a href="#buy">데려가는 법</a>
-    <a href="책방.html">📚 책방</a>
-    <a href="소식.html">✍️ 소식</a>
-    <a href="리뷰.html">💬 쓰신 느낌</a>
-    <a href="updates.html">🔄 업데이트</a>
-    <a href="download.html">⬇ 내려받기</a>
-    <a href="#howto">📖 읽을거리</a>
-    <a href="기관구매.html">🏫 학교·기관 구매</a>
-    <a href="en.html?lang=en">🌐 English</a>
-    <a href="#faq">궁금한 것들</a>
-    <a class="navbuy" href="#contact">편지하기</a>
+    <a href="#products">🧰 윈도우 도구</a>
+    <a href="free.html">🎁 무료로 받기</a>
+    <a href="#mobile">📱 폰 앱</a>
+    <a href="ai/?lang=ko">✨ AI 백화점</a>
     <details class="menu"><summary>☰ 메뉴</summary><div>
       <a href="#products">🧰 윈도우 도구</a>
       <a href="free.html">🎁 무료로 받기</a>
@@ -1104,6 +1086,9 @@ a.job{text-decoration:none;color:var(--ink)}
       <a href="#faq">❓ 궁금한 것들</a>
       <a href="소식.html">✍️ 소식</a>
       <a href="리뷰.html">💬 쓰신 느낌</a>
+      <a href="#howto">📖 읽을거리</a>
+      <a href="download.html">⬇ AI 사무직원 받는 곳</a>
+      <a href="#contact">✉️ 편지하기</a>
       <a href="en.html?lang=en">🌐 English</a>
     </div></details>
   </div>
@@ -1146,8 +1131,8 @@ a.job{text-decoration:none;color:var(--ink)}
     <a class="pick" href="#p-transcribe"><img src="shots/transcribe-ko.webp" alt="밸류스 회의록(번역) 화면" loading="lazy"><b>밸류스 회의록(번역)</b><span>영상·녹음을 넣으면 우리말 자막과 회의록이 나와요</span><em>무료</em></a>
     <a class="pick" href="#p-idcard"><img src="shots/idcard-ko.webp" alt="밸류스 사원증 만들기 화면" loading="lazy"><b>밸류스 사원증 만들기</b><span>명단과 사진 폴더만 주면 사원증·학생증이 한꺼번에</span><em>30명까지 무료 · 그 위로 1년 39,000원</em></a>
     <a class="pick" href="#p-formfill"><img src="shots/home-03.webp" alt="밸류스 서식채우기 화면" loading="lazy"><b>밸류스 서식채우기</b><span>명단 한 장으로 증명서·확인서를 사람 수만큼</span><em>1년 29,000원</em></a>
-    <a class="pick" href="#p-pdfkit"><img src="shots/home-14.webp" alt="밸류스 PDF 반짇고리 화면" loading="lazy"><b>밸류스 PDF 반짇고리</b><span>PDF 합치기·나누기·돌리기·도장 찍기</span><em>무료</em></a>
-    <a class="pick" href="#p-doccompare"><img src="shots/doccompare-ko.webp" alt="밸류스 문서 견주기 화면" loading="lazy"><b>밸류스 문서 견주기</b><span>같은 문서 두 판에서 바뀐 곳만 찾아 드려요</span><em>무료</em></a>
+    <a class="pick" href="#p-player"><img src="shots/player-play-ko.webp" alt="밸류스 플레이어로 영화를 보는 화면 (Big Buck Bunny © Blender Foundation, CC BY 3.0)" title="Big Buck Bunny © Blender Foundation, CC BY 3.0" loading="lazy"><b>밸류스 플레이어</b><span>광고 없는 빠르고 깔끔한 영상 플레이어</span><em>무료</em></a>
+    <a class="pick" href="#p-subtitle"><img src="shots/subtitle-ko.webp" alt="밸류스 자막 뽑개 화면" loading="lazy"><b>밸류스 자막 뽑개</b><span>영상을 넣으면 자막 파일이 나와요 — 화면에 박힌 자막도</span><em>무료</em></a>
     <a class="pick" href="#p-merge"><img src="shots/home-02.webp" alt="밸류스 자료취합기 화면" loading="lazy"><b>밸류스 자료취합기</b><span>제각각 보낸 엑셀·한글·PDF 표를 하나로</span><em>1년 29,000원</em></a>
   </div>
   <h2 style="margin-top:44px">갈래별로 보기</h2>
@@ -2615,7 +2600,7 @@ a.job{text-decoration:none;color:var(--ink)}
   <details open><summary>정말 인터넷 없이 되나요? 자료가 밖으로 나가지 않나요?</summary>
     <p>자료는 밖으로 나가지 않아요. 밸류스 도구는 서버 없이 당신 컴퓨터 안에서 일하고, 파일이나 입력 내용을 저희 쪽으로 보내지 않아요.
       대부분의 도구는 인터넷 선을 뽑아도 똑같이 움직여요. 다만 인터넷이 필요한 때가 있어요.<br>
-      · <b>회의록(번역)</b> — 처음 한 번 받아쓰기 두뇌(약 650MB)를 받을 때, 번역을 쓰면 번역 두뇌(약 1.3GB)도 한 번 · <b>작업 증거 상자</b> — 날짜 도장을 받을 때(작품은 안 나가고 32바이트 지문만 나가요) · <b>AI 사무직원</b> — 영수증 사진 읽기를 처음 쓸 때 글자 읽기 두뇌(약 95MB)를 받을 때, 여쭌 뒤에만 (받은 뒤에는 인터넷 없이 됩니다)<br>
+      · <b>회의록(번역)</b> — 처음 한 번 받아쓰기 두뇌(약 650MB)를 받을 때, 번역을 쓰면 번역 두뇌(약 1.3GB)도 한 번 · <b>작업 증거 상자</b> — 날짜 도장을 받을 때(작품은 안 나가고 짧은 확인 글자만 나가요) · <b>AI 사무직원</b> — 영수증 사진 읽기를 처음 쓸 때 글자 읽기 두뇌(약 95MB)를 받을 때, 여쭌 뒤에만 (받은 뒤에는 인터넷 없이 됩니다)<br>
       · <b>자동화 비서</b> — 메일을 읽어 올 때와, 켜 두신 알림(카카오톡·메일)을 보낼 때. 메일을 간추리는 일은 이 컴퓨터 안에서 합니다<br>
       · <b>쇼츠공장</b> — AI 목소리를 만들 때. 읽을 글이 목소리 만드는 곳으로 나갑니다</p></details>
   <details><summary>구독인가요?</summary>
