@@ -2213,11 +2213,11 @@
    "parts": []
   },
   "encoder": {
-   "saveAs": "밸류스 인코더 설치 (1.0.1).exe",
-   "version": "2026-12-28 v1.0.1",
-   "totalSize": 150227291,
-   "sha256": "4cde03b365959d8893b00fac3e6638c315d7873023c56beb4928f7ec0b8611fd",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Encoder-Setup-1.0.1.exe"
+   "saveAs": "밸류스 인코더 설치 (1.0.2).exe",
+   "version": "2026-12-29 v1.0.2",
+   "totalSize": 121929872,
+   "sha256": "b03ebd0b9318aea1099782fa58f6d03bd717c67e64fff8fd7bc5fecee2fe8de9",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Encoder-Setup-1.0.2.exe"
   }
  }
 }
