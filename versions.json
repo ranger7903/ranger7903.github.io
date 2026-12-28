@@ -14,5 +14,9 @@
  "translate": {
   "version": "2.0.2",
   "page": "https://valuestools.kr/translate.html"
+ },
+ "player": {
+  "version": "1.6.0",
+  "page": "https://valuestools.kr/player.html"
  }
 }
