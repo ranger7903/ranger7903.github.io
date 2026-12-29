@@ -2,7 +2,7 @@
    큰 파일(direct)은 이름 붙여 주는 길(WAY)로 받고, 그 길이 안 되면 원래 주소로 바로 받는다.
    새 제품을 내면 N 에 한 줄(제품: [한글, 영어])만 더 넣는다. */
 var VDL = (function(){
-  var WAY = '', ok = false;   // 이름 붙여 주는 길을 열면 여기에 주소를 넣는다
+  var WAY = 'https://valuestools-dl.ranger7903.workers.dev', ok = false;
   var N = {
     merge:['밸류스 자료취합기','VALUES Data Merger'], formfill:['밸류스 서식채우기','VALUES Form Filler'], compare:['밸류스 명단대조기','VALUES List Compare'],
     settle:['밸류스 정산 대조기','VALUES Settlement Checker'], money:['밸류스 돈 맞추개','VALUES Money Matcher'], quick:['밸류스 빠른입력기','VALUES Quick Typer'],
@@ -39,5 +39,11 @@ var VDL = (function(){
   ready = Promise.race([ready, new Promise(function(r){ setTimeout(r, 2500); })]);
   /* 받을 단추(a[data-dl])의 주소를 이름 붙이는 길로 바꿔 준다 — 안 되면 원래 주소 그대로 */
   function wire(a, slug, f, l){ function set(){ a.href = url(slug, f, l); a.setAttribute('download', name(slug, f, l)); } set(); ready.then(set); }
+  /* 쪽 안에 원래 주소로 적어 둔 내려받기 고리도, 누르는 순간 보고 있는 말의 이름으로 바꿔 준다 */
+  document.addEventListener('click', function(e){
+    var x = e.target.closest && e.target.closest('a[href*="/releases/download/"]'); if(!x || !ok || x.href.indexOf(WAY)===0) return;
+    var file = x.href.split('/').pop().split('?')[0], k = /Android/.test(file) ? (/any-phone/.test(file) ? 'player_phone_any' : 'player_phone') : ''; if(!k) return;
+    x.href = url(k, { direct:x.href, saveAs:file, version:(/\d+\.\d+\.\d+/.exec(file)||[''])[0] });
+  }, true);
   return { name:name, url:url, go:go, ready:ready, wire:wire, has:function(f){ return !!(f && (f.direct || (f.parts && f.parts.length))); } };
 })();
