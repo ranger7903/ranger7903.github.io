@@ -1812,6 +1812,13 @@
    "sha256": "384413a35551bbeb0539743955bc6ecfefe6ba798a9bd489f73749002d7e095e",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Subtitle-Eraser-Setup-1.2.0.exe"
   },
+  "photocull": {
+   "saveAs": "밸류스 사진 고르기 설치 (1.1.0).exe",
+   "version": "2026-12-30 v1.1.0",
+   "totalSize": 139308119,
+   "sha256": "060dc4872c1dd2d92cfb15e89e72e3fa51d9a86225269352c23e4ae60aab0e3b",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Photo-Cull-Setup-1.1.0.exe"
+  },
   "puzzlebook": {
    "saveAs": "밸류스 퍼즐 책 설치 (1.0.0).exe",
    "version": "2026-12-29 v1.0.0",

@@ -15,6 +15,10 @@
   "version": "2.0.2",
   "page": "https://valuestools.kr/translate.html"
  },
+ "photocull": {
+  "version": "1.1.0",
+  "page": "https://valuestools.kr/photocull.html"
+ },
  "puzzlebook": {
   "version": "1.0.0",
   "page": "https://valuestools.kr/puzzlebook.html"
