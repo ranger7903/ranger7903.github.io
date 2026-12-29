@@ -2243,8 +2243,8 @@
   "puzzlebook": {
    "saveAs": "밸류스 퍼즐 책 설치 (1.0.0).exe",
    "version": "2026-12-29 v1.0.0",
-   "totalSize": 37102609,
-   "sha256": "8431f8c9d75af74954df18a09132e7551ea01128919d7b1abd138dff45773d48",
+   "totalSize": 37127024,
+   "sha256": "45178da4303471c50ee0239b10d98b7c63b16315ba38e7f9aae073fe135efe7c",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Puzzle-Book-Setup-1.0.0.exe"
   },
   "editor": {
