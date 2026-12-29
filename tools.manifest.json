@@ -2241,11 +2241,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Subtitle-Eraser-Setup-1.1.0.exe"
   },
   "editor": {
-   "saveAs": "밸류스 영상 편집기 설치 (1.1.0).exe",
-   "version": "2026-12-29 v1.1.0",
-   "totalSize": 154152132,
-   "sha256": "5aeb617b2b0f96175fb942d9c8e33a959dbf8a7e0acd2e68e8d5116d7256de57",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Video-Editor-Setup-1.1.0.exe"
+   "saveAs": "밸류스 영상 편집기 설치 (1.1.1).exe",
+   "version": "2026-12-29 v1.1.1",
+   "totalSize": 154500352,
+   "sha256": "d5b47f2aed4b799b00e98e9c607cfc665dcda7edbf28af7d6470481b74c11400",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Video-Editor-Setup-1.1.1.exe"
   }
  }
 }
