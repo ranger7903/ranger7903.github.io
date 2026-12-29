@@ -42,6 +42,11 @@
      "영문": "VALUES Translator"
     },
     {
+     "열쇠": "lesson",
+     "이름": "밸류스 레슨 수첩",
+     "영문": "VALUES Lesson Book"
+    },
+    {
      "열쇠": "photocull",
      "이름": "밸류스 사진 고르기",
      "영문": "VALUES Photo Cull"

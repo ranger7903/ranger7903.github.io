@@ -1812,6 +1812,13 @@
    "sha256": "384413a35551bbeb0539743955bc6ecfefe6ba798a9bd489f73749002d7e095e",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Subtitle-Eraser-Setup-1.2.0.exe"
   },
+  "lesson": {
+   "saveAs": "밸류스 레슨 수첩 설치 (1.0.1).exe",
+   "version": "2026-12-30 v1.0.1",
+   "totalSize": 26133540,
+   "sha256": "a914fdb49fecf63f40c9b065ad29c106f09334bba786bac8f060eb02b6b2c81e",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Lesson-Book-Setup-1.0.1.exe"
+  },
   "photocull": {
    "saveAs": "밸류스 사진 고르기 설치 (1.1.0).exe",
    "version": "2026-12-30 v1.1.0",
