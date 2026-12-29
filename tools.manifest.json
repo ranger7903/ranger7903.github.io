@@ -66,36 +66,10 @@
   },
   "settle": {
    "saveAs": "VALUES Settlement Checker Setup (2.0.1).exe",
-   "version": "2026-12-23 v2.0.1",
-   "totalSize": 44794110,
-   "sha256": "fa2a55465652548fa8b55af23cc1f8b2d36f4378b98838974174eb6a6e550270",
-   "parts": [
-    {
-     "name": "dist/settle_201.part000",
-     "size": 9437184,
-     "sha256": "9ce136ee90c16934e490dfc8590c89f1622ba5ac5b393fde0e47fd5c0c5967ad"
-    },
-    {
-     "name": "dist/settle_201.part001",
-     "size": 9437184,
-     "sha256": "ae7c8ab8a17f4df83d5ea08e13877ab952d46088178695bfbfccdfd64d5ee4f0"
-    },
-    {
-     "name": "dist/settle_201.part002",
-     "size": 9437184,
-     "sha256": "700c3e597389c252a673d4c4fb079aeb9f83901fbdddcb42c306799a2c680a12"
-    },
-    {
-     "name": "dist/settle_201.part003",
-     "size": 9437184,
-     "sha256": "19f87afe1fac2feaedb72f5072a25323eaf913d543a6507227d73e957da73c91"
-    },
-    {
-     "name": "dist/settle_201.part004",
-     "size": 7045374,
-     "sha256": "8769e40f60490a97ea58f17fa74dad1a9ea88cf00a6061d489d3b5803292c574"
-    }
-   ]
+   "version": "2026-12-29 v2.0.1",
+   "totalSize": 44847208,
+   "sha256": "6d4ca0c2a840e4e97bebd9267ae65f601a45b7fcf480358058297b8970f24517",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Settlement-Checker-Setup-2.0.1.exe"
   },
   "money": {
    "saveAs": "밸류스 돈 맞추개.zip",
