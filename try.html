@@ -62,6 +62,7 @@ h1{font-family:"Gowun Batang",serif;font-size:26px;margin:34px 0 6px;text-align:
   </div>
   <a class="back" id="back" href="./en.html">Back to the shop</a>
 </div>
+<script src="dl.js?v=1"></script>
 <script>
 var KO = /[?&]lang=ko/.test(location.search) || (!/[?&]lang=en/.test(location.search) && (navigator.language||'').toLowerCase().indexOf('ko')===0 && /[?&]auto/.test(location.search));
 var T = {
@@ -111,7 +112,8 @@ function hex(buf){ return Array.prototype.map.call(new Uint8Array(buf), function
 function 탈(msg){ var e=document.getElementById('err'); e.textContent=msg; e.style.display='block'; }
 function 받기(slug, btn, bar){
   var info = MANIFEST.files[slug];
-  if(!info || !info.parts || !info.parts.length){ 탈(L.soon); return; }
+  if(!VDL.has(info)){ 탈(L.soon); return; }
+  if(info.direct){ VDL.go(slug, info); btn.textContent = L.done; return; }
   btn.disabled = true; bar.style.display='block';
   var fill = bar.firstChild, bufs = [], loaded = 0, i = 0;
   function next(){
@@ -137,7 +139,7 @@ function 받기(slug, btn, bar){
       if(hex(d) !== info.sha256) throw new Error('sha');
       var url = URL.createObjectURL(new Blob([all], {type:'application/octet-stream'}));
       var a = document.createElement('a');
-      a.href = url; a.download = info.saveAs;
+      a.href = url; a.download = VDL.name(slug, info);
       document.body.appendChild(a); a.click(); document.body.removeChild(a);
       setTimeout(function(){ URL.revokeObjectURL(url); }, 60000);
       btn.textContent = L.done; fill.style.width='100%';
@@ -160,7 +162,7 @@ function 그리기(){
     row.appendChild(nm);
     var bar = document.createElement('span'); bar.className='bar'; bar.appendChild(document.createElement('i'));
     var btn = document.createElement('button'); btn.className='get';
-    var ok = !!(f && f.parts && f.parts.length);
+    var ok = VDL.has(f);
     btn.textContent = ok ? (무료다[x.slug] ? L.free : L.get) : L.soon; if(!ok) btn.disabled = true;
     (function(slug,b,bb){ b.onclick=function(){ 받기(slug,b,bb); }; })(x.slug, btn, bar);
     var buy = document.createElement('a'); buy.className='get buy'; buy.href = KO ? x.kobuy : x.buy; buy.textContent = L.buy;

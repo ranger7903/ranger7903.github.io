@@ -104,6 +104,7 @@ Right-click the downloaded file → <b>Properties</b> shows its size, so you can
 <a class="back" href="en.html">← Back to the shop</a>
 </div>
 
+<script src="dl.js?v=1"></script>
 <script>
 var PUB_B64 = "z7ZM1qUvab0B9bVoMhT75prsEn3g2rq1EhrE6ZFnogk=";
 var NAMES = {
@@ -154,6 +155,7 @@ function human(n){ return (n/1048576).toFixed(1)+'MB'; }
 function grab(slug, btn, bar){
   var info = MANIFEST.files[slug];
   if(!info){ return; }
+  if(info.direct){ VDL.go(slug, info); btn.textContent = '✔ Download started'; return; }
   btn.disabled = true; bar.style.display='block';
   var fill = bar.firstChild, bufs = [], loaded = 0, i = 0;
   function next(){
@@ -179,7 +181,7 @@ function grab(slug, btn, bar){
       if(hex(d) !== info.sha256) throw new Error('sha');
       var url = URL.createObjectURL(new Blob([all], {type:'application/octet-stream'}));
       var a = document.createElement('a');
-      a.href = url; a.download = (/[가-힣]/.test(info.saveAs||'') && NAMES[slug]) ? NAMES[slug].replace(/^[^A-Za-z]+/,'').replace(/[\\/:*?"<>|]/g,'') + (/\.zip$/i.test(info.saveAs) ? '.zip' : ' Setup.exe') : info.saveAs;
+      a.href = url; a.download = VDL.name(slug, info);
       document.body.appendChild(a); a.click(); document.body.removeChild(a);
       setTimeout(function(){ URL.revokeObjectURL(url); }, 60000);
       btn.textContent = '✔ Downloaded'; fill.style.width='100%';
@@ -243,7 +245,7 @@ document.getElementById('check').onclick = function(){
         var bar = document.createElement('span'); bar.className='bar';
         bar.appendChild(document.createElement('i'));
         var btn = document.createElement('button'); btn.className='get';
-        var ready = !!(f && f.parts && f.parts.length);
+        var ready = VDL.has(f);
         btn.textContent = ready ? '⬇ Download' : 'Coming soon';
         if(!ready) btn.disabled = true;
         (function(slug, b, bb){ b.onclick = function(){ grab(slug, b, bb); }; })(k, btn, bar);

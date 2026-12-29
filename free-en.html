@@ -107,6 +107,7 @@ Right-click the downloaded file → <b>Properties</b> shows its size, so you can
   <a class="back" href="en.html">← Back to the shop</a>
 </div>
 
+<script src="dl.js?v=1"></script>
 <script>
 /* 무료 도구 내려받기 — 정품 키가 필요 없습니다.
    조각을 하나씩 받아 합치고, 합친 것이 원본과 같은지(지문) 확인한 뒤에만 저장합니다. */
@@ -174,7 +175,7 @@ function 받기(slug, btn, bar){
       if(hex(d) !== info.sha256) throw new Error('sha');
       var url = URL.createObjectURL(new Blob([all], {type:'application/octet-stream'}));
       var a = document.createElement('a');
-      a.href = url; a.download = 영문이름[slug] || info.saveAs;
+      a.href = url; a.download = VDL.name(slug, info);
       document.body.appendChild(a); a.click(); document.body.removeChild(a);
       setTimeout(function(){ URL.revokeObjectURL(url); }, 60000);
       btn.textContent = '✔ Downloaded'; fill.style.width='100%';
@@ -225,7 +226,7 @@ function 그리기(){
     (function(slug,b,bb){ b.onclick=function(){ 받기(slug,b,bb); }; })(x.slug, btn, bar);
     if(됨 && f.direct){   /* 큰 파일은 조각을 붙이지 않고 한 번에 받는다 — 화면을 닫아도 크롬이 이어서 받는다 */
       var d = document.createElement('a'); d.className='get';
-      d.href = f.direct; d.setAttribute('download', f.direct.split('/').pop()); d.textContent='🎁 Download free';
+      VDL.wire(d, x.slug, f); d.textContent='🎁 Download free';
       row.appendChild(d); box.appendChild(row); return;
     }
     row.appendChild(btn); row.appendChild(bar);

@@ -124,6 +124,7 @@
 
 </div>
 
+<script src="dl.js?v=1"></script>
 <script>
 (function () {
   var 바 = document.getElementById('bar');
@@ -148,7 +149,7 @@
     .then(function (r) { return r.json(); })
     .then(function (m) {
       var f = m.files && m.files.garifile;
-      if (!f || !f.parts || !f.parts.length) {
+      if (!VDL.has(f)) {
         단추.disabled = true;
         알림('아직 준비 중입니다. 곧 올려 두겠습니다.');
         return;
@@ -160,6 +161,7 @@
     .catch(function () { 단추.disabled = true; 알림('잠시 뒤 새로 고쳐 주세요.'); });
 
   function 받기() {
+    if (짐.f.direct) { VDL.go('garifile', 짐.f); 알림('다운로드가 시작됐어요. 다 받으면 두 번 눌러 설치해 주세요.'); 단추.textContent = '다시 받기'; return; }
     단추.disabled = true;
     탈.style.display = 'none';
     var f = 짐.f, 모음 = [], 받은양 = 0;
@@ -194,7 +196,7 @@
         var a = document.createElement('a');
         a.href = URL.createObjectURL(new Blob([통],
           { type: 'application/octet-stream' }));
-        a.download = f.saveAs || '밸류스 가려서 보내기 파일판 설치.exe';
+        a.download = VDL.name('garifile', f);
         document.body.appendChild(a);
         a.click();
         setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 60000);
