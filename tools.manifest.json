@@ -1791,67 +1791,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Doc-Compare-Setup-1.0.3.exe"
   },
   "docbundle": {
-   "saveAs": "VALUES Doc Bundle Setup (1.0.1).exe",
-   "version": "2026-12-23 v1.0.1",
-   "totalSize": 96312557,
-   "sha256": "27b8e20355539112a6d0945446a2569e2945fc8920c49cbb05184a4619cc6424",
-   "parts": [
-    {
-     "name": "dist/docbundle_101.part000",
-     "size": 9437184,
-     "sha256": "2f36929c76aa4750480091ed1e4cacde6c7bdbce653c4fcf2012204a53094991"
-    },
-    {
-     "name": "dist/docbundle_101.part001",
-     "size": 9437184,
-     "sha256": "c7bdd57864373b5d0fd1eff8ba7bd03386b8e76d1fedc69d5d6eb4b5189e84fc"
-    },
-    {
-     "name": "dist/docbundle_101.part002",
-     "size": 9437184,
-     "sha256": "ce83f37466e817cd189bf7d9f17532980da3136e67bd4d78b6387547d59c1304"
-    },
-    {
-     "name": "dist/docbundle_101.part003",
-     "size": 9437184,
-     "sha256": "2ce02a9861ac067a1021d1c0792662211d3679cf6fb479d6cc5236722247cae9"
-    },
-    {
-     "name": "dist/docbundle_101.part004",
-     "size": 9437184,
-     "sha256": "369ee355dda578044146e81c1575fef9b766ff5de74b0312f8e555f07f931bef"
-    },
-    {
-     "name": "dist/docbundle_101.part005",
-     "size": 9437184,
-     "sha256": "18731ae00f0a4d94f08aa2b816d5c857b6dc0451ec9cabb41cf641ca6e9a52c9"
-    },
-    {
-     "name": "dist/docbundle_101.part006",
-     "size": 9437184,
-     "sha256": "65eaac1dedde9022464841a6dd06ac51942cdf5b3a875c0185c246ad4be0937c"
-    },
-    {
-     "name": "dist/docbundle_101.part007",
-     "size": 9437184,
-     "sha256": "a0d61f91c6fcb4643a2fd17c998d8cb9c54d503388adf7b83d1f85d7ef9c371b"
-    },
-    {
-     "name": "dist/docbundle_101.part008",
-     "size": 9437184,
-     "sha256": "8731c91486985362d7918712bb7c84fccecf8cec1554d2a274d5088e3824d511"
-    },
-    {
-     "name": "dist/docbundle_101.part009",
-     "size": 9437184,
-     "sha256": "dd137fd76b1d389cfce6290c1d5a71799857a21587d98fa5664f4a3694f9f3e3"
-    },
-    {
-     "name": "dist/docbundle_101.part010",
-     "size": 1940717,
-     "sha256": "1b537bfc39e166182bc546b64d3ddc18ed4e994d778d2750d3a494e767fc1a1e"
-    }
-   ]
+   "saveAs": "VALUES Doc Bundle Setup (1.0.2).exe",
+   "version": "2026-12-29 v1.0.2",
+   "totalSize": 92004451,
+   "sha256": "2de795e3c07df1226756ebf31a2244e5925eebbca7e71cbf7c96e987f59b7bb3",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Doc-Bundle-Setup-1.0.2.exe"
   },
   "idcard": {
    "saveAs": "밸류스 사원증 만들기 설치 (1.0.1).exe",
