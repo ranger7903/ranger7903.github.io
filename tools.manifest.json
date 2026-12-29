@@ -2240,6 +2240,13 @@
    "sha256": "473d04938b1882931845dab93a9d275345d29cc50e38873ff5e81577fbe2aa7a",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Subtitle-Eraser-Setup-1.1.0.exe"
   },
+  "puzzlebook": {
+   "saveAs": "밸류스 퍼즐 책 설치 (1.0.0).exe",
+   "version": "2026-12-29 v1.0.0",
+   "totalSize": 37102609,
+   "sha256": "8431f8c9d75af74954df18a09132e7551ea01128919d7b1abd138dff45773d48",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Puzzle-Book-Setup-1.0.0.exe"
+  },
   "editor": {
    "saveAs": "밸류스 영상 편집기 설치 (1.1.1).exe",
    "version": "2026-12-29 v1.1.1",
