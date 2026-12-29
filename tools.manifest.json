@@ -73,96 +73,10 @@
   },
   "money": {
    "saveAs": "밸류스 돈 맞추개.zip",
-   "version": "2026-12-24",
-   "totalSize": 62838814,
-   "sha256": "8e8c28b63fe4d3fa22b2346b50fe944d3ab0497da0aaac5cf82bd44e6d05d5c0",
-   "parts": [
-    {
-     "name": "dist/money_1224.part000",
-     "size": 3700000,
-     "sha256": "de5b3cefda9d674ab35b4775221edf23f305af155b0a501d9a167c8bd525c043"
-    },
-    {
-     "name": "dist/money_1224.part001",
-     "size": 3700000,
-     "sha256": "f3331005fee8d7870b13ec336731cc17c620dd9f70b2915161361dc111da0c7b"
-    },
-    {
-     "name": "dist/money_1224.part002",
-     "size": 3700000,
-     "sha256": "a5e9369072d798dfa0128200c4bf9d171634a120794c0e19739ab2b42c9fece8"
-    },
-    {
-     "name": "dist/money_1224.part003",
-     "size": 3700000,
-     "sha256": "c7cde87fd7f7e3a7eaf9fe64f334e37717d259e0ab3b009b73fb81381fdfaab8"
-    },
-    {
-     "name": "dist/money_1224.part004",
-     "size": 3700000,
-     "sha256": "8497201c5a85532bdac307c6d61ef0ddd1e9d02f9cad1f9f8cec2a62e42fd4e8"
-    },
-    {
-     "name": "dist/money_1224.part005",
-     "size": 3700000,
-     "sha256": "4df3d4f72d3242a7944480d602d8c1e71d6f8f1303ad11496ba8b0bc2fd53e84"
-    },
-    {
-     "name": "dist/money_1224.part006",
-     "size": 3700000,
-     "sha256": "6bfc1983be1493cde352810f3ebabe9dc3ed6e9ebb35e0bdd109468078b59a0e"
-    },
-    {
-     "name": "dist/money_1224.part007",
-     "size": 3700000,
-     "sha256": "5ea87165f98dc0af68fd33eca370c2b4731ad4dc785b4a5fa09dd03b3de232c1"
-    },
-    {
-     "name": "dist/money_1224.part008",
-     "size": 3700000,
-     "sha256": "f2d823cd9d62856459ecb9890460526f709272a45ac7a5403da82db715535aa6"
-    },
-    {
-     "name": "dist/money_1224.part009",
-     "size": 3700000,
-     "sha256": "b17633205402b5b61ce540a52ad302a4832bf672648887c21475cb2198277f9a"
-    },
-    {
-     "name": "dist/money_1224.part010",
-     "size": 3700000,
-     "sha256": "cfc4fb0576ca0306da0184aef12d9fdc9fea2a2cb456ccd996b3a9b47ac7da7c"
-    },
-    {
-     "name": "dist/money_1224.part011",
-     "size": 3700000,
-     "sha256": "29219f8cbfddf137f40838d836a7e15084e6e58b02148c2f16e49948cb3c1db5"
-    },
-    {
-     "name": "dist/money_1224.part012",
-     "size": 3700000,
-     "sha256": "50d0f9a6e002cca7b2f844b93b656337f79c5318053e6b6ddf35f1a21ee3365f"
-    },
-    {
-     "name": "dist/money_1224.part013",
-     "size": 3700000,
-     "sha256": "8d8672c7e6c6f2fbff6f681a9fdff2ad541f388b91a4595422d832b641879957"
-    },
-    {
-     "name": "dist/money_1224.part014",
-     "size": 3700000,
-     "sha256": "6e02e666c52a44b8294116bf9fd1b452e9950451432cc2443552edde01052f1f"
-    },
-    {
-     "name": "dist/money_1224.part015",
-     "size": 3700000,
-     "sha256": "85757811573a7bf05a304d588a22b4c72cc8df17d6af156a69836f5ae2486e9a"
-    },
-    {
-     "name": "dist/money_1224.part016",
-     "size": 3638814,
-     "sha256": "4aa851a47d846c3fc61e7369f5dc24a2224e93cf2188f9dfc2d087ddb2887778"
-    }
-   ]
+   "version": "2026-12-29",
+   "totalSize": 62992956,
+   "sha256": "7953d7344852ab81bcadb13180b0ede0c3cedaa05faf14cd317da161918067eb",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Money-Matcher-2026-12-29.zip"
   },
   "quick": {
    "saveAs": "밸류스 빠른입력기 설치.exe",
