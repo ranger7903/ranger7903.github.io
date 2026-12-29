@@ -1523,36 +1523,10 @@
   },
   "proofbox": {
    "saveAs": "VALUES Proof Box Setup (1.2.0).exe",
-   "version": "2026-12-27 v1.2.0",
-   "totalSize": 40177269,
-   "sha256": "4db4ba612eb752db12fb2b8617072af1ccccf6af1369dc0653292bb3b8380036",
-   "parts": [
-    {
-     "name": "dist/proofbox_120.part000",
-     "size": 9437184,
-     "sha256": "eab9d496465052c593195922f61d6578ff830abc733c218c45e062a6423d87fc"
-    },
-    {
-     "name": "dist/proofbox_120.part001",
-     "size": 9437184,
-     "sha256": "65c8e022248ab45e64d839e2ec5bbca739fc9d26b0c79a9824c7f84c846d9e30"
-    },
-    {
-     "name": "dist/proofbox_120.part002",
-     "size": 9437184,
-     "sha256": "33fab6949e6404ae27a8200f1826b9635a01b0b9ddd40e979a4e83407c48350d"
-    },
-    {
-     "name": "dist/proofbox_120.part003",
-     "size": 9437184,
-     "sha256": "f0f5dcbc1486b71e4f20038baf549d5934a3e9905ad971ea2467dfd521ee53a8"
-    },
-    {
-     "name": "dist/proofbox_120.part004",
-     "size": 2428533,
-     "sha256": "67a479a84459785efe9b391dad667523e87c3312c06627d25ae9dcc47abbde4c"
-    }
-   ]
+   "version": "2026-12-29 v1.2.0",
+   "totalSize": 40219619,
+   "sha256": "cec614c45581f30bea96d7c94724fd021b0e6cdf3df5d72861a133b346eeac77",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Proof-Box-Setup-1.2.0.exe"
   },
   "songfactory": {
    "saveAs": "VALUES-SongFactory-Setup-1.0.1.exe",
