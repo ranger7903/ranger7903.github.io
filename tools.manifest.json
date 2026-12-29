@@ -455,31 +455,10 @@
   },
   "garifile": {
    "saveAs": "VALUES Send Safely (Files) Setup (1.5.1).exe",
-   "version": "2026-12-23 v1.5.1",
-   "totalSize": 31273895,
-   "sha256": "af3639e7ccfa7b09f9e81cedc4769733c9c0d65784ec02d8983ce16f58ce2627",
-   "parts": [
-    {
-     "name": "dist/garifile_151.part000",
-     "size": 9437184,
-     "sha256": "61e0fd023916d617061d90e61f720c076bc05963c6c6b291ee6ebd956eed6ebc"
-    },
-    {
-     "name": "dist/garifile_151.part001",
-     "size": 9437184,
-     "sha256": "c3f0a997669cf161181dcce282d107be6cb375db5e244a5f51d0adeff3348dd2"
-    },
-    {
-     "name": "dist/garifile_151.part002",
-     "size": 9437184,
-     "sha256": "3b20c98dfdac4bbc4569d2b732883a10c9e14411536a75c6062782d51977bd3a"
-    },
-    {
-     "name": "dist/garifile_151.part003",
-     "size": 2962343,
-     "sha256": "a20d42c0c7aa98fe82688605c7c2fef8b2b9ed55ebc6c5a4855b9761467b718c"
-    }
-   ]
+   "version": "2026-12-29 v1.5.1",
+   "totalSize": 31308440,
+   "sha256": "0fab950e0f11b9c13457dde41fafac11d8ea3a5d7470ff08775a473c42ee1569",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Send-Safely-Files-Setup-1.5.1.exe"
   },
   "translator": {
    "saveAs": "밸류스 통역책상 설치.exe",
