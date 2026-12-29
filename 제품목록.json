@@ -213,6 +213,11 @@
      "영문": "VALUES Player for Android"
     },
     {
+     "열쇠": "translate_phone",
+     "이름": "밸류스 번역기 (안드로이드, 메모리 6GB 이상)",
+     "영문": "VALUES Translator for Android (6 GB memory or more)"
+    },
+    {
      "열쇠": "hyunjang",
      "이름": "현장 사진 보고서",
      "영문": "Site Photo Report"

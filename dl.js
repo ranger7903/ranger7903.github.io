@@ -15,7 +15,7 @@ var VDL = (function(){
     stampcut:['밸류스 도장 오리개','VALUES Stamp Cutter'], scanlike:['밸류스 스캔한 것처럼','VALUES Scan Like'], transcribe:['밸류스 회의록(번역)','VALUES Scribe'],
     doccompare:['밸류스 문서 견주기','VALUES Doc Compare'], docbundle:['밸류스 서류 묶음','VALUES Doc Bundle'], idcard:['밸류스 사원증 만들기','VALUES ID Card Maker'],
     imposer:['밸류스 쪽 앉히기','VALUES Imposer'], cctv:['밸류스 CCTV','VALUES CCTV'], translate:['밸류스 번역기','VALUES Translator'],
-    player:['밸류스 플레이어','VALUES Player'], player_phone:['밸류스 플레이어 안드로이드','VALUES Player for Android'], player_phone_any:['밸류스 플레이어 안드로이드 (아무 전화기나)','VALUES Player for Android (any phone)'],
+    player:['밸류스 플레이어','VALUES Player'], player_phone:['밸류스 플레이어 안드로이드','VALUES Player for Android'], translate_phone:['밸류스 번역기 안드로이드','VALUES Translator for Android'], player_phone_any:['밸류스 플레이어 안드로이드 (아무 전화기나)','VALUES Player for Android (any phone)'],
     subtitle:['밸류스 자막 뽑개','VALUES Subtitle Grabber'], encoder:['밸류스 인코더','VALUES Encoder'], eraser:['밸류스 자막 지우기','VALUES Subtitle Eraser'],
     puzzlebook:['밸류스 퍼즐 책','VALUES Puzzle Book'], editor:['밸류스 영상 편집기','VALUES Video Editor']
   };
@@ -42,7 +42,7 @@ var VDL = (function(){
   /* 쪽 안에 원래 주소로 적어 둔 내려받기 고리도, 누르는 순간 보고 있는 말의 이름으로 바꿔 준다 */
   document.addEventListener('click', function(e){
     var x = e.target.closest && e.target.closest('a[href*="/releases/download/"]'); if(!x || !ok || x.href.indexOf(WAY)===0) return;
-    var file = x.href.split('/').pop().split('?')[0], k = /Android/.test(file) ? (/any-phone/.test(file) ? 'player_phone_any' : 'player_phone') : ''; if(!k) return;
+    var file = x.href.split('/').pop().split('?')[0], k = /Translator-Android/.test(file) ? 'translate_phone' : /Android/.test(file) ? (/any-phone/.test(file) ? 'player_phone_any' : 'player_phone') : ''; if(!k) return;
     x.href = url(k, { direct:x.href, saveAs:file, version:(/\d+\.\d+\.\d+/.exec(file)||[''])[0] });
   }, true);
   return { name:name, url:url, go:go, ready:ready, wire:wire, has:function(f){ return !!(f && (f.direct || (f.parts && f.parts.length))); } };

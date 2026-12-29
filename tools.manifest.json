@@ -1776,6 +1776,13 @@
    "sha256": "f135fc1a455439b61ae8408ed4ddb03dbe42eed99b7cac9f40212ced93472517",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Player-Android-1.0.0.apk"
   },
+  "translate_phone": {
+   "saveAs": "밸류스 번역기 (안드로이드 1.0.0).apk",
+   "version": "2026-12-29 v1.0.0",
+   "totalSize": 5857856,
+   "sha256": "f3ca3a2eed0eb3014bcfa2fb273f1c5615a137ae1bb8e978402e85f5a7449ac2",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Translator-Android-1.0.0.apk"
+  },
   "player_phone_any": {
    "saveAs": "밸류스 플레이어 (안드로이드 1.0.0, 아무 전화기나).apk",
    "version": "2026-12-29 v1.0.0",
