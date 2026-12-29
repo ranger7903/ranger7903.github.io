@@ -1784,62 +1784,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Scribe-Setup-1.4.0.exe"
   },
   "doccompare": {
-   "saveAs": "VALUES Doc Compare Setup (1.0.2).exe",
-   "version": "2026-12-23 v1.0.2",
-   "totalSize": 93444995,
-   "sha256": "778e6e2a92b4e415715ecaca9328a40c44c316f82f32e7423b2ad9e6c43a809f",
-   "parts": [
-    {
-     "name": "dist/doccompare_102.part000",
-     "size": 9437184,
-     "sha256": "842c0f4aea5e12e3e821d126b09d27810f811b9d1ae25fbd4477f74bce600196"
-    },
-    {
-     "name": "dist/doccompare_102.part001",
-     "size": 9437184,
-     "sha256": "469355b08de5751b60b3c31ae7328467a043682d20feaa8ce926302a2e3dbc23"
-    },
-    {
-     "name": "dist/doccompare_102.part002",
-     "size": 9437184,
-     "sha256": "fef73f5ea859d09fac91bad49b5b8284690ef2ffb1611279b30321e6da99c309"
-    },
-    {
-     "name": "dist/doccompare_102.part003",
-     "size": 9437184,
-     "sha256": "2c302d3fa969e225a4161652311058a654907bebbbcc37521f60eb5a16211ecc"
-    },
-    {
-     "name": "dist/doccompare_102.part004",
-     "size": 9437184,
-     "sha256": "f7ee8383ff8ef78dd50fe608d8dfc117f1200cce4e16ebba1dad95f6f4a74662"
-    },
-    {
-     "name": "dist/doccompare_102.part005",
-     "size": 9437184,
-     "sha256": "ffc475f18cb9ed3a4013552ea049db2c5f0fe9f00b5c6dbc6d97928d43e6557b"
-    },
-    {
-     "name": "dist/doccompare_102.part006",
-     "size": 9437184,
-     "sha256": "836a2b5aedae9fb3d070995dd2d4a85c167e00bb3afcb664cf9fc55e7282a898"
-    },
-    {
-     "name": "dist/doccompare_102.part007",
-     "size": 9437184,
-     "sha256": "503cc9078fd3be7196f2b7948c960f78f5282a175ceb3c059a09012e89af31ac"
-    },
-    {
-     "name": "dist/doccompare_102.part008",
-     "size": 9437184,
-     "sha256": "93705bb3f156fb5ba796b0446021be2b9c49d06cffd36eff9581fb7ee0c32b33"
-    },
-    {
-     "name": "dist/doccompare_102.part009",
-     "size": 8510339,
-     "sha256": "37ca3fcbccb80471f466b7148cda39c8d91313205ec23cf13faaa0e569fa34e8"
-    }
-   ]
+   "saveAs": "VALUES Doc Compare Setup (1.0.3).exe",
+   "version": "2026-12-29 v1.0.3",
+   "totalSize": 89116539,
+   "sha256": "f3a00d9d9a97d7c2e10336d9ac060f4abbb45619c0c3254d63faa326c63ffd4f",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Doc-Compare-Setup-1.0.3.exe"
   },
   "docbundle": {
    "saveAs": "VALUES Doc Bundle Setup (1.0.1).exe",
