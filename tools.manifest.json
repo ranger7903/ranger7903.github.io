@@ -2204,6 +2204,20 @@
    "sha256": "d355e71bfabe879e2447b53aca04f080951d3ed0f4c6a4510138aa25011a6903",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Player-Setup-1.6.1.exe"
   },
+  "player_phone": {
+   "saveAs": "밸류스 플레이어 (안드로이드 1.0.0).apk",
+   "version": "2026-12-29 v1.0.0",
+   "totalSize": 7810654,
+   "sha256": "f135fc1a455439b61ae8408ed4ddb03dbe42eed99b7cac9f40212ced93472517",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Player-Android-1.0.0.apk"
+  },
+  "player_phone_any": {
+   "saveAs": "밸류스 플레이어 (안드로이드 1.0.0, 아무 전화기나).apk",
+   "version": "2026-12-29 v1.0.0",
+   "totalSize": 15246780,
+   "sha256": "7a35d2bafefb1dec1a05da7098ffa25a090c1fe37c208774ad49eb6cca2f7b5a",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Player-Android-1.0.0-any-phone.apk"
+  },
   "subtitle": {
    "saveAs": "밸류스 자막 뽑개 설치 (1.3.2).exe",
    "version": "2026-12-28 v1.3.2",
