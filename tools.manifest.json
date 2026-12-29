@@ -2198,11 +2198,11 @@
    ]
   },
   "player": {
-   "saveAs": "밸류스 플레이어 설치 (1.6.1).exe",
-   "version": "2026-12-28 v1.6.1",
-   "totalSize": 41423113,
-   "sha256": "d355e71bfabe879e2447b53aca04f080951d3ed0f4c6a4510138aa25011a6903",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Player-Setup-1.6.1.exe"
+   "saveAs": "밸류스 플레이어 설치 (1.6.2).exe",
+   "version": "2026-12-29 v1.6.2",
+   "totalSize": 41770537,
+   "sha256": "fa3099b417a2662b6532da7d0cca64bd4ddbee88158d4530a37f341046935225",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Player-Setup-1.6.2.exe"
   },
   "player_phone": {
    "saveAs": "밸류스 플레이어 (안드로이드 1.0.0).apk",
