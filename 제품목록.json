@@ -1,11 +1,101 @@
 {
  "_이것은": "리뷰 쓰는 자리와 리뷰함이 「어떤 것을 쓰셨나요」 목록을 여기서 읽습니다.",
  "_고치는_법": "새 프로그램이나 앱이 나오면 여기에 한 줄만 더 넣으면 됩니다.",
- "갱신일": "2026-11-10",
+ "갱신일": "2026-12-29",
  "무리": [
   {
    "이름": "컴퓨터 프로그램",
    "것들": [
+    {
+     "열쇠": "player",
+     "이름": "밸류스 플레이어",
+     "영문": "VALUES Player"
+    },
+    {
+     "열쇠": "subtitle",
+     "이름": "밸류스 자막 뽑개",
+     "영문": "VALUES Subtitle Grabber"
+    },
+    {
+     "열쇠": "eraser",
+     "이름": "밸류스 자막 지우기",
+     "영문": "VALUES Subtitle Eraser"
+    },
+    {
+     "열쇠": "encoder",
+     "이름": "밸류스 인코더",
+     "영문": "VALUES Encoder"
+    },
+    {
+     "열쇠": "editor",
+     "이름": "밸류스 영상 편집기",
+     "영문": "VALUES Video Editor"
+    },
+    {
+     "열쇠": "transcribe",
+     "이름": "밸류스 회의록(번역)",
+     "영문": "VALUES Scribe"
+    },
+    {
+     "열쇠": "translate",
+     "이름": "밸류스 번역기",
+     "영문": "VALUES Translator"
+    },
+    {
+     "열쇠": "puzzlebook",
+     "이름": "밸류스 퍼즐 책",
+     "영문": "VALUES Puzzle Book"
+    },
+    {
+     "열쇠": "doccompare",
+     "이름": "밸류스 문서 견주기",
+     "영문": "VALUES Doc Compare"
+    },
+    {
+     "열쇠": "docbundle",
+     "이름": "밸류스 서류 묶음",
+     "영문": "VALUES Doc Bundle"
+    },
+    {
+     "열쇠": "imposer",
+     "이름": "밸류스 쪽 앉히기",
+     "영문": "VALUES Imposer"
+    },
+    {
+     "열쇠": "stampcut",
+     "이름": "밸류스 도장 오리개",
+     "영문": "VALUES Stamp Cutter"
+    },
+    {
+     "열쇠": "cctv",
+     "이름": "밸류스 CCTV",
+     "영문": "VALUES CCTV"
+    },
+    {
+     "열쇠": "scanlike",
+     "이름": "밸류스 스캔한 것처럼",
+     "영문": "VALUES Scan Like"
+    },
+    {
+     "열쇠": "songfactory",
+     "이름": "밸류스 노래 공장",
+     "영문": "VALUES Song Factory"
+    },
+    {
+     "열쇠": "settle",
+     "이름": "밸류스 정산 대조기",
+     "영문": "VALUES Settlement Checker"
+    },
+    {
+     "열쇠": "money",
+     "이름": "밸류스 돈 맞추개",
+     "영문": "VALUES Money Matcher"
+    },
+    {
+     "열쇠": "bisu",
+     "이름": "밸류스 자동화 비서",
+     "영문": "VALUES Automation Assistant"
+    },
     {
      "열쇠": "pdfgrab",
      "이름": "표 뽑개",
@@ -117,6 +207,11 @@
   {
    "이름": "휴대전화 앱",
    "것들": [
+    {
+     "열쇠": "player_phone",
+     "이름": "밸류스 플레이어 (안드로이드)",
+     "영문": "VALUES Player for Android"
+    },
     {
      "열쇠": "hyunjang",
      "이름": "현장 사진 보고서",

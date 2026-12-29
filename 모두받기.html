@@ -126,7 +126,10 @@
     settle: '정산 대조기', money: '돈 맞추개',
     // 🔧 2026-10-23 : 「자동화 비서」(99,000원)가 빠져 있어, 사신 분이
     //    「전부 받기」를 눌러도 조용히 빠지고 받지 못했습니다.
-    bisu: '자동화 비서'
+    bisu: '자동화 비서',
+    // 2026-12-29 : 낱개로 산 분이 «전부 받기»에서 못 받던 것들
+    idcard: '사원증 만들기', proofbox: '작업 증거 상자', songfactory: '노래 공장',
+    scanlike: '스캔한 것처럼', stampcut: '도장 오리개', hoeuirok: '회의록 만들개'
   };
   var WEBAPP = { memocard: 1 };   // 받는 것이 아니라 웹에서 여는 것 — 목록에서 뺀다
 
@@ -193,7 +196,9 @@ function b64d(s) {
     if (날 && 날.지남) { 탈('이 이름표는 ' + 날.날 + '까지 쓰는 것이에요. 구독이 이어지고 있으면 새 이름표가 메일로 갔을 거예요. 없으면 ranger7903@nate.com 으로 알려 주세요.'); return; }
 
     var 전부 = (info.p && info.p.indexOf('*') >= 0);
-    var 내것 = 전부 ? Object.keys(NAMES) : (info.p || []);
+    // «파는 도구 전부» 세트에 든 열네 가지 — 업데이트 받는 곳(updates.html)과 같게
+    var 세트 = ['pdfgrab','moahwp','gongmun','merge','formfill','compare','quick','keeper','garden','handwrite','pdfkit','crayon','register','reservation'];
+    var 내것 = 전부 ? 세트.concat((info.p || []).filter(function (x) { return x !== '*' && 세트.indexOf(x) < 0; })) : (info.p || []);
     if (내것.indexOf('button') < 0) 내것 = 내것.concat(['button']);   // 단추는 누구에게나
 
     document.getElementById('hello').textContent =
