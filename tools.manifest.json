@@ -1812,6 +1812,13 @@
    "sha256": "384413a35551bbeb0539743955bc6ecfefe6ba798a9bd489f73749002d7e095e",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Subtitle-Eraser-Setup-1.2.0.exe"
   },
+  "voiceclean": {
+   "saveAs": "밸류스 목소리 다듬기 설치 (1.0.0).exe",
+   "version": "2026-12-30 v1.0.0",
+   "totalSize": 129493651,
+   "sha256": "f7d7de3e854103639e0bb1a15e8cb44ff966bdcd4b780c4de543e4fd50c4c082",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Voice-Cleaner-Setup-1.0.0.exe"
+  },
   "voice": {
    "saveAs": "밸류스 말로 쓰기 설치 (1.0.0).exe",
    "version": "2026-12-30 v1.0.0",

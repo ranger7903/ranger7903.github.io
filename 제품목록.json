@@ -42,6 +42,11 @@
      "영문": "VALUES Translator"
     },
     {
+     "열쇠": "voiceclean",
+     "이름": "밸류스 목소리 다듬기",
+     "영문": "VALUES Voice Cleaner"
+    },
+    {
      "열쇠": "voice",
      "이름": "밸류스 말로 쓰기",
      "영문": "VALUES Voice Typing"

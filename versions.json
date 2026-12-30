@@ -15,6 +15,10 @@
   "version": "2.0.2",
   "page": "https://valuestools.kr/translate.html"
  },
+ "voiceclean": {
+  "version": "1.0.0",
+  "page": "https://valuestools.kr/voiceclean.html"
+ },
  "voice": {
   "version": "1.0.0",
   "page": "https://valuestools.kr/voice.html"
