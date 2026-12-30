@@ -42,6 +42,11 @@
      "영문": "VALUES Translator"
     },
     {
+     "열쇠": "homeinspect",
+     "이름": "밸류스 집 점검 보고서",
+     "영문": "VALUES Home Inspection"
+    },
+    {
      "열쇠": "lesson",
      "이름": "밸류스 레슨 수첩",
      "영문": "VALUES Lesson Book"

@@ -17,7 +17,7 @@ var VDL = (function(){
     imposer:['밸류스 쪽 앉히기','VALUES Imposer'], cctv:['밸류스 CCTV','VALUES CCTV'], translate:['밸류스 번역기','VALUES Translator'],
     player:['밸류스 플레이어','VALUES Player'], player_phone:['밸류스 플레이어 안드로이드','VALUES Player for Android'], translate_phone:['밸류스 번역기 안드로이드','VALUES Translator for Android'], player_phone_any:['밸류스 플레이어 안드로이드 (아무 전화기나)','VALUES Player for Android (any phone)'],
     subtitle:['밸류스 자막 뽑개','VALUES Subtitle Grabber'], encoder:['밸류스 인코더','VALUES Encoder'], eraser:['밸류스 자막 지우기','VALUES Subtitle Eraser'],
-    lesson:['밸류스 레슨 수첩','VALUES Lesson Book'],    label:['밸류스 라벨','VALUES Label'], photocull:['밸류스 사진 고르기','VALUES Photo Cull'], puzzlebook:['밸류스 퍼즐 책','VALUES Puzzle Book'], editor:['밸류스 영상 편집기','VALUES Video Editor']
+    homeinspect:['밸류스 집 점검 보고서','VALUES Home Inspection'], lesson:['밸류스 레슨 수첩','VALUES Lesson Book'],    label:['밸류스 라벨','VALUES Label'], photocull:['밸류스 사진 고르기','VALUES Photo Cull'], puzzlebook:['밸류스 퍼즐 책','VALUES Puzzle Book'], editor:['밸류스 영상 편집기','VALUES Video Editor']
   };
   function lang(){ return /^ko/i.test(document.documentElement.lang||'') ? 'ko' : 'en'; }
   function name(slug, f, l){
