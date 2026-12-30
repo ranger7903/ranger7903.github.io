@@ -1812,6 +1812,13 @@
    "sha256": "384413a35551bbeb0539743955bc6ecfefe6ba798a9bd489f73749002d7e095e",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Subtitle-Eraser-Setup-1.2.0.exe"
   },
+  "garage": {
+   "saveAs": "밸류스 정비소 설치 (1.0.1).exe",
+   "version": "2026-12-30 v1.0.1",
+   "totalSize": 26233289,
+   "sha256": "8f7d26e2cfc83eafbd3d49398ac7e93355d7d562cc6efcee510acbf8fc61a446",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Garage-Setup-1.0.1.exe"
+  },
   "homeinspect": {
    "saveAs": "밸류스 집 점검 보고서 설치 (1.0.1).exe",
    "version": "2026-12-30 v1.0.1",

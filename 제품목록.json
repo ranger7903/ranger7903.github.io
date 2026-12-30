@@ -42,6 +42,11 @@
      "영문": "VALUES Translator"
     },
     {
+     "열쇠": "garage",
+     "이름": "밸류스 정비소",
+     "영문": "VALUES Garage"
+    },
+    {
      "열쇠": "homeinspect",
      "이름": "밸류스 집 점검 보고서",
      "영문": "VALUES Home Inspection"
