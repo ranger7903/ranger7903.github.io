@@ -19,6 +19,10 @@
   "version": "1.0.0",
   "page": "https://valuestools.kr/voiceclean.html"
  },
+ "videotrim": {
+  "version": "1.0.1",
+  "page": "https://valuestools.kr/videotrim.html"
+ },
  "voice": {
   "version": "1.0.0",
   "page": "https://valuestools.kr/voice.html"

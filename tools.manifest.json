@@ -1819,6 +1819,13 @@
    "sha256": "f7d7de3e854103639e0bb1a15e8cb44ff966bdcd4b780c4de543e4fd50c4c082",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Voice-Cleaner-Setup-1.0.0.exe"
   },
+  "videotrim": {
+   "saveAs": "밸류스 영상 다듬기 설치 (1.0.1).exe",
+   "version": "2026-12-30 v1.0.1",
+   "totalSize": 160183954,
+   "sha256": "2a090f020bf8ecfa630f1e18a3245b3a0dd3af654465b0c86a27ef066ee38d3e",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Video-Trimmer-Setup-1.0.1.exe"
+  },
   "voice": {
    "saveAs": "밸류스 말로 쓰기 설치 (1.0.0).exe",
    "version": "2026-12-30 v1.0.0",

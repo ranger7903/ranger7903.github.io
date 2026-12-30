@@ -47,6 +47,11 @@
      "영문": "VALUES Voice Cleaner"
     },
     {
+     "열쇠": "videotrim",
+     "이름": "밸류스 영상 다듬기",
+     "영문": "VALUES Video Trimmer"
+    },
+    {
      "열쇠": "voice",
      "이름": "밸류스 말로 쓰기",
      "영문": "VALUES Voice Typing"
