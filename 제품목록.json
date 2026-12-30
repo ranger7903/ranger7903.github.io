@@ -57,6 +57,11 @@
      "영문": "VALUES Voice Typing"
     },
     {
+     "열쇠": "embroidery",
+     "이름": "밸류스 자수 도안",
+     "영문": "VALUES Embroidery Maker"
+    },
+    {
      "열쇠": "quilt",
      "이름": "밸류스 퀼트 도안",
      "영문": "VALUES Quilt Design"

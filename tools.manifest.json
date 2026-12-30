@@ -1833,6 +1833,13 @@
    "sha256": "3554a8080cd93fd6d45d5afe7476eb64c53aa3f49e176a4f4424e520b9d4124d",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Voice-Typing-Setup-1.0.0.exe"
   },
+  "embroidery": {
+   "saveAs": "밸류스 자수 도안 설치 (1.0.1).exe",
+   "version": "2026-12-30 v1.0.1",
+   "totalSize": 53862158,
+   "sha256": "965999443496fe24a7977f6cf6cc86c842e0d9fb4b95d1e9af55f4f60093c895",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Embroidery-Maker-Setup-1.0.1.exe"
+  },
   "quilt": {
    "saveAs": "밸류스 퀼트 도안 설치 (1.0.1).exe",
    "version": "2026-12-30 v1.0.1",

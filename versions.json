@@ -27,6 +27,10 @@
   "version": "1.0.0",
   "page": "https://valuestools.kr/voice.html"
  },
+ "embroidery": {
+  "version": "1.0.1",
+  "page": "https://valuestools.kr/embroidery.html"
+ },
  "quilt": {
   "version": "1.0.1",
   "page": "https://valuestools.kr/quilt.html"
