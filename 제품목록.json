@@ -42,6 +42,11 @@
      "영문": "VALUES Translator"
     },
     {
+     "열쇠": "quilt",
+     "이름": "밸류스 퀼트 도안",
+     "영문": "VALUES Quilt Design"
+    },
+    {
      "열쇠": "nutrition",
      "이름": "밸류스 영양 성분표",
      "영문": "VALUES Nutrition Label"

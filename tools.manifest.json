@@ -1812,6 +1812,13 @@
    "sha256": "384413a35551bbeb0539743955bc6ecfefe6ba798a9bd489f73749002d7e095e",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Subtitle-Eraser-Setup-1.2.0.exe"
   },
+  "quilt": {
+   "saveAs": "밸류스 퀼트 도안 설치 (1.0.1).exe",
+   "version": "2026-12-30 v1.0.1",
+   "totalSize": 25009478,
+   "sha256": "8e849d54a1f1bd5836be92d61469438baa6ed0077887dde9ea6131b8d773e9fb",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Quilt-Design-Setup-1.0.1.exe"
+  },
   "nutrition": {
    "saveAs": "밸류스 영양 성분표 설치 (1.0.1).exe",
    "version": "2026-12-30 v1.0.1",
