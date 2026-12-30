@@ -1812,6 +1812,13 @@
    "sha256": "384413a35551bbeb0539743955bc6ecfefe6ba798a9bd489f73749002d7e095e",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Subtitle-Eraser-Setup-1.2.0.exe"
   },
+  "nutrition": {
+   "saveAs": "밸류스 영양 성분표 설치 (1.0.1).exe",
+   "version": "2026-12-30 v1.0.1",
+   "totalSize": 27339492,
+   "sha256": "adce4498371c714c1e9dad510e81b6440dd2aab463fee8d6ec76055578aabfd7",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Nutrition-Label-Setup-1.0.1.exe"
+  },
   "takeoff": {
    "saveAs": "밸류스 도면 수량 설치 (1.0.1).exe",
    "version": "2026-12-30 v1.0.1",

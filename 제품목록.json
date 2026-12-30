@@ -42,6 +42,11 @@
      "영문": "VALUES Translator"
     },
     {
+     "열쇠": "nutrition",
+     "이름": "밸류스 영양 성분표",
+     "영문": "VALUES Nutrition Label"
+    },
+    {
      "열쇠": "takeoff",
      "이름": "밸류스 도면 수량",
      "영문": "VALUES Takeoff"
