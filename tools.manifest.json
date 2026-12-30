@@ -1904,11 +1904,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Puzzle-Book-Setup-1.0.0.exe"
   },
   "editor": {
-   "saveAs": "밸류스 영상 편집기 설치 (1.1.1).exe",
-   "version": "2026-12-29 v1.1.1",
-   "totalSize": 154500352,
-   "sha256": "d5b47f2aed4b799b00e98e9c607cfc665dcda7edbf28af7d6470481b74c11400",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Video-Editor-Setup-1.1.1.exe"
+   "saveAs": "밸류스 영상 편집기 설치 (1.1.2).exe",
+   "version": "2026-12-31 v1.1.2",
+   "totalSize": 154506106,
+   "sha256": "b5ea07300799dc0f2ca21e21de77a158cbdd159a9e2864be7013eca2fecf6040",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Video-Editor-Setup-1.1.2.exe"
   }
  }
 }
