@@ -1799,11 +1799,11 @@
    "parts": []
   },
   "encoder": {
-   "saveAs": "밸류스 인코더 설치 (1.1.0).exe",
-   "version": "2026-12-30 v1.1.0",
-   "totalSize": 121935976,
-   "sha256": "8ee6fe533fcc9fa9a60a6a3e76c86f7e34605a10264ec524ec8e3467151e185d",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Encoder-Setup-1.1.0.exe"
+   "saveAs": "밸류스 인코더 설치 (1.1.1).exe",
+   "version": "2026-12-31 v1.1.1",
+   "totalSize": 121971280,
+   "sha256": "385080c403efecebf1d82176fa141baeb03435be80ad6102f5373f7cfdf0390e",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Encoder-Setup-1.1.1.exe"
   },
   "eraser": {
    "saveAs": "밸류스 자막 지우기 설치 (1.2.0).exe",
