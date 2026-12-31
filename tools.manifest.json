@@ -1868,6 +1868,13 @@
    "sha256": "f64004f148cf534281aaa2ad6ba8000ecdcc0166a236692d604aa04e7f8dfb84",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-PDF-Access-Setup-1.0.1.exe"
   },
+  "flooring": {
+   "saveAs": "밸류스 바닥재 수량 설치 (1.0.1).exe",
+   "version": "2026-12-31 v1.0.1",
+   "totalSize": 58380585,
+   "sha256": "030d14c12a57f3e780557211df5e10a17a9fad713e044d7da16dced82e703553",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Flooring-Setup-1.0.1.exe"
+  },
   "embroidery": {
    "saveAs": "밸류스 자수 도안 설치 (1.0.1).exe",
    "version": "2026-12-30 v1.0.1",

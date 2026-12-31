@@ -82,6 +82,11 @@
      "영문": "VALUES PDF Access"
     },
     {
+     "열쇠": "flooring",
+     "이름": "밸류스 바닥재 수량",
+     "영문": "VALUES Flooring"
+    },
+    {
      "열쇠": "embroidery",
      "이름": "밸류스 자수 도안",
      "영문": "VALUES Embroidery Maker"
