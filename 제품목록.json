@@ -62,6 +62,11 @@
      "영문": "VALUES Table Grabber"
     },
     {
+     "열쇠": "photoenhance",
+     "이름": "밸류스 사진 화질",
+     "영문": "VALUES Photo Enhancer"
+    },
+    {
      "열쇠": "embroidery",
      "이름": "밸류스 자수 도안",
      "영문": "VALUES Embroidery Maker"
