@@ -1752,6 +1752,13 @@
    "sha256": "5f999694a765cc7719f4199f7dbca836bd78a8c89da825cad799293bba3e37b5",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Table-Grabber-Setup-1.9.0.exe"
   },
+  "paperbox": {
+   "saveAs": "밸류스 서류 보관함 설치 (1.0.0).exe",
+   "version": "2027-01-01 v1.0.0",
+   "totalSize": 104237175,
+   "sha256": "4e48009abfcc8a0a5b9d93e0103f81725a3319416d8fb4afdd3f00250c13ff93",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Paper-Box-Setup-1.0.0.exe"
+  },
   "photoenhance": {
    "saveAs": "밸류스 사진 화질 설치 (1.0.0).exe",
    "version": "2026-12-31 v1.0.0",
