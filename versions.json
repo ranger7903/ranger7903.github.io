@@ -51,6 +51,10 @@
   "version": "1.0.1",
   "page": "https://valuestools.kr/flooring.html"
  },
+ "maker": {
+  "version": "1.0.1",
+  "page": "https://valuestools.kr/maker.html"
+ },
  "embroidery": {
   "version": "1.0.1",
   "page": "https://valuestools.kr/embroidery.html"

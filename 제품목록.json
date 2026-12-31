@@ -87,6 +87,11 @@
      "영문": "VALUES Flooring"
     },
     {
+     "열쇠": "maker",
+     "이름": "밸류스 공방 장부",
+     "영문": "VALUES Maker"
+    },
+    {
      "열쇠": "embroidery",
      "이름": "밸류스 자수 도안",
      "영문": "VALUES Embroidery Maker"
