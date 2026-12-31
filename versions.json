@@ -35,6 +35,10 @@
   "version": "1.0.0",
   "page": "https://valuestools.kr/photoenhance.html"
  },
+ "consign": {
+  "version": "1.0.1",
+  "page": "https://valuestools.kr/consign.html"
+ },
  "embroidery": {
   "version": "1.0.1",
   "page": "https://valuestools.kr/embroidery.html"

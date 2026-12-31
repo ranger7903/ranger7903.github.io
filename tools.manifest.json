@@ -1847,6 +1847,13 @@
    "sha256": "1fe9d1ab4c7f3f897c20d6ac56435619e6baf6c7ef4d9d02c23c21e35214e33c",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Photo-Enhancer-Setup-1.0.0.exe"
   },
+  "consign": {
+   "saveAs": "밸류스 위탁 장부 설치 (1.0.1).exe",
+   "version": "2026-12-31 v1.0.1",
+   "totalSize": 26369636,
+   "sha256": "b44ea8fe3f45c02ea311409a5846a0646c71814e936691f16e09bf4eec6b930b",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Consignment-Setup-1.0.1.exe"
+  },
   "embroidery": {
    "saveAs": "밸류스 자수 도안 설치 (1.0.1).exe",
    "version": "2026-12-30 v1.0.1",
