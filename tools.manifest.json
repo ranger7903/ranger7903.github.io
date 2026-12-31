@@ -1833,6 +1833,13 @@
    "sha256": "3554a8080cd93fd6d45d5afe7476eb64c53aa3f49e176a4f4424e520b9d4124d",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Voice-Typing-Setup-1.0.0.exe"
   },
+  "tablegrabber": {
+   "saveAs": "밸류스 표 뽑개 설치 (1.9.0).exe",
+   "version": "2026-12-31 v1.9.0",
+   "totalSize": 50664753,
+   "sha256": "5f999694a765cc7719f4199f7dbca836bd78a8c89da825cad799293bba3e37b5",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Table-Grabber-Setup-1.9.0.exe"
+  },
   "embroidery": {
    "saveAs": "밸류스 자수 도안 설치 (1.0.1).exe",
    "version": "2026-12-30 v1.0.1",
