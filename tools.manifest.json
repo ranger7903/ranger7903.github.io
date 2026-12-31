@@ -1820,11 +1820,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Voice-Cleaner-Setup-1.0.0.exe"
   },
   "videotrim": {
-   "saveAs": "밸류스 영상 다듬기 설치 (1.0.2).exe",
-   "version": "2026-12-31 v1.0.2",
-   "totalSize": 160190417,
-   "sha256": "1cf0bc6a9fa1efef4fd38e42525052af044e1b6ae0cfeb8a7ab0105aa1348d08",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Video-Trimmer-Setup-1.0.2.exe"
+   "saveAs": "밸류스 영상 다듬기 설치 (1.0.3).exe",
+   "version": "2026-12-31 v1.0.3",
+   "totalSize": 160196876,
+   "sha256": "a71162a2f60941aa50be4f98cdfee38b0eb121635ca6b7e587bba48204ba06c5",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Video-Trimmer-Setup-1.0.3.exe"
   },
   "voice": {
    "saveAs": "밸류스 말로 쓰기 설치 (1.0.0).exe",
