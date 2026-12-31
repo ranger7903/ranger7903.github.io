@@ -97,32 +97,11 @@
    ]
   },
   "keeper": {
-   "saveAs": "밸류스 폴더지킴이 설치.exe",
-   "version": "2026-12-23 v1.3.1",
-   "totalSize": 12570912,
-   "sha256": "53c41a07af04415a05ed5be0d08ed495dec01bd29256e7be016d4889bb3ac28c",
-   "parts": [
-    {
-     "name": "dist/keeper_131.part000",
-     "size": 3700000,
-     "sha256": "58e283cf71c932dc88459cc23d921b37b46f6fb38e33816c6a3c18b67aa0dc54"
-    },
-    {
-     "name": "dist/keeper_131.part001",
-     "size": 3700000,
-     "sha256": "d9ebb2d020ee995795665287b25e11ca5d404263b604fe75809b053691c12e5b"
-    },
-    {
-     "name": "dist/keeper_131.part002",
-     "size": 3700000,
-     "sha256": "b296a54ad8ed64557100926cc9f676084226000eb8a9dc53aef81b09cb9f783a"
-    },
-    {
-     "name": "dist/keeper_131.part003",
-     "size": 1470912,
-     "sha256": "21b6d406bf8aab5857b3c0a0f4bca323e5d8f7bf90f38b49a74d9a58b63daf82"
-    }
-   ]
+   "saveAs": "밸류스 폴더지킴이 설치 (1.4.0).exe",
+   "version": "2027-01-01 v1.4.0",
+   "totalSize": 27365782,
+   "sha256": "c1b8b8d52289d6a8a990dc64070f3d5c31784201c205d0b0c392739127f9ac36",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Folder-Keeper-Setup-1.4.0.exe"
   },
   "garden": {
    "saveAs": "밸류스 책상 위 정원 설치.exe",
