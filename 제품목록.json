@@ -102,6 +102,11 @@
      "영문": "VALUES Waiver Desk"
     },
     {
+     "열쇠": "photoalbum",
+     "이름": "밸류스 사진 앨범",
+     "영문": "VALUES Photo Album"
+    },
+    {
      "열쇠": "embroidery",
      "이름": "밸류스 자수 도안",
      "영문": "VALUES Embroidery Maker"

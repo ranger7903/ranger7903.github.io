@@ -1875,6 +1875,13 @@
    "sha256": "4288d8aafe9054a2102d01a8505c11dd28fbd6c9f552af159b19caa1a8be35f5",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Waiver-Desk-Setup-1.0.0.exe"
   },
+  "photoalbum": {
+   "saveAs": "밸류스 사진 앨범 설치 (1.0.0).exe",
+   "version": "2027-01-01 v1.0.0",
+   "totalSize": 56805462,
+   "sha256": "7735dbe96310d97959605a52d7e5bf465a50f5ca440c83ab9a45cc8b14490630",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Photo-Album-Setup-1.0.0.exe"
+  },
   "embroidery": {
    "saveAs": "밸류스 자수 도안 설치 (1.0.1).exe",
    "version": "2026-12-30 v1.0.1",
