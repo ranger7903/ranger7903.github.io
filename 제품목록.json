@@ -72,6 +72,11 @@
      "영문": "VALUES Consignment"
     },
     {
+     "열쇠": "messages",
+     "이름": "밸류스 문자 인쇄",
+     "영문": "VALUES Message Print"
+    },
+    {
      "열쇠": "embroidery",
      "이름": "밸류스 자수 도안",
      "영문": "VALUES Embroidery Maker"

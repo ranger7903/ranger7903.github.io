@@ -1854,6 +1854,13 @@
    "sha256": "b44ea8fe3f45c02ea311409a5846a0646c71814e936691f16e09bf4eec6b930b",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Consignment-Setup-1.0.1.exe"
   },
+  "messages": {
+   "saveAs": "밸류스 문자 인쇄 설치 (1.0.1).exe",
+   "version": "2026-12-31 v1.0.1",
+   "totalSize": 29081386,
+   "sha256": "a6a004ad5151b7e72a8de475247a93f8c393bfd32552a544e744cdae24843a24",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Message-Print-Setup-1.0.1.exe"
+  },
   "embroidery": {
    "saveAs": "밸류스 자수 도안 설치 (1.0.1).exe",
    "version": "2026-12-30 v1.0.1",

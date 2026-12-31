@@ -39,6 +39,10 @@
   "version": "1.0.1",
   "page": "https://valuestools.kr/consign.html"
  },
+ "messages": {
+  "version": "1.0.1",
+  "page": "https://valuestools.kr/messages.html"
+ },
  "embroidery": {
   "version": "1.0.1",
   "page": "https://valuestools.kr/embroidery.html"
