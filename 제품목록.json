@@ -77,6 +77,11 @@
      "영문": "VALUES Message Print"
     },
     {
+     "열쇠": "pdfaccess",
+     "이름": "밸류스 PDF 접근성",
+     "영문": "VALUES PDF Access"
+    },
+    {
      "열쇠": "embroidery",
      "이름": "밸류스 자수 도안",
      "영문": "VALUES Embroidery Maker"

@@ -43,6 +43,10 @@
   "version": "1.0.1",
   "page": "https://valuestools.kr/messages.html"
  },
+ "pdfaccess": {
+  "version": "1.0.1",
+  "page": "https://valuestools.kr/pdfaccess.html"
+ },
  "embroidery": {
   "version": "1.0.1",
   "page": "https://valuestools.kr/embroidery.html"

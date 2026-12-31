@@ -1861,6 +1861,13 @@
    "sha256": "a6a004ad5151b7e72a8de475247a93f8c393bfd32552a544e744cdae24843a24",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Message-Print-Setup-1.0.1.exe"
   },
+  "pdfaccess": {
+   "saveAs": "밸류스 PDF 접근성 설치 (1.0.1).exe",
+   "version": "2026-12-31 v1.0.1",
+   "totalSize": 103513308,
+   "sha256": "f64004f148cf534281aaa2ad6ba8000ecdcc0166a236692d604aa04e7f8dfb84",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-PDF-Access-Setup-1.0.1.exe"
+  },
   "embroidery": {
    "saveAs": "밸류스 자수 도안 설치 (1.0.1).exe",
    "version": "2026-12-30 v1.0.1",
