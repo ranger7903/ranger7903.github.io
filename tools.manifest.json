@@ -147,47 +147,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-PDF-Mending-Kit-Setup-2.0.0.exe"
   },
   "crayon": {
-   "saveAs": "밸류스 캡처 색연필 설치.exe",
-   "version": "2026-12-23 v1.5.1",
-   "totalSize": 24737015,
-   "sha256": "d68626e5d1220c44c3071188524f5ac7ade538fcbae5e3b6271382588b9794f4",
-   "parts": [
-    {
-     "name": "dist/crayon_151.part000",
-     "size": 3700000,
-     "sha256": "efc5bfcd2ca04623020dc644c68927d76e3bf0305cf74b840e7ded1db50c42e2"
-    },
-    {
-     "name": "dist/crayon_151.part001",
-     "size": 3700000,
-     "sha256": "7e98e893fc8374dc1667e64a7158b18061b7c678f9b47c57b7181e2189c06b1d"
-    },
-    {
-     "name": "dist/crayon_151.part002",
-     "size": 3700000,
-     "sha256": "dfae14ba33a8a2331969df29a7abcceca5e94d6f75a30a67a1bc0901dc91432f"
-    },
-    {
-     "name": "dist/crayon_151.part003",
-     "size": 3700000,
-     "sha256": "30bd564d9670fd3d4032692cdc2dc840be2bb76d57560d1d636ed2d81b40f4e0"
-    },
-    {
-     "name": "dist/crayon_151.part004",
-     "size": 3700000,
-     "sha256": "702161186ae6d5a4906456b949b75e758df3ab5b9fc086b6905ab72c157635ac"
-    },
-    {
-     "name": "dist/crayon_151.part005",
-     "size": 3700000,
-     "sha256": "c86d6691441bd3013ae8eca42fb0251463085f535baf418ee216ce466a919698"
-    },
-    {
-     "name": "dist/crayon_151.part006",
-     "size": 2537015,
-     "sha256": "8187ec888c144fffa234dc8afe83989d6d2db5a3234e428735a7e9313f70faed"
-    }
-   ]
+   "saveAs": "밸류스 캡처 색연필 설치 (1.6.0).exe",
+   "version": "2027-01-01 v1.6.0",
+   "totalSize": 36058718,
+   "sha256": "889e5661cc4efb78d6b6f22da2eb322cc8660f205df5c9d0aea293f9653b5e8e",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Capture-Crayons-Setup-1.6.0.exe"
   },
   "register": {
    "saveAs": "밸류스 계산대 설치.exe",
