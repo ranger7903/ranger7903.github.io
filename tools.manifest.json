@@ -140,42 +140,11 @@
    ]
   },
   "pdfkit": {
-   "saveAs": "밸류스 PDF 반짇고리 설치.exe",
-   "version": "2026-12-23 v1.6.1",
-   "totalSize": 19868732,
-   "sha256": "7244ceebe0bdc02b2376b6bd2f205ef79846cabfa6214c6cf741838015081512",
-   "parts": [
-    {
-     "name": "dist/pdfkit_161.part000",
-     "size": 3700000,
-     "sha256": "3d326d85833d10e3ea39a6e42185fecbbcc03824e9064546676251fa30b59322"
-    },
-    {
-     "name": "dist/pdfkit_161.part001",
-     "size": 3700000,
-     "sha256": "4d0aea9404a235bb7f8149446a075d300d507779ac721df9ef485d3271b12840"
-    },
-    {
-     "name": "dist/pdfkit_161.part002",
-     "size": 3700000,
-     "sha256": "580acf569e2f36fed2a91f39efa582a121459ca60653b7a3d32310d02aee3cb4"
-    },
-    {
-     "name": "dist/pdfkit_161.part003",
-     "size": 3700000,
-     "sha256": "8b34749507b7735af8251ad01fd4209dd2479025cc60850bfb8f216cb82f90d8"
-    },
-    {
-     "name": "dist/pdfkit_161.part004",
-     "size": 3700000,
-     "sha256": "17ea332752f304b96db0c6b37fd6ea92a03b7eb00a1129e28fd8d2ab8ccd38b8"
-    },
-    {
-     "name": "dist/pdfkit_161.part005",
-     "size": 1368732,
-     "sha256": "3a81cc1a558b0f10d09a00aaa5f483c142df7ca317f8c3fb383e37237a94d11f"
-    }
-   ]
+   "saveAs": "밸류스 PDF 반짇고리 설치 (2.0.0).exe",
+   "version": "2027-01-01 v2.0.0",
+   "totalSize": 38360571,
+   "sha256": "818a9311f0ee104e3bc122d4ac8d276821c0a00cbcb597286b884b063429c0dc",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-PDF-Mending-Kit-Setup-2.0.0.exe"
   },
   "crayon": {
    "saveAs": "밸류스 캡처 색연필 설치.exe",
