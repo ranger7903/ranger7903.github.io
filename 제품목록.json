@@ -97,6 +97,11 @@
      "영문": "VALUES Mail Archive"
     },
     {
+     "열쇠": "waiverdesk",
+     "이름": "밸류스 동의서 받기",
+     "영문": "VALUES Waiver Desk"
+    },
+    {
      "열쇠": "embroidery",
      "이름": "밸류스 자수 도안",
      "영문": "VALUES Embroidery Maker"

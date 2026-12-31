@@ -1889,6 +1889,13 @@
    "sha256": "fa2b7c7622d49984808ec9c4251bb809d6a4ec3abfade37e49418f79271f4e8b",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Mail-Archive-Setup-1.0.0.exe"
   },
+  "waiverdesk": {
+   "saveAs": "밸류스 동의서 받기 설치 (1.0.0).exe",
+   "version": "2027-01-01 v1.0.0",
+   "totalSize": 29721131,
+   "sha256": "4288d8aafe9054a2102d01a8505c11dd28fbd6c9f552af159b19caa1a8be35f5",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Waiver-Desk-Setup-1.0.0.exe"
+  },
   "embroidery": {
    "saveAs": "밸류스 자수 도안 설치 (1.0.1).exe",
    "version": "2026-12-30 v1.0.1",
