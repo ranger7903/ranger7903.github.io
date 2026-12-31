@@ -1882,6 +1882,13 @@
    "sha256": "a88eca1163c3d07254f2a5647ba6f334ca358794fc2a123f204a572058f7e45e",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Maker-Setup-1.0.1.exe"
   },
+  "mailarchive": {
+   "saveAs": "밸류스 메일 보관함 설치 (1.0.0).exe",
+   "version": "2027-01-01 v1.0.0",
+   "totalSize": 29435667,
+   "sha256": "fa2b7c7622d49984808ec9c4251bb809d6a4ec3abfade37e49418f79271f4e8b",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Mail-Archive-Setup-1.0.0.exe"
+  },
   "embroidery": {
    "saveAs": "밸류스 자수 도안 설치 (1.0.1).exe",
    "version": "2026-12-30 v1.0.1",

@@ -92,6 +92,11 @@
      "영문": "VALUES Maker"
     },
     {
+     "열쇠": "mailarchive",
+     "이름": "밸류스 메일 보관함",
+     "영문": "VALUES Mail Archive"
+    },
+    {
      "열쇠": "embroidery",
      "이름": "밸류스 자수 도안",
      "영문": "VALUES Embroidery Maker"

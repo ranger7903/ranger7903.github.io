@@ -55,6 +55,10 @@
   "version": "1.0.1",
   "page": "https://valuestools.kr/maker.html"
  },
+ "mailarchive": {
+  "version": "1.0.0",
+  "page": "https://valuestools.kr/mailarchive.html"
+ },
  "embroidery": {
   "version": "1.0.1",
   "page": "https://valuestools.kr/embroidery.html"
