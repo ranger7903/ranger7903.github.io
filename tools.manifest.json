@@ -1457,11 +1457,11 @@
    ]
   },
   "imposer": {
-   "saveAs": "VALUES Imposer Setup (1.0.3).exe",
-   "version": "2027-01-01 v1.0.3",
-   "totalSize": 36379040,
-   "sha256": "0b7229e6fb07ea85cedaacb5156f8c4f68a6cdce0c0732e4e4d8cafd1ee97f5f",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Imposer-Setup-1.0.3.exe"
+   "saveAs": "VALUES Imposer Setup (1.0.4).exe",
+   "version": "2027-01-01 v1.0.4",
+   "totalSize": 36392493,
+   "sha256": "50a723b0689911e00695348f1d7fa7c7421181d5432c6545c86df713ab754154",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Imposer-Setup-1.0.4.exe"
   },
   "cctv": {
    "saveAs": "VALUES CCTV Setup (1.0.0).exe",
