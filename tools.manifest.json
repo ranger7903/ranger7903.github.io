@@ -1837,11 +1837,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Embroidery-Maker-Setup-1.0.1.exe"
   },
   "quilt": {
-   "saveAs": "밸류스 퀼트 도안 설치 (1.0.1).exe",
-   "version": "2026-12-30 v1.0.1",
-   "totalSize": 25009478,
-   "sha256": "8e849d54a1f1bd5836be92d61469438baa6ed0077887dde9ea6131b8d773e9fb",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Quilt-Design-Setup-1.0.1.exe"
+   "saveAs": "밸류스 퀼트 도안 설치 (1.0.2).exe",
+   "version": "2027-01-01 v1.0.2",
+   "totalSize": 25014948,
+   "sha256": "6783e4c880328cacafd895c571d93c53386cb340fe1abd77ac15fd50ec691243",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Quilt-Design-Setup-1.0.2.exe"
   },
   "nutrition": {
    "saveAs": "밸류스 영양 성분표 설치 (1.0.1).exe",
