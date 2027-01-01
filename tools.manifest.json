@@ -1781,11 +1781,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Message-Print-Setup-1.0.1.exe"
   },
   "pdfaccess": {
-   "saveAs": "밸류스 PDF 접근성 설치 (1.0.1).exe",
-   "version": "2026-12-31 v1.0.1",
-   "totalSize": 103513308,
-   "sha256": "f64004f148cf534281aaa2ad6ba8000ecdcc0166a236692d604aa04e7f8dfb84",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-PDF-Access-Setup-1.0.1.exe"
+   "saveAs": "밸류스 PDF 접근성 설치 (1.0.2).exe",
+   "version": "2027-01-01 v1.0.2",
+   "totalSize": 103518798,
+   "sha256": "ceebb935fa316a8e50fe96f444a5217c966102a6f3fc2375ef7d005bf26d0461",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES.PDF.Access.Setup.1.0.2.exe"
   },
   "flooring": {
    "saveAs": "밸류스 바닥재 수량 설치 (1.0.1).exe",
