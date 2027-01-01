@@ -1809,11 +1809,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Maker-Setup-1.0.1.exe"
   },
   "mailarchive": {
-   "saveAs": "밸류스 메일 보관함 설치 (1.0.1).exe",
-   "version": "2027-01-01 v1.0.1",
-   "totalSize": 29443679,
-   "sha256": "097acb20a7eda53b5004af25c6d7bf92c4e4b0b1602247df676d33e39b3a6c27",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES.Mail.Archive.Setup.1.0.1.exe"
+   "saveAs": "밸류스 메일 보관함 설치 (1.0.2).exe",
+   "version": "2027-01-01 v1.0.2",
+   "totalSize": 29449587,
+   "sha256": "91f7ec2fbaace6671223761bb0ad30da6e698f6df451787135b61b5a38a332cd",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Mail-Archive-Setup-1.0.2.exe"
   },
   "waiverdesk": {
    "saveAs": "밸류스 동의서 받기 설치 (1.0.0).exe",
