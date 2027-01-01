@@ -140,11 +140,11 @@
    ]
   },
   "pdfkit": {
-   "saveAs": "밸류스 PDF 반짇고리 설치 (2.0.0).exe",
-   "version": "2027-01-01 v2.0.0",
-   "totalSize": 38360571,
-   "sha256": "818a9311f0ee104e3bc122d4ac8d276821c0a00cbcb597286b884b063429c0dc",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-PDF-Mending-Kit-Setup-2.0.0.exe"
+   "saveAs": "밸류스 PDF 반짇고리 설치 (2.0.1).exe",
+   "version": "2027-01-01 v2.0.1",
+   "totalSize": 38358104,
+   "sha256": "03cbf27595c1a3367d142caeace8065d0dd604f8f52154594599a86c42a6c69e",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-PDF-Mending-Kit-Setup-2.0.1.exe"
   },
   "crayon": {
    "saveAs": "밸류스 캡처 색연필 설치 (1.6.0).exe",
