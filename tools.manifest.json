@@ -1746,11 +1746,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Voice-Typing-Setup-1.0.0.exe"
   },
   "tablegrabber": {
-   "saveAs": "밸류스 표 뽑개 설치 (1.9.0).exe",
-   "version": "2026-12-31 v1.9.0",
-   "totalSize": 50664753,
-   "sha256": "5f999694a765cc7719f4199f7dbca836bd78a8c89da825cad799293bba3e37b5",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Table-Grabber-Setup-1.9.0.exe"
+   "saveAs": "밸류스 표 뽑개 설치 (1.9.1).exe",
+   "version": "2027-01-01 v1.9.1",
+   "totalSize": 50669937,
+   "sha256": "9b0271f11ef30b34419b2a5b957b9c5e32f01aeafbc9473b288946caa50f24b5",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Table-Grabber-Setup-1.9.1.exe"
   },
   "undobox": {
    "saveAs": "밸류스 되돌리기 상자 설치 (1.0.0).exe",
