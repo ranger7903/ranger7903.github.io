@@ -1347,11 +1347,11 @@
    ]
   },
   "stampcut": {
-   "saveAs": "VALUES Stamp Cutter Setup (1.1.4).exe",
-   "version": "2026-12-29 v1.1.4",
-   "totalSize": 55391471,
-   "sha256": "74d6c6d66bb7b9e46579de25bc185aa62b5e0096d38771d718fe253a1fdb6b8a",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Stamp-Cutter-Setup-1.1.4.exe"
+   "saveAs": "VALUES Stamp Cutter Setup (1.1.5).exe",
+   "version": "2027-01-01 v1.1.5",
+   "totalSize": 55345349,
+   "sha256": "1aab5e9124db149f429ad7485e430ad7306cc7256f56b5732bcf30080bb2d472",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Stamp-Cutter-Setup-1.1.5.exe"
   },
   "scanlike": {
    "saveAs": "VALUES-ScanLike-Setup-1.0.1.exe",
