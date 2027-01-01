@@ -1802,11 +1802,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Flooring-Setup-1.0.1.exe"
   },
   "maker": {
-   "saveAs": "밸류스 공방 장부 설치 (1.0.1).exe",
-   "version": "2026-12-31 v1.0.1",
-   "totalSize": 26205739,
-   "sha256": "a88eca1163c3d07254f2a5647ba6f334ca358794fc2a123f204a572058f7e45e",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Maker-Setup-1.0.1.exe"
+   "saveAs": "밸류스 공방 장부 설치 (1.1.0).exe",
+   "version": "2027-01-01 v1.1.0",
+   "totalSize": 26254547,
+   "sha256": "928649ec211e25e7fbb3c6d0ed2267edd8414041325e82e46e715ddbc3cfc984",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Maker-Setup-1.1.0.exe"
   },
   "mailarchive": {
    "saveAs": "밸류스 메일 보관함 설치 (1.0.2).exe",
