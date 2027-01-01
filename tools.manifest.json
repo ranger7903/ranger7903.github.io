@@ -1752,6 +1752,13 @@
    "sha256": "5f999694a765cc7719f4199f7dbca836bd78a8c89da825cad799293bba3e37b5",
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Table-Grabber-Setup-1.9.0.exe"
   },
+  "undobox": {
+   "saveAs": "밸류스 되돌리기 상자 설치 (1.0.0).exe",
+   "version": "2027-01-01 v1.0.0",
+   "totalSize": 25116961,
+   "sha256": "bea09f2e929ac71d890be729e200d144c19d49f213a139059303fca212e10e15",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Undo-Box-Setup-1.0.0.exe"
+  },
   "paperbox": {
    "saveAs": "밸류스 서류 보관함 설치 (1.0.1).exe",
    "version": "2027-01-01 v1.0.1",

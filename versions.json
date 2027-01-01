@@ -31,6 +31,10 @@
   "version": "1.9.0",
   "page": "https://valuestools.kr/tablegrabber.html"
  },
+ "undobox": {
+  "version": "1.0.0",
+  "page": "https://valuestools.kr/undobox.html"
+ },
  "paperbox": {
   "version": "1.0.1",
   "page": "https://valuestools.kr/paperbox.html"

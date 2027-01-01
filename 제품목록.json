@@ -62,6 +62,11 @@
      "영문": "VALUES Table Grabber"
     },
     {
+     "열쇠": "undobox",
+     "이름": "밸류스 되돌리기 상자",
+     "영문": "VALUES Undo Box"
+    },
+    {
      "열쇠": "paperbox",
      "이름": "밸류스 서류 보관함",
      "영문": "VALUES Paper Box"
