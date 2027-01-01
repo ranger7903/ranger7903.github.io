@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>수제 비누 하나, 정말 얼마가 들까요? · 밸류스</title>
+<meta name="description" content="수제 비누 한 개의 진짜 원가를 셈하는 법. 재료비, 재료 배송비, 못 파는 것, 포장, 내 품값, 수수료까지 예시로 따라 하고 계산기에 내 숫자를 넣어 보세요.">
+<link rel="canonical" href="https://valuestools.kr/soap-cost-guide.html">
+<link rel="alternate" hreflang="en" href="https://valuestools.kr/soap-cost-guide-en.html">
+<link rel="alternate" hreflang="ko" href="https://valuestools.kr/soap-cost-guide.html">
+<meta property="og:title" content="수제 비누 하나, 정말 얼마가 들까요?">
+<meta property="og:description" content="수제 비누 한 개의 진짜 원가를 셈하는 법. 재료비, 재료 배송비, 못 파는 것, 포장, 내 품값, 수수료까지 예시로 따라 하고 계산기에 내 숫자를 넣어 보세요.">
+<meta property="og:image" content="https://valuestools.kr/og.png">
+<meta property="og:url" content="https://valuestools.kr/soap-cost-guide.html">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gothic+A1:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FDF3E7; --cream-2:#FFFBF3; --cream-3:#F5E8D6;
+  --line:#EAD9BE; --ink:#3D3226; --ink-2:#7A6A52; --ink-3:#A8927A;
+  --terra:#D97757; --terra-soft:#FBE4D3; --sage:#8CAA7E;
+  --shadow:0 2px 4px rgba(80,60,30,.05), 0 18px 46px -30px rgba(80,60,30,.5);
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --cream:#1C1712; --cream-2:#241E17; --cream-3:#2D251C;
+  --line:#40342A; --ink:#F2E9DA; --ink-2:#C4B49F; --ink-3:#91826D;
+  --terra:#E89574; --terra-soft:#3A2721; --sage:#9CBB8F;
+  --shadow:0 2px 4px rgba(0,0,0,.5), 0 18px 46px -30px rgba(0,0,0,.95);
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);
+  font-family:"Gothic A1","Malgun Gothic",sans-serif;font-size:16.5px;line-height:1.85;word-break:keep-all}
+.shell{max-width:760px;margin:0 auto;padding:0 16px}
+a{color:var(--terra)}
+header.top{border-bottom:1px solid var(--line);background:var(--cream-2)}
+header.top .shell{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700}
+.stamp{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:7px;
+  background:var(--terra);color:#fff;font-family:"Gowun Batang",serif}
+header.top nav a{margin-left:14px;font-size:14px;text-decoration:none}
+h1{font-family:"Gowun Batang",serif;font-size:31px;line-height:1.35;margin:32px 0 8px}
+h2{font-family:"Gowun Batang",serif;font-size:22px;margin:38px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:17px;margin:22px 0 4px}
+p{margin:10px 0}
+ul,ol{margin:10px 0 10px 4px;padding-left:20px}
+li{margin:5px 0}
+.lede{font-size:17.5px;color:var(--ink-2)}
+.card{background:var(--cream-2);border:1px solid var(--line);border-radius:14px;
+  padding:16px 20px;margin:16px 0;box-shadow:var(--shadow)}
+.warm{background:var(--terra-soft);border-color:var(--terra)}
+.ex{font-family:"Malgun Gothic","Gothic A1",monospace;background:var(--cream-3);
+  border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0;
+  font-size:15.5px;line-height:1.9;white-space:pre-wrap}
+.ex b{color:var(--terra)}
+.no{color:#B04A2E;font-weight:700}
+.yes{color:#4A7A3C;font-weight:700}
+.small{font-size:14px;color:var(--ink-2)}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15.5px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--cream-3)}
+.tool{background:var(--cream-2);border:1px solid var(--line);border-left:4px solid var(--terra);
+  border-radius:12px;padding:16px 20px;margin:28px 0 10px}
+.btn{display:inline-block;padding:11px 20px;border-radius:12px;background:var(--terra);
+  color:#fff;text-decoration:none;font-weight:600;margin-top:8px}
+footer{margin:48px 0 40px;font-size:13.5px;color:var(--ink-2);text-align:center}
+</style>
+<link rel="stylesheet" href="look-in.css?v=1">
+<style>
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px}
+.calc label{display:block;font-size:14px;line-height:1.5}
+.calc input{width:100%;min-height:44px;margin-top:4px;padding:8px 10px;font-size:16px;border:1px solid var(--ink-3);border-radius:10px;background:var(--cream-2);color:var(--ink)}
+#out{margin-top:16px;font-size:17px;line-height:1.8}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:520px){.calc{grid-template-columns:1fr}}
+</style>
+</head><body>
+
+<header class="top"><div class="shell">
+  <a class="brand" href="index.html"><span class="stamp">値</span>밸류스</a>
+  <nav style="margin-left:auto">
+    <a href="index.html">도구 선반</a>
+    <a href="free.html">공짜로 드리는 것</a>
+    <a href="%EA%B8%B0%EA%B4%80%EA%B5%AC%EB%A7%A4.html">학교·기관 구매</a>
+  </nav>
+</div></header>
+
+<main class="shell">
+
+<h1>🧼 수제 비누 하나, 정말 얼마가 들까요?</h1>
+
+<p class="lede">재료비를 개수로 나누고 끝내는 분이 많습니다. 아래 예시라면 <b>2,000원</b>이 나옵니다. 그런데 진짜 원가는 <b>5,156원</b>이고, 여기에 파는 곳 수수료가 또 붙습니다. 나머지 3,156원이 어디서 나왔는지, 내 물건은 얼마인지 차례대로 셈해 봅니다. 양초, 쿠키, 귀걸이도 셈하는 법은 같습니다.</p>
+
+<h2>예시로 쓸 비누 한 판</h2>
+<p>한 번 만들면 10개가 나옵니다. 숫자는 셈하기 쉽게 정한 예시이니, 내 숫자로 바꿔 보세요.</p>
+<table><tr><th>들어가는 것</th><th class=n>얼마</th></tr>
+<tr><td>기름·가성소다·향</td><td class=n>한 판에 20,000원</td></tr>
+<tr><td>그 재료를 살 때 낸 배송비</td><td class=n>3,000원</td></tr>
+<tr><td>팔 수 있는 개수</td><td class=n>10개 중 9개</td></tr>
+<tr><td>라벨과 상자</td><td class=n>하나에 600원</td></tr>
+<tr><td>만들고 자르고 포장한 시간</td><td class=n>1시간 30분</td></tr>
+<tr><td>내 시급</td><td class=n>12,000원</td></tr></table>
+
+<h2>1. 재료 배송비를 더합니다</h2>
+<p>재료값만 적고 배송비를 잊기 쉽습니다. 다른 재료와 함께 샀다면 값에 맞춰 나눠 담으세요.</p>
+<div class="ex">20,000원 + 3,000원 = <b>23,000원</b></div>
+
+<h2>2. 팔 수 있는 개수로 나눕니다</h2>
+<p>하나는 금이 갔거나 써 보는 데 썼습니다. 그래도 기름은 들었습니다. 10이 아니라 9로 나눕니다.</p>
+<div class="ex">23,000원 ÷ 9 = <b>2,556원</b></div>
+
+<h2>3. 라벨과 상자를 더합니다</h2>
+<div class="ex">2,556원 + 600원 = <b>3,156원</b></div>
+
+<h2>4. 내 품값을 넣습니다</h2>
+<p>가장 많이 빠뜨리는 것입니다. 손을 움직인 시간만 셉니다. 선반에서 말리는 몇 주는 빼고, 포장하고 라벨 붙이는 시간은 넣습니다.</p>
+<div class="ex">1.5시간 × 12,000원 = 18,000원
+18,000원 ÷ 9 = <b>2,000원</b>
+3,156원 + 2,000원 = <b>5,156원</b></div>
+
+<h2>5. 파는 곳 수수료를 뺍니다</h2>
+<p>9,000원에 팔고 수수료가 6%라고 해 봅니다. 수수료는 파는 곳과 결제 방법마다 다르니 내 가게의 정산 화면에서 확인하세요. 손님이 낸 배송비에도 수수료를 떼는 곳이 있습니다.</p>
+<div class="ex">9,000원 − 5,156원 − 540원 = <b>3,304원</b> 남음</div>
+<p>내 품값 2,000원은 이미 챙긴 뒤입니다. 3,304원은 새 틀을 사고, 안 팔리는 달을 버티고, 실수를 메우는 데 쓸 가게의 몫입니다. 세금은 아직 빼지 않았습니다.</p>
+
+<h2>내 숫자로 해 보기</h2>
+<p class="small">적으신 숫자는 이 화면 밖으로 나가지 않습니다.</p>
+<div class="card"><div class="calc">
+<label for="c-mat">한 판 재료비 (원)<input id="c-mat" type="number" inputmode="decimal" min="0" step="any" value="20000"></label>
+<label for="c-ship">재료 살 때 배송비 (원)<input id="c-ship" type="number" inputmode="decimal" min="0" step="any" value="3000"></label>
+<label for="c-sell">그중 팔 수 있는 개수<input id="c-sell" type="number" inputmode="decimal" min="0" step="any" value="9"></label>
+<label for="c-pack">하나에 드는 라벨·상자 (원)<input id="c-pack" type="number" inputmode="decimal" min="0" step="any" value="600"></label>
+<label for="c-hrs">손으로 일한 시간<input id="c-hrs" type="number" inputmode="decimal" min="0" step="any" value="1.5"></label>
+<label for="c-pay">내 시급 (원)<input id="c-pay" type="number" inputmode="decimal" min="0" step="any" value="12000"></label>
+<label for="c-price">파는 값 (원)<input id="c-price" type="number" inputmode="decimal" min="0" step="any" value="9000"></label>
+<label for="c-post">수수료가 붙는 배송비 (원, 없으면 0)<input id="c-post" type="number" inputmode="decimal" min="0" step="any" value="0"></label>
+<label for="c-pct">파는 곳 수수료 (%)<input id="c-pct" type="number" inputmode="decimal" min="0" step="any" value="6"></label>
+<label for="c-fix">한 건마다 떼는 돈 (원, 없으면 0)<input id="c-fix" type="number" inputmode="decimal" min="0" step="any" value="0"></label>
+</div><div id="out" aria-live="polite"></div></div>
+
+<h2>남는 돈이 너무 적다면</h2>
+<ul>
+<li><b>여러 개를 묶어 팝니다.</b> 상자 하나에 두 개를 담으면 포장값과 포장하는 시간이 줄어듭니다.</li>
+<li><b>한 번에 더 많이 만듭니다.</b> 재료 재기와 설거지는 10개든 20개든 걸리는 시간이 비슷합니다.</li>
+<li><b>남길 돈을 먼저 정하고 값을 매깁니다.</b> 이 예시에서 하나에 4,000원을 남기려면 9,740원쯤 받아야 합니다.</li>
+<li><b>가장 큰 것부터 봅니다.</b> 여기서는 재료 다음으로 내 시간이 큽니다. 싼 상자를 찾는 것보다 시간을 줄이는 쪽이 낫습니다.</li>
+</ul>
+
+<h2>언제 다시 셈할까요</h2>
+<p>재료값이 바뀌었을 때, 만드는 법을 바꿨을 때, 수수료가 바뀌었을 때 다시 하세요. 봄에 셈한 원가는 연말에는 많이 달라져 있을 수 있습니다.</p>
+
+<div class="tool"><b>매번 손으로 하기 번거로우시면</b>
+<p>밸류스 공방 장부는 재료와 만드는 법, 만든 것을 내 윈도우 PC에 적어 둡니다. 새 영수증을 적으면 제품마다 원가를 다시 셈합니다. 장부 적기는 개수 제한 없이 무료입니다.</p>
+<a class="btn" href="maker.html">공방 장부 보기</a></div>
+
+<p class="small" style="margin-top:26px">이 글의 숫자는 모두 예시이며, 얼마에 팔라는 조언이 아닙니다. 비누처럼 몸에 쓰는 것과 먹는 것은 팔기 전에 등록이나 신고가 필요할 수 있으니 식품의약품안전처나 시·군·구청에 먼저 확인하세요.</p>
+
+<p class="small" style="margin-top:34px">
+밸류스는 사무실 일을 덜어 주는 도구를 만드는 작은 상점입니다 ·
+<a href="index.html">도구 선반 보기</a> ·
+<a href="free.html">공짜로 드리는 것</a> ·
+<a href="%EC%82%AC%EC%97%85%EC%9E%90%EC%A0%95%EB%B3%B4.html">사업자정보</a>
+</p>
+
+</main>
+<footer>© 밸류스 · valuestools.kr</footer>
+<script src="세기.js" defer></script>
+<script>
+(function(){var D={"loc": "ko-KR", "dp": 0, "pre": "", "post": "원", "need": "팔 수 있는 개수를 적어 주세요.", "a": "하나의 원가:", "b": "수수료:", "c": "하나 팔면 남는 돈:", "loss": "이 값이면 팔 때마다 손해예요."};function v(k){var n=parseFloat(document.getElementById('c-'+k).value);return n>0?n:0}
+function m(x){var s=Math.abs(x).toLocaleString(D.loc,{minimumFractionDigits:D.dp,maximumFractionDigits:D.dp});return (x<0&&+Math.abs(x).toFixed(D.dp)>0?'-':'')+D.pre+s+D.post}
+function go(){var o=document.getElementById('out'),q=v('sell');if(!q){o.textContent=D.need;return}
+var c=(v('mat')+v('ship')+v('hrs')*v('pay'))/q+v('pack'),f=v('fix')+(v('price')+v('post'))*v('pct')/100,l=v('price')-c-f;
+o.replaceChildren();[[D.a,c],[D.b,f],[D.c,l]].forEach(function(r,i){var p=document.createElement(i==2?'b':'div');p.textContent=r[0]+' '+m(r[1]);o.appendChild(p)});
+if(l<0){var w=document.createElement('div');w.textContent=D.loss;o.appendChild(w)}}
+document.querySelectorAll('.calc input').forEach(function(e){e.addEventListener('input',go)});go()})();
+</script>
+</body></html>

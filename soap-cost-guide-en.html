@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What does one bar of handmade soap really cost? · VALUES</title>
+<meta name="description" content="Work out what one handmade bar of soap really costs: materials, shipping on supplies, bars you cannot sell, your time and Etsy fees. Worked example and a free calculator.">
+<link rel="canonical" href="https://valuestools.kr/soap-cost-guide-en.html">
+<link rel="alternate" hreflang="en" href="https://valuestools.kr/soap-cost-guide-en.html">
+<link rel="alternate" hreflang="ko" href="https://valuestools.kr/soap-cost-guide.html">
+<meta property="og:title" content="What does one bar of handmade soap really cost?">
+<meta property="og:description" content="Work out what one handmade bar of soap really costs: materials, shipping on supplies, bars you cannot sell, your time and Etsy fees. Worked example and a free calculator.">
+<meta property="og:image" content="https://valuestools.kr/og-en.png">
+<meta property="og:url" content="https://valuestools.kr/soap-cost-guide-en.html">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gothic+A1:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FDF3E7; --cream-2:#FFFBF3; --cream-3:#F5E8D6;
+  --line:#EAD9BE; --ink:#3D3226; --ink-2:#7A6A52; --ink-3:#A8927A;
+  --terra:#D97757; --terra-soft:#FBE4D3; --sage:#8CAA7E;
+  --shadow:0 2px 4px rgba(80,60,30,.05), 0 18px 46px -30px rgba(80,60,30,.5);
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --cream:#1C1712; --cream-2:#241E17; --cream-3:#2D251C;
+  --line:#40342A; --ink:#F2E9DA; --ink-2:#C4B49F; --ink-3:#91826D;
+  --terra:#E89574; --terra-soft:#3A2721; --sage:#9CBB8F;
+  --shadow:0 2px 4px rgba(0,0,0,.5), 0 18px 46px -30px rgba(0,0,0,.95);
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);
+  font-family:"Gothic A1","Segoe UI",system-ui,sans-serif;font-size:16.5px;line-height:1.85;overflow-wrap:break-word}
+.shell{max-width:760px;margin:0 auto;padding:0 16px}
+a{color:var(--terra)}
+header.top{border-bottom:1px solid var(--line);background:var(--cream-2)}
+header.top .shell{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700}
+.stamp{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:7px;
+  background:var(--terra);color:#fff;font-family:"Gowun Batang",serif}
+header.top nav a{margin-left:14px;font-size:14px;text-decoration:none}
+h1{font-family:"Gowun Batang",serif;font-size:31px;line-height:1.35;margin:32px 0 8px}
+h2{font-family:"Gowun Batang",serif;font-size:22px;margin:38px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--line)}
+h3{font-size:17px;margin:22px 0 4px}
+p{margin:10px 0}
+ul,ol{margin:10px 0 10px 4px;padding-left:20px}
+li{margin:5px 0}
+.lede{font-size:17.5px;color:var(--ink-2)}
+.card{background:var(--cream-2);border:1px solid var(--line);border-radius:14px;
+  padding:16px 20px;margin:16px 0;box-shadow:var(--shadow)}
+.warm{background:var(--terra-soft);border-color:var(--terra)}
+.ex{font-family:"Malgun Gothic","Gothic A1",monospace;background:var(--cream-3);
+  border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0;
+  font-size:15.5px;line-height:1.9;white-space:pre-wrap}
+.ex b{color:var(--terra)}
+.no{color:#B04A2E;font-weight:700}
+.yes{color:#4A7A3C;font-weight:700}
+.small{font-size:14px;color:var(--ink-2)}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15.5px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--cream-3)}
+.tool{background:var(--cream-2);border:1px solid var(--line);border-left:4px solid var(--terra);
+  border-radius:12px;padding:16px 20px;margin:28px 0 10px}
+.btn{display:inline-block;padding:11px 20px;border-radius:12px;background:var(--terra);
+  color:#fff;text-decoration:none;font-weight:600;margin-top:8px}
+footer{margin:48px 0 40px;font-size:13.5px;color:var(--ink-2);text-align:center}
+</style>
+<link rel="stylesheet" href="look-in.css?v=1">
+<style>
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px}
+.calc label{display:block;font-size:14px;line-height:1.5}
+.calc input{width:100%;min-height:44px;margin-top:4px;padding:8px 10px;font-size:16px;border:1px solid var(--ink-3);border-radius:10px;background:var(--cream-2);color:var(--ink)}
+#out{margin-top:16px;font-size:17px;line-height:1.8}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:520px){.calc{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="shell">
+  <a class="brand" href="en.html"><span class="stamp">値</span>VALUES</a>
+  <nav style="margin-left:auto">
+    <a href="en.html">Tools</a>
+    <a href="books.html">Books</a>
+    <a href="free-en.html">Free downloads</a>
+  </nav>
+</div></header>
+
+<main class="shell">
+
+<h1>🧼 What does one bar of handmade soap really cost?</h1>
+
+<p class="lede">Many makers divide the oils by the number of bars and stop there. In our example that gives <b>$1.50</b>. The real cost is <b>$4.78</b>, and that is before selling fees. Here is where the other $3.28 comes from, and how to work out your own number. It works the same way for candles, cookies and earrings.</p>
+
+<h2>Our example batch</h2>
+<p>One batch makes 10 bars. The prices are made up to keep the math easy, so put in your own.</p>
+<table><tr><th>What goes in</th><th class=n>Amount</th></tr>
+<tr><td>Oils, lye and fragrance</td><td class=n>$15.00 for the batch</td></tr>
+<tr><td>Shipping on those supplies</td><td class=n>$1.50</td></tr>
+<tr><td>Bars you can sell</td><td class=n>9 of 10</td></tr>
+<tr><td>Label and box</td><td class=n>$0.45 a bar</td></tr>
+<tr><td>Your time, from mixing to labeling</td><td class=n>1.5 hours</td></tr>
+<tr><td>What you pay yourself</td><td class=n>$15 an hour</td></tr></table>
+
+<h2>Step 1: add the shipping you paid</h2>
+<p>Say your whole supply order was $120 and shipping was $12. That is 10%. So $15.00 of materials from that order really cost <b>$16.50</b>.</p>
+
+<h2>Step 2: divide by the bars you can sell</h2>
+<p>One bar cracked, or became the tester. It still used up oil. Divide by 9, not 10.</p>
+<div class="ex">$16.50 ÷ 9 = <b>$1.83</b> a bar</div>
+
+<h2>Step 3: add the label and box</h2>
+<div class="ex">$1.83 + $0.45 = <b>$2.28</b> a bar</div>
+
+<h2>Step 4: pay yourself</h2>
+<p>This is the one most people skip. Count the hands-on time only. Weeks of curing on a shelf are not work, but wrapping and labeling are.</p>
+<div class="ex">1.5 hours × $15 = $22.50
+$22.50 ÷ 9 = <b>$2.50</b> a bar
+$2.28 + $2.50 = <b>$4.78</b> a bar</div>
+
+<h2>Step 5: take off the selling fees</h2>
+<p>Suppose you sell it on Etsy for $8 and the buyer pays $5 for shipping, which just covers your postage and mailer. For a seller with a US bank account:</p>
+<table><tr><th>Fee</th><th class=n>One bar</th></tr>
+<tr><td>Listing fee</td><td class=n>$0.20</td></tr>
+<tr><td>Transaction fee, 6.5% of $13</td><td class=n>$0.85</td></tr>
+<tr><td>Payment processing, 3% of $13 + $0.25</td><td class=n>$0.64</td></tr>
+<tr><td><b>Total fees</b></td><td class=n><b>$1.69</b></td></tr></table>
+
+<p>The percentages are taken from the shipping too, not only from the price of the soap. Payment processing is also charged on any sales tax, so the real fee can be a few cents higher. If the sale came from an Offsite Ad, another 12% or 15% comes off.</p>
+<div class="ex">$8.00 − $4.78 − $1.69 = <b>$1.53</b> left</div>
+<p>You have already paid yourself $2.50 for the time. The $1.53 is what the business keeps for new molds, slow months and mistakes.</p>
+
+<h2>Try it with your own numbers</h2>
+<p class="small">Nothing you type leaves this page. The fee boxes start with the US Etsy numbers above. For a craft fair, put in your card reader’s fee and set shipping to 0.</p>
+<div class="card"><div class="calc">
+<label for="c-mat">Materials for one batch ($)<input id="c-mat" type="number" inputmode="decimal" min="0" step="any" value="15"></label>
+<label for="c-ship">Shipping on those materials ($)<input id="c-ship" type="number" inputmode="decimal" min="0" step="any" value="1.5"></label>
+<label for="c-sell">How many you can sell from it<input id="c-sell" type="number" inputmode="decimal" min="0" step="any" value="9"></label>
+<label for="c-pack">Label and box, each ($)<input id="c-pack" type="number" inputmode="decimal" min="0" step="any" value="0.45"></label>
+<label for="c-hrs">Hands-on hours for the batch<input id="c-hrs" type="number" inputmode="decimal" min="0" step="any" value="1.5"></label>
+<label for="c-pay">Your pay per hour ($)<input id="c-pay" type="number" inputmode="decimal" min="0" step="any" value="15"></label>
+<label for="c-price">Your price ($)<input id="c-price" type="number" inputmode="decimal" min="0" step="any" value="8"></label>
+<label for="c-post">Shipping the buyer pays ($)<input id="c-post" type="number" inputmode="decimal" min="0" step="any" value="5"></label>
+<label for="c-pct">Selling fees (%)<input id="c-pct" type="number" inputmode="decimal" min="0" step="any" value="9.5"></label>
+<label for="c-fix">Flat fee per sale ($)<input id="c-fix" type="number" inputmode="decimal" min="0" step="any" value="0.45"></label>
+</div><div id="out" aria-live="polite"></div></div>
+
+<h2>If the number is too small</h2>
+<ul>
+<li><b>Sell two at a time.</b> If two bars still ship for $5, each bar keeps about $1.89 instead of $1.53. The order is charged postage and the flat $0.25 only once.</li>
+<li><b>Make a bigger batch.</b> Weighing and washing up take almost the same time for 20 bars as for 10.</li>
+<li><b>Raise the price on purpose.</b> To keep $3.00 a bar in this example, the price has to be about $9.62.</li>
+<li><b>Look at the biggest line first.</b> Here it is your time, not the olive oil. Cheaper oil would help much less.</li>
+</ul>
+
+<h2>When to work it out again</h2>
+<p>Do it again when a supplier changes a price, when you change the recipe, and when a fee changes. A cost from last spring can be quite wrong by the holidays.</p>
+
+<div class="tool"><b>Would you rather not redo this by hand?</b>
+<p>VALUES Maker keeps your materials, recipes and batches on your own Windows PC. Type in a new receipt and the cost of each product is worked out again. Keeping your records is free with no limit.</p>
+<a class="btn" href="maker.html">See VALUES Maker</a></div>
+
+<h2 style="font-size:18px">Where this comes from</h2>
+<p class="small">Listing, transaction and Offsite Ads fees: <a href="https://www.etsy.com/legal/fees" rel="noopener">Etsy’s Fees &amp; Payments Policy</a>, the version updated October 5, 2026. Payment processing of 3% + $0.25 is the rate for US bank accounts. Other countries have other rates, so check your own shop. Checked January 1, 2027.<br>
+The batch is an example, not advice on what to charge.</p>
+
+<p class="small" style="margin-top:34px">
+VALUES is a small shop that makes tools to take work off your desk ·
+<a href="en.html#guides">More guides</a> ·
+<a href="en.html">The tool shelf</a> ·
+<a href="books.html">Bookshop</a> ·
+<a href="free-en.html">Free downloads</a> ·
+<a href="%EC%82%AC%EC%97%85%EC%9E%90%EC%A0%95%EB%B3%B4.html">Seller information</a>
+</p>
+
+</main>
+<footer>© VALUES · valuestools.kr</footer>
+<script>
+(function(){var D={"loc": "en-US", "dp": 2, "pre": "$", "post": "", "need": "Type how many you can sell.", "a": "Cost of one:", "b": "Selling fees:", "c": "Left from each sale:", "loss": "At this price you lose money on each one."};function v(k){var n=parseFloat(document.getElementById('c-'+k).value);return n>0?n:0}
+function m(x){var s=Math.abs(x).toLocaleString(D.loc,{minimumFractionDigits:D.dp,maximumFractionDigits:D.dp});return (x<0&&+Math.abs(x).toFixed(D.dp)>0?'-':'')+D.pre+s+D.post}
+function go(){var o=document.getElementById('out'),q=v('sell');if(!q){o.textContent=D.need;return}
+var c=(v('mat')+v('ship')+v('hrs')*v('pay'))/q+v('pack'),f=v('fix')+(v('price')+v('post'))*v('pct')/100,l=v('price')-c-f;
+o.replaceChildren();[[D.a,c],[D.b,f],[D.c,l]].forEach(function(r,i){var p=document.createElement(i==2?'b':'div');p.textContent=r[0]+' '+m(r[1]);o.appendChild(p)});
+if(l<0){var w=document.createElement('div');w.textContent=D.loss;o.appendChild(w)}}
+document.querySelectorAll('.calc input').forEach(function(e){e.addEventListener('input',go)});go()})();
+</script>
+<script src="세기.js" defer></script>
+</body></html>
