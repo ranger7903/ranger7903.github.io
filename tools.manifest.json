@@ -1872,11 +1872,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Lesson-Book-Setup-1.0.1.exe"
   },
   "label": {
-   "saveAs": "밸류스 라벨 설치 (1.0.0).exe",
-   "version": "2026-12-30 v1.0.0",
-   "totalSize": 25444858,
-   "sha256": "fdb43b8f9ed58dd4e0e91f740ec21455b7ba2044fe140f84c4ddf5431bfa7fdc",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Label-Setup-1.0.0.exe"
+   "saveAs": "밸류스 라벨 설치 (1.0.1).exe",
+   "version": "2027-01-01 v1.0.1",
+   "totalSize": 25457479,
+   "sha256": "712332435dde3a94d9dee26a1fc41a1bd3ab73bf04c61405441b48c13e19c017",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES.Label.Setup.1.0.1.exe"
   },
   "photocull": {
    "saveAs": "밸류스 사진 고르기 설치 (1.1.0).exe",
