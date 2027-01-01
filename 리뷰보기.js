@@ -77,8 +77,8 @@
   function 없음(자리, 제품) {
     자리.innerHTML =
       '<div class="밸류스리뷰"><div class="약속">' +
-      말('<b>아직 후기가 없습니다.</b> 그래서 이렇게 해 두었습니다.',
-         '<b>Nobody has written one yet.</b> So here is what we do instead.') +
+      말('<b>마음 놓고 써 보세요.</b>',
+         '<b>Try it with no worry.</b>') +
       '<ul>' +
       말('<li>사기 전에 <a href="free.html">무료 도구</a>로 저희 솜씨를 먼저 보실 수 있습니다.</li>',
          '<li>Before you buy, try one of our <a href="free-en.html">free tools</a> and see the work for yourself.</li>') +
