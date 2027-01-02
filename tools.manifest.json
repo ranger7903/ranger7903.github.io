@@ -1858,11 +1858,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Takeoff-Setup-1.0.1.exe"
   },
   "garage": {
-   "saveAs": "밸류스 정비소 설치 (1.0.1).exe",
-   "version": "2026-12-30 v1.0.1",
-   "totalSize": 26233289,
-   "sha256": "8f7d26e2cfc83eafbd3d49398ac7e93355d7d562cc6efcee510acbf8fc61a446",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Garage-Setup-1.0.1.exe"
+   "saveAs": "밸류스 정비소 설치 (1.0.2).exe",
+   "version": "2027-01-02 v1.0.2",
+   "totalSize": 26238041,
+   "sha256": "aebda2890656571bbe5372cc45b012152667bd3e423d2579dfcb784d8a1a01a6",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Garage-Setup-1.0.2.exe"
   },
   "homeinspect": {
    "saveAs": "밸류스 집 점검 보고서 설치 (1.0.1).exe",
