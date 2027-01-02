@@ -1703,11 +1703,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Player-Android-1.0.0-any-phone.apk"
   },
   "subtitle": {
-   "saveAs": "밸류스 자막 뽑개 설치 (1.3.7).exe",
-   "version": "2027-01-02 v1.3.7",
-   "totalSize": 225024406,
-   "sha256": "a364bfa7da34f76949b67cf19a2b34f677f70c0be48683cbd96246cd08962f54",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Subtitle-Grabber-Setup-1.3.7.exe",
+   "saveAs": "밸류스 자막 뽑개 설치 (1.3.8).exe",
+   "version": "2027-01-02 v1.3.8",
+   "totalSize": 225021986,
+   "sha256": "532c2b0918343e176838bfa5bbcb4f46b8bebeec67ab34f8d051415ff2f58584",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Subtitle-Grabber-Setup-1.3.8.exe",
    "parts": []
   },
   "encoder": {
