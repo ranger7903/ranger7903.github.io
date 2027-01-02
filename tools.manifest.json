@@ -1718,11 +1718,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Encoder-Setup-1.1.8.exe"
   },
   "eraser": {
-   "saveAs": "밸류스 자막 지우기 설치 (1.2.3).exe",
-   "version": "2027-01-02 v1.2.3",
-   "totalSize": 147547616,
-   "sha256": "c3362611c02883a3d8d512154217124fca74cd5f68b94ae017c599a116bd11b3",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Subtitle-Eraser-Setup-1.2.3.exe"
+   "saveAs": "밸류스 자막 지우기 설치 (1.2.6).exe",
+   "version": "2027-01-02 v1.2.6",
+   "totalSize": 147555366,
+   "sha256": "c53d0e6d138e684da268dcb69c7f8242eca3565932799839f8b38ac05fe87b00",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Subtitle-Eraser-Setup-1.2.6.exe"
   },
   "voiceclean": {
    "saveAs": "밸류스 목소리 다듬기 설치 (1.0.0).exe",
