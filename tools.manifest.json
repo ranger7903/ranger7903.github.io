@@ -1382,11 +1382,11 @@
    ]
   },
   "transcribe": {
-   "saveAs": "밸류스 회의록(번역) 설치 (1.4.3).exe",
-   "version": "2027-01-02 v1.4.3",
-   "totalSize": 238763199,
-   "sha256": "056d8f5140eff6ef585d4a5d872a50312712919d4a1ef43a2d23c7d0cd89e1fc",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Scribe-Setup-1.4.3.exe"
+   "saveAs": "밸류스 회의록(번역) 설치 (1.4.4).exe",
+   "version": "2027-01-02 v1.4.4",
+   "totalSize": 238764237,
+   "sha256": "36006c9653342793f2359db2e5f1972e6606ab7bbff147515943367923fabf4d",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Scribe-Setup-1.4.4.exe"
   },
   "doccompare": {
    "saveAs": "VALUES Doc Compare Setup (1.0.3).exe",
