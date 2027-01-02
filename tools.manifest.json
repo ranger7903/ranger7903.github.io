@@ -1795,11 +1795,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES.PDF.Access.Setup.1.0.2.exe"
   },
   "flooring": {
-   "saveAs": "밸류스 바닥재 수량 설치 (1.0.1).exe",
-   "version": "2026-12-31 v1.0.1",
-   "totalSize": 58380585,
-   "sha256": "030d14c12a57f3e780557211df5e10a17a9fad713e044d7da16dced82e703553",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Flooring-Setup-1.0.1.exe"
+   "saveAs": "밸류스 바닥재 수량 설치 (1.0.2).exe",
+   "version": "2027-01-02 v1.0.2",
+   "totalSize": 58377921,
+   "sha256": "4f1f12f9ac7bd276ec7b32aec6cc52399f547fc1931bb93278e9ff288c708c8c",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Flooring-Setup-1.0.2.exe"
   },
   "maker": {
    "saveAs": "밸류스 공방 장부 설치 (1.2.0).exe",
