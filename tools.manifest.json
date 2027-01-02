@@ -1851,11 +1851,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Nutrition-Label-Setup-1.0.2.exe"
   },
   "takeoff": {
-   "saveAs": "밸류스 도면 수량 설치 (1.0.1).exe",
-   "version": "2026-12-30 v1.0.1",
-   "totalSize": 58270771,
-   "sha256": "17f83367915ee70e5bde172a9facff1ae7ecda92e1e661d6b1002a7f4bf574f9",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Takeoff-Setup-1.0.1.exe"
+   "saveAs": "밸류스 도면 수량 설치 (1.0.2).exe",
+   "version": "2027-01-02 v1.0.2",
+   "totalSize": 58293373,
+   "sha256": "64da4eee5a7ecac0dc5ab96379fd6807a7708ce62824994edb3f5aa7ca7bcce3",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Takeoff-Setup-1.0.2.exe"
   },
   "garage": {
    "saveAs": "밸류스 정비소 설치 (1.0.3).exe",
