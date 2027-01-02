@@ -1844,11 +1844,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Quilt-Design-Setup-1.0.2.exe"
   },
   "nutrition": {
-   "saveAs": "밸류스 영양 성분표 설치 (1.0.1).exe",
-   "version": "2026-12-30 v1.0.1",
-   "totalSize": 27339492,
-   "sha256": "adce4498371c714c1e9dad510e81b6440dd2aab463fee8d6ec76055578aabfd7",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Nutrition-Label-Setup-1.0.1.exe"
+   "saveAs": "밸류스 영양 성분표 설치 (1.0.2).exe",
+   "version": "2027-01-02 v1.0.2",
+   "totalSize": 27339724,
+   "sha256": "a2c91d87aa3f9a225d4431a60b870eb4bf39379d3cda0ec898d9966e454be614",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Nutrition-Label-Setup-1.0.2.exe"
   },
   "takeoff": {
    "saveAs": "밸류스 도면 수량 설치 (1.0.1).exe",
