@@ -1774,11 +1774,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Photo-Enhancer-Setup-1.0.0.exe"
   },
   "consign": {
-   "saveAs": "밸류스 위탁 장부 설치 (1.0.2).exe",
-   "version": "2027-01-02 v1.0.2",
-   "totalSize": 26377197,
-   "sha256": "6ddfa7d77686562d5d5dbc5dff2a0a04b9174da54a9b717f058840049f145b50",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Consignment-Setup-1.0.2.exe"
+   "saveAs": "밸류스 위탁 장부 설치 (1.0.3).exe",
+   "version": "2027-01-02 v1.0.3",
+   "totalSize": 26382047,
+   "sha256": "e4ef562e9e8b235a38ae5c5cb1f2d75c41aaaaa80ffb0685c796a8314a554c19",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Consignment-Setup-1.0.3.exe"
   },
   "messages": {
    "saveAs": "밸류스 문자 인쇄 설치 (1.0.1).exe",
