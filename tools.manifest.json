@@ -1760,11 +1760,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Undo-Box-Setup-1.0.0.exe"
   },
   "paperbox": {
-   "saveAs": "밸류스 서류 보관함 설치 (1.0.1).exe",
-   "version": "2027-01-01 v1.0.1",
-   "totalSize": 104228663,
-   "sha256": "de8f24b76eee32926da9e9a51b03d3e2b70b2e340c27266f2c05f687ea83d29c",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES.Paper.Box.Setup.1.0.1.exe"
+   "saveAs": "밸류스 서류 보관함 설치 (1.0.2).exe",
+   "version": "2027-01-02 v1.0.2",
+   "totalSize": 104254066,
+   "sha256": "386d48742a72a6903b06438b17f0939347508e5ccd6aaf8e0e02d460b5204774",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Paper-Box-Setup-1.0.2.exe"
   },
   "photoenhance": {
    "saveAs": "밸류스 사진 화질 설치 (1.0.0).exe",
