@@ -1816,11 +1816,11 @@
    "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Mail-Archive-Setup-1.0.2.exe"
   },
   "waiverdesk": {
-   "saveAs": "밸류스 동의서 받기 설치 (1.0.0).exe",
-   "version": "2027-01-01 v1.0.0",
-   "totalSize": 29721131,
-   "sha256": "4288d8aafe9054a2102d01a8505c11dd28fbd6c9f552af159b19caa1a8be35f5",
-   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Waiver-Desk-Setup-1.0.0.exe"
+   "saveAs": "밸류스 동의서 받기 설치 (1.0.1).exe",
+   "version": "2027-01-02 v1.0.1",
+   "totalSize": 29739314,
+   "sha256": "193b1986801b0e7f795a32c4f4985c98c1916b18da3c6649ee514e3e0e430c8a",
+   "direct": "https://github.com/ranger7903/ranger7903.github.io/releases/download/files-261224/VALUES-Waiver-Desk-Setup-1.0.1.exe"
   },
   "photoalbum": {
    "saveAs": "밸류스 사진 앨범 설치 (1.0.0).exe",
